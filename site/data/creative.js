@@ -4,7 +4,7 @@ window.CREATIVE_DATA = {
   "meta": {
     "period": "2026年7月（全量2,494条素材）",
     "dataUpdatedAt": "2026-11-27",
-    "frameUpdatedAt": "2026-11-30T09:46:14.078439+00:00",
+    "frameUpdatedAt": "2026-11-30T22:57:42.734564+00:00",
     "owner": "创意分析组"
   },
   "tracks": [
@@ -254,7 +254,7 @@ window.CREATIVE_DATA = {
           "materialId": "ac1fcaba00f8b7207c36",
           "frameStatus": "failed",
           "frameError": "range: could not convert string to float: 'N/A' | download: could not convert string to float: 'N/A'",
-          "frameUpdatedAt": "2026-11-30T09:46:14.078432+00:00"
+          "frameUpdatedAt": "2026-11-30T22:57:42.734562+00:00"
         },
         {
           "rank": 3,
@@ -544,7 +544,7 @@ window.CREATIVE_DATA = {
           "materialId": "341c857ad017411c49bb",
           "frameStatus": "failed",
           "frameError": "range: could not convert string to float: 'N/A' | download: could not convert string to float: 'N/A'",
-          "frameUpdatedAt": "2026-11-30T09:46:14.078404+00:00"
+          "frameUpdatedAt": "2026-11-30T22:57:42.734557+00:00"
         },
         {
           "rank": 8,
@@ -4829,7 +4829,7 @@ window.CREATIVE_DATA = {
           "materialId": "9d51a8683706a6a98b4d",
           "frameStatus": "failed",
           "frameError": "range: could not convert string to float: 'N/A' | download: could not convert string to float: 'N/A'",
-          "frameUpdatedAt": "2026-11-30T09:46:14.078437+00:00"
+          "frameUpdatedAt": "2026-11-30T22:57:42.734530+00:00"
         },
         {
           "rank": 3,
