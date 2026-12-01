@@ -33,6 +33,9 @@
     <div class="meta" id="metaLine"></div>
   </div>
 
+  <!-- 集中榜单 banner：数据见 data/boards.js，第一条为最新一期 -->
+  <div id="boardBanner"></div>
+
   <!-- 一级Tab：分链路 / 分周期 -->
   <div class="tabs" id="topTabs">
     <div class="tab on" data-v="link">① 分链路榜单</div>
@@ -84,6 +87,37 @@ document.write('<script src="data/product-assets.js?v='+_v+'"><\/script>');
 document.write('<script src="data/selection.js?v='+_v+'"><\/script>');
 document.write('<script src="data/calendar.js?v='+_v+'"><\/script>');
 document.write('<script src="data/analytics-config.js?v='+_v+'"><\/script>');
+document.write('<script src="data/boards.js?v='+_v+'"><\/script>');
+</script>
+<script>
+/* ---- 集中榜单 banner ---- */
+(function renderBoardBanner(){
+  const B = window.BOARDS_DATA, el = document.getElementById('boardBanner');
+  if(!el || !B || !B.items || !B.items.length) return;
+  const imgs = (window.PRODUCT_ASSETS||{}).images || {};
+  const esc = s => String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const cur = B.items[0], past = B.items.slice(1);
+  const thumbs = (cur.thumbs||[]).filter(n=>imgs[n]).slice(0,6)
+    .map(n=>`<img src="${esc(imgs[n])}" alt="${esc(n)}" title="${esc(n)}" loading="lazy">`).join('');
+  const stats = (cur.stats||[]).map(s=>`<div class="bb-stat"><b>${esc(s.v)}</b><span>${esc(s.k)}</span></div>`).join('');
+  const scenes = (cur.scenes||[]).map(s=>`<span class="bb-scene">${esc(s.icon||'')} ${esc(s.name)}<i>${esc(s.count)}</i></span>`).join('');
+  const pastHtml = past.length ? `<div class="bb-past"><span>往期榜单：</span>${
+    past.map(p=>`<a href="${esc(p.href)}" target="_blank" rel="noopener">${esc(p.title)} · ${esc(p.period||p.date)}</a>`).join('')}</div>` : '';
+  el.innerHTML = `
+  <a class="board-banner" href="${esc(cur.href)}" target="_blank" rel="noopener">
+    <div class="bb-main">
+      <div class="bb-tags"><span class="bb-new">NEW</span><span>${esc(B.label||'集中榜单')} · 最新一期</span><span>${esc(cur.link||'')}</span></div>
+      <div class="bb-title">${esc(cur.title)}<em>${esc(cur.period||'')}</em></div>
+      <div class="bb-sub">${esc(cur.subtitle||'')}<span>更新于 ${esc(cur.date||'')}</span></div>
+      <div class="bb-scenes">${scenes}</div>
+    </div>
+    <div class="bb-side">
+      <div class="bb-stats">${stats}</div>
+      <div class="bb-thumbs">${thumbs}</div>
+    </div>
+    <span class="bb-cta">查看完整榜单 →</span>
+  </a>${pastHtml}`;
+})();
 </script>
 <script>
 const S = window.SELECTION_DATA, CAL = window.CALENDAR_DATA;
