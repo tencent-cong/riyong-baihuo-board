@@ -25,6 +25,17 @@ window.ACTIVITY_DATA = {
       updatedAt: "2026-12-03"
     },
     {
+      tag: "12.12 大促 · 玩法说明",
+      title: "微信小店双12营销活动玩法说明",
+      image: "assets/activity/double12-marketing.png",
+      text: "【一图长图】微信小店「双12 & 年终狂欢」大促激励政策：大促节奏、满减券四档权益、直播大场及迁移激励（最高累计200万点）、主播专属券与报名路径，一图看全。点击查看玩法说明",
+      link: "activity/double12-marketing.html",
+      eventEndAt: "2026-12-12T23:59:59+08:00",
+      startAt: "2026-12-01T00:00:00+08:00",
+      endAt: "2026-12-20T23:59:59+08:00",
+      updatedAt: "2026-12-03"
+    },
+    {
       tag: "11.11 大促 · 消电日百",
       title: "消电日百微信小店 11.11 生意经营爆量宝典",
       image: "assets/activity/double11-playbook.png",
