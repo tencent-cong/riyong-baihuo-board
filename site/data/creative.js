@@ -12,725 +12,544 @@ window.CREATIVE_DATA = {
       "name": "家居家纺-家纺",
       "key": "home-textile",
       "owner": "",
-      "uploadedAt": "2026-11-09T07:10:02.707Z",
+      "uploadedAt": "2026-12-07T06:23:54.545Z",
       "metrics": {
-        "creativeCount": 98,
-        "ctr": 3.19,
-        "play3s": 29.43,
-        "cvr": 4.56,
-        "cpm": 86.56
+        "creativeCount": 93,
+        "ctr": 3.36,
+        "play3s": 78.16,
+        "cvr": 3.8,
+        "cpm": 54.23
       },
       "sellingWords": [
         {
-          "word": "控温不闷不冷",
+          "word": "免套被套",
           "weight": 100
         },
         {
-          "word": "免套被套可拆洗",
+          "word": "动态稳压护颈",
           "weight": 95
         },
         {
-          "word": "可水洗防钻绒",
+          "word": "可水洗机洗",
           "weight": 90
         },
         {
-          "word": "包裹贴合好睡感",
+          "word": "包裹贴合不闷",
           "weight": 86
         },
         {
-          "word": "护颈不顶脖",
+          "word": "A类抗菌防螨",
           "weight": 82
         },
         {
-          "word": "轻暖不压身",
+          "word": "蓬松轻暖不压身",
           "weight": 78
         },
         {
-          "word": "蓬松回弹",
+          "word": "分区承托不压脸",
           "weight": 74
         },
         {
-          "word": "子母二合一四季通用",
+          "word": "牛奶绒加厚保暖",
           "weight": 70
         },
         {
-          "word": "草本闻香助眠",
+          "word": "防滑不跑床",
           "weight": 66
         },
         {
-          "word": "防踢恒温",
-          "weight": 60
+          "word": "吸水速干柔软",
+          "weight": 62
         },
         {
-          "word": "抗菌防螨",
-          "weight": 56
+          "word": "隔脏无接触",
+          "weight": 58
         },
         {
-          "word": "加厚保暖不跑毛",
-          "weight": 52
+          "word": "子母二合一四季用",
+          "weight": 54
         }
       ],
       "painWords": [
         {
-          "word": "开暖气闷关暖气冷",
+          "word": "脖子悬空睡醒酸",
           "weight": 92
         },
         {
-          "word": "套被套费劲跑被",
+          "word": "冬被要套被套麻烦",
           "weight": 88
         },
         {
-          "word": "夜里翻来覆去易醒",
+          "word": "半夜踢被着凉",
           "weight": 84
         },
         {
-          "word": "枕头顶脖压肩",
-          "weight": 80
+          "word": "酒店床品不敢贴身",
+          "weight": 78
         },
         {
-          "word": "冬天手脚冰凉",
-          "weight": 76
+          "word": "床笠跑偏起皱",
+          "weight": 72
         },
         {
-          "word": "踢被娃半夜着凉",
-          "weight": 70
+          "word": "盖厚被闷出汗",
+          "weight": 66
         }
       ],
       "sellingContext": [
         {
-          "driver": "秋冬换季·暖气房干闷与夜间降温反复",
-          "need": "想要一条知冷知热、整夜恒温不闷不冷的被子",
+          "driver": "秋冬换季·降温夜里被窝冰凉",
+          "need": "想要一床铺上就暖、不用套被套、翻身不跑位的省心冬被",
           "words": [
-            "控温不闷不冷",
-            "包裹贴合好睡感",
-            "轻暖不压身"
+            "免套被套",
+            "牛奶绒加厚保暖",
+            "包裹贴合不闷"
           ]
         },
         {
-          "driver": "换季拆洗·被套难套难洗难收纳",
-          "need": "免套被套、可机洗可拆洗、好打理又保暖的省事被",
+          "driver": "久坐低头族·晨起颈肩僵硬",
+          "need": "要一个能随睡姿自动调节高度、侧睡不压脸的护颈枕",
           "words": [
-            "免套被套可拆洗",
-            "可水洗防钻绒",
-            "子母二合一四季通用"
+            "动态稳压护颈",
+            "分区承托不压脸"
           ]
         },
         {
-          "driver": "久坐低头+失眠焦虑·颈椎不适与入睡困难",
-          "need": "能承托头颈、不用适应、帮助放松入睡的枕头",
+          "driver": "出差旅行·住酒店不敢贴身",
+          "need": "要一套可水洗、全程不接触酒店床品的便携隔脏装备",
           "words": [
-            "护颈不顶脖",
-            "草本闻香助眠",
-            "蓬松回弹"
+            "隔脏无接触",
+            "可水洗机洗",
+            "A类抗菌防螨"
           ]
         }
       ],
       "scripts": [
-        "一条知冷知热的被子，开暖气不易闷，关暖气不易冷",
-        "一条不用套被套的冬被，好打理还有包裹贴合的好睡感",
-        "一个不用你去适应的枕头，平躺不顶脖颈，侧睡承托肩颈",
-        "不让冬天看不见的湿气，偷走整夜的温暖",
-        "夜里翻来覆去睡不好、容易醒？试试这款草本闻香枕",
-        "踢被娃的救星，恒温守护让孩子安稳睡整夜"
+        "一条不用套被套的冬被，好打理还包裹贴合",
+        "好的枕头会跟着身体走，怎么睡都舒服",
+        "平躺挤出空气，侧睡气囊充盈，动态稳压",
+        "有出游计划住酒店的，带一个隔脏睡袋全程无接触",
+        "鹅绒被反季买，可水洗机洗，蓬松轻暖不压身",
+        "床笠四周松紧带全包围，怎么滚都不跑偏"
       ],
       "keyPoints": [
         {
           "title": "钩子/强对比",
-          "desc": "首帧掀被露蓬松或按压回弹，配「开暖气不闷关暖气不冷」制造反差，3秒锁换季人群"
+          "desc": "首帧怼脸拍晨起揉脖子，或手压枕头回弹对比，3秒抛出「不挑睡姿」反常识钩子"
         },
         {
           "title": "节点/季节痛点",
-          "desc": "绑定秋冬降温、暖气房干闷、换季拆洗，放大半夜冷醒、套被套费劲的焦虑"
+          "desc": "绑定降温换季、反季囤鹅绒被、暑期出游住酒店，放大被窝冰凉与床品不洁焦虑"
         },
         {
           "title": "福利/紧迫",
-          "desc": "用线下大几千对比直播间专属价，叠加拍一发多、送收纳袋、限时补库存催单"
+          "desc": "直播口播限时直降、拍一发六加赠、反季福利价，用「好价不常有」制造下单紧迫"
         },
         {
           "title": "明星/IP",
-          "desc": "借明星推荐与达人同款背书，用工厂直供、A类可水洗等资质补信任链"
+          "desc": "借明星推荐与检测口、A类认证做信任背书，直播现场拆被看绒朵强化品质可信"
         }
       ],
       "topMaterials": [
         {
           "rank": 1,
           "sourceId": "S1R1",
-          "title": "花草枕·千年草本闻香助眠",
-          "product": "花草枕",
-          "customer": "北京合中扶正健康管理有限公司",
+          "title": "记忆棉枕·动态稳压适应多睡姿",
+          "product": "记忆棉枕",
+          "customer": "亚朵生活优选",
           "chain": "直播",
-          "tag": "痛点直击 · 草本助眠",
-          "spend": 101070.54,
-          "ctr": 6.58,
-          "cvr": 4.88,
-          "cpm": 322.66,
-          "duration": "约50s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53zaaciaaajmageso3jfvbvsaeeteaajca.f0.mp4?dis_k=6751e7b68839c6382e95e6fea46da210&dis_t=1792755349&m=a96bafad206f1c39d32b2da0776fb9bd&sha256=a90bfc1dba209b28c70ceda56c5f711e7045243ba3b1e8bd021d4c5116834ade",
-          "frames": [
-            {
-              "src": "assets/frames/upload-917aaf92e298545e98fb/frame-01.jpg",
-              "time": "3.0s"
-            },
-            {
-              "src": "assets/frames/upload-917aaf92e298545e98fb/frame-02.jpg",
-              "time": "11.9s"
-            },
-            {
-              "src": "assets/frames/upload-917aaf92e298545e98fb/frame-03.jpg",
-              "time": "21.4s"
-            },
-            {
-              "src": "assets/frames/upload-917aaf92e298545e98fb/frame-04.jpg",
-              "time": "30.8s"
-            },
-            {
-              "src": "assets/frames/upload-917aaf92e298545e98fb/frame-05.jpg",
-              "time": "40.8s"
-            }
-          ],
+          "tag": "功能演示 · 动态稳压护颈",
+          "spend": 71493.17,
+          "ctr": 0.9,
+          "cvr": 6.71,
+          "cpm": 144.99,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3meacyaaazaalvkp33jvbuyiefrqqalca.f0.mp4?dis_k=de45204ff72c3d11e709a5a994e6cf60&dis_t=1794873021&m=e1636ee121915fbb4787791fe7910cf2&sha256=6a3c7165aae1890117d692142ce90e62b90665c69e4361c99c2cc5be3fc63677",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧深夜床上翻来覆去，字幕「晚上睡不着试试草本植物枕头」，用几千年智慧制造反差，抓住失眠人群。"
+              "desc": "首帧侧睡者脸颊压枕特写，字幕「你的枕头会跟着身体走吗」，反常识设问抓住颈肩不适人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头拍天亮闹钟与疲惫脸，旁白「夜里翻来覆去容易醒」，放大睡不好的焦虑，暗示换枕头也难解决。"
+              "desc": "镜头拍晨起揉脖子、枕头塌陷留坑，旁白「睡醒脖子悬空发酸」，放大普通枕支撑失效的焦虑。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "手持花草枕贴靠近鼻尖闻香，特写草本填充，讲天然植物闻香舒缓，不用换枕头也能放松睡前状态。"
+              "desc": "手压枕芯展示慢回弹，口播「动态稳压，适应不同睡姿需要的高度和支撑」，机制对应分区承托。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍睡前放枕边、晨起神清气爽对照，展示差旅可携带，用前后状态差证明助眠体验。"
+              "desc": "平躺与侧睡两段对照拍摄，枕头随头型贴合不留缝，字幕标出肩颈贴合线作为效果证据。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述植物成分安心睡得舒心，报补库存限时价，引导点进直播间下单，承接直播链路。"
+              "desc": "复述「怎么睡都舒服」，提示直播间限时价与赠枕套，引导点购物车进直播间下单。"
             }
           },
-          "materialId": "917aaf92e298545e98fb",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "1cbfe9c396559dab0314",
+          "frameStatus": "pending"
         },
         {
           "rank": 2,
           "sourceId": "S1R2",
-          "title": "亚朵星球被子·知冷知热控温被",
-          "product": "亚朵星球被子",
-          "customer": "亚朵生活优选",
-          "chain": "直购",
-          "tag": "场景痛点 · 控温卖点",
-          "spend": 71911.21,
-          "ctr": 24,
-          "cvr": 2.31,
-          "cpm": 1548.44,
+          "title": "面巾·7A抗菌纯棉免晾晒",
+          "product": "面巾",
+          "customer": "山西美亿凡商贸有限公司",
+          "chain": "小店",
+          "tag": "材质卖点 · 抗菌速干",
+          "spend": 26620.53,
+          "ctr": 2.54,
+          "cvr": 13.87,
+          "cpm": 35.79,
           "duration": "未提供",
-          "videoUrl": "http://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6ad7160c00000dba2e8b27dbedfd01150000008d00004eec?ck=c4119a88d746565af428aace1f69253f&m=c4119a88d746565af428aace1f69253f&sha256=658dab943d97ebb195685b12d544199a4aca7b5b08fb6c229dbd17e45741b57f",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53yucbgaae5mactm74xzvb5riecpcqie2a.f0.mp4?dis_k=71036ef5b3b955f5646f20a9bfa9c04c&dis_t=1794652723&m=6d7a4b894f6eb011e7d9dac7f838e172",
           "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手掀被角露蓬松被芯，字幕「一条知冷知热的被子」，用会控温反常识钩住暖气房人群。"
+              "desc": "首帧妈妈手拧湿毛巾滴水，字幕「洗完还得晾？」，用潮湿异味痛点抓住有娃家庭。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "对比开暖气闷出汗、关暖气半夜冷醒两幕，旁白点出普通厚被只靠重量取暖的失效。"
+              "desc": "特写卫生间挂湿毛巾发黏发黄，旁白「梅雨天毛巾晾不干还发臭」，放大细菌滋生焦虑。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "手掌按压被面回弹，特写控温纤维结构，讲包裹贴合又不闷，回应整夜恒温需求。"
+              "desc": "展示无捻纱纯棉面巾揉搓蓬松，口播「7A级抗菌纯棉，洗后无需晾晒」，机制回应抗菌速干。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍盖被入睡到晨起，温度计与体感对照，展示开暖气关暖气都舒适的证据。"
+              "desc": "实拍洗脸吸水一按即干，与普通毛巾对比吸水速度，字幕标注新疆棉100%成分作证据。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述知冷知热整夜包裹，报直购专属价与送收纳袋，引导点击下单承接直购链路。"
+              "desc": "复述柔软亲肤吸水快，提示小店拍多件更划算，引导点击小黄车囤货。"
             }
           },
-          "materialId": "ac1fcaba00f8b7207c36",
-          "frameStatus": "failed",
-          "frameError": "range: could not convert string to float: 'N/A' | download: could not convert string to float: 'N/A'",
-          "frameUpdatedAt": "2026-12-07T01:19:10.614919+00:00"
+          "materialId": "44a5062972a361c08110",
+          "frameStatus": "pending"
         },
         {
           "rank": 3,
           "sourceId": "S1R3",
-          "title": "冬季纤维被·深睡控温Pro3.0上新",
-          "product": "冬季纤维被",
-          "customer": "亚朵生活优选",
-          "chain": "直播",
-          "tag": "新品发布 · 控温升级",
-          "spend": 71583.84,
-          "ctr": 4.34,
-          "cvr": 3.91,
-          "cpm": 448.36,
-          "duration": "约33s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3euabuaaafuakpc64mrvbujiedisqagsa.f0.mp4?dis_k=75b9c9e23e2e72ee1120eba3ccbb4df5&dis_t=1792929901&m=ec3e921bfda7321335633f43a3b81a5e&sha256=6db06257bd36f3d8951b504201b9be0ebb14b435bf489eb531a8c7167236cca9",
-          "frames": [
-            {
-              "src": "assets/frames/upload-c30561358f8f0d876068/frame-01.jpg",
-              "time": "2.0s"
-            },
-            {
-              "src": "assets/frames/upload-c30561358f8f0d876068/frame-02.jpg",
-              "time": "7.9s"
-            },
-            {
-              "src": "assets/frames/upload-c30561358f8f0d876068/frame-03.jpg",
-              "time": "14.2s"
-            },
-            {
-              "src": "assets/frames/upload-c30561358f8f0d876068/frame-04.jpg",
-              "time": "20.5s"
-            },
-            {
-              "src": "assets/frames/upload-c30561358f8f0d876068/frame-05.jpg",
-              "time": "27.2s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧新品开箱撕膜，字幕「重磅上新·冬季Pro3.0全新升级」，用升级款制造新鲜感抓老客。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "展示旧被压身、半夜踢被画面，旁白点出厚被闷重、湿气偷走温暖的困扰。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "双手抖开被芯展示包裹感，特写免被套可拆洗结构，讲好打理又有贴合睡感。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "实拍套被、拆洗、收纳三步，展示免套被套省事，用操作对比证明好打理。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述升级控温与送收纳袋，报直播间上新价，引导进直播间抢购承接直播链路。"
-            }
-          },
-          "materialId": "c30561358f8f0d876068",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 4,
-          "sourceId": "S1R4",
-          "title": "枕头·贴合头颈蓬松透气",
-          "product": "枕头",
-          "customer": "巨量猫",
-          "chain": "CID",
-          "tag": "体感演示 · 贴合承托",
-          "spend": 48243.35,
-          "ctr": 0.96,
-          "cvr": 7.6,
-          "cpm": 109.03,
-          "duration": "约90s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc324cb2aaesialyv7bszvb5vyedxlqihka.f0.mp4?dis_k=fd0cd9829d22d2c92d0eca4a231f1e91&dis_t=1793433933&m=4a6929341e47cbbcd671e38614cd673f&sha256=70e4261be3e3debad51f7ad00262f8c71fa34d13abba9d049de20a92979517c9",
-          "frames": [
-            {
-              "src": "assets/frames/upload-d8f25ff2ff41476120db/frame-01.jpg",
-              "time": "5.4s"
-            },
-            {
-              "src": "assets/frames/upload-d8f25ff2ff41476120db/frame-02.jpg",
-              "time": "21.6s"
-            },
-            {
-              "src": "assets/frames/upload-d8f25ff2ff41476120db/frame-03.jpg",
-              "time": "38.7s"
-            },
-            {
-              "src": "assets/frames/upload-d8f25ff2ff41476120db/frame-04.jpg",
-              "time": "55.9s"
-            },
-            {
-              "src": "assets/frames/upload-d8f25ff2ff41476120db/frame-05.jpg",
-              "time": "73.9s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧头压枕头陷下回弹，字幕「太舒服了」，用贴合头颈曲线的即时体感抓颈椎不适人群。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "拍侧睡压肩、晨起揉脖画面，旁白点出普通枕头不贴合、越睡越累的失效。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "手掌按压枕面展示蓬松透气，特写曲线承托结构，讲贴合头颈不压肩。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "实拍平躺侧睡两种姿势，展示头颈被托住，用卧室搭配质感强化信任。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述贴合透气有质感，报CID专属价，引导点击链接下单承接CID链路。"
-            }
-          },
-          "materialId": "d8f25ff2ff41476120db",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 5,
-          "sourceId": "S1R5",
-          "title": "灰鹅绒四季羽绒被·可水洗提花",
-          "product": "灰鹅绒四季羽绒被",
+          "title": "灰鹅绒冬季羽绒羽毛被·可水洗限时好价",
+          "product": "灰鹅绒冬季羽绒羽毛被",
           "customer": "上海罗莱家用纺织品有限公司",
           "chain": "直播",
-          "tag": "材质背书 · 可水洗",
-          "spend": 45627.67,
-          "ctr": 0.89,
-          "cvr": 1.38,
-          "cpm": 104.09,
-          "duration": "约25s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b5374b6oaadhaabkd5knvvbt7ye477qhz2a.f0.mp4?dis_k=749cf149615d4793d2d09021278ed5b5&dis_t=1789522725&m=a007344b713ac54ff3040609efe4b9a7&sha256=d5829780b076dcb149156b24ecb95a88fe975d9facd8fd15cdae45fc01d8ddb4",
-          "frames": [
-            {
-              "src": "assets/frames/upload-43134b285cf1dfed2c18/frame-01.jpg",
-              "time": "1.5s"
-            },
-            {
-              "src": "assets/frames/upload-43134b285cf1dfed2c18/frame-02.jpg",
-              "time": "5.9s"
-            },
-            {
-              "src": "assets/frames/upload-43134b285cf1dfed2c18/frame-03.jpg",
-              "time": "10.6s"
-            },
-            {
-              "src": "assets/frames/upload-43134b285cf1dfed2c18/frame-04.jpg",
-              "time": "15.2s"
-            },
-            {
-              "src": "assets/frames/upload-43134b285cf1dfed2c18/frame-05.jpg",
-              "time": "20.1s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧双手抖开鹅绒被，绒朵飞扬慢镜，字幕「轻暖可水洗鹅绒被」，用蓬松视觉抓怕压身人群。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "拍旧羽绒被结块、钻绒沾衣画面，旁白点出难洗难打理、越盖越薄的困扰。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "特写双面提花面料与立体锁绒结构，讲可水洗防钻绒、柔软洁净贴身安心。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "实拍机洗后晾晒拍打回弹，前后对比蓬松度，证明可水洗不变形。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述可水洗轻暖不压身，报直播间专属机制，引导进直播间下单承接直播链路。"
-            }
-          },
-          "materialId": "43134b285cf1dfed2c18",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 6,
-          "sourceId": "S1R6",
-          "title": "床褥·羊毛床垫寒从背起",
-          "product": "床褥",
-          "customer": "北极绒家纺",
-          "chain": "直播",
-          "tag": "季节痛点 · 加厚保暖",
-          "spend": 45360.36,
-          "ctr": 3.05,
-          "cvr": 6.51,
-          "cpm": 161.82,
-          "duration": "约17s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3zuapmaaazmaconu2vburvtie63gqb5sa.f0.mp4?dis_k=b299dd09b27c3f0ceb06c0881736d582&dis_t=1787560444&m=bbb0ae36a77c39e95f4427042cd64107&sha256=d03811107535832118420a493061169f179d7352be657d5dc78a4c432aff2510",
-          "frames": [
-            {
-              "src": "assets/frames/upload-3f53cc4f1733a6a19aa9/frame-01.jpg",
-              "time": "1.0s"
-            },
-            {
-              "src": "assets/frames/upload-3f53cc4f1733a6a19aa9/frame-02.jpg",
-              "time": "4.1s"
-            },
-            {
-              "src": "assets/frames/upload-3f53cc4f1733a6a19aa9/frame-03.jpg",
-              "time": "7.3s"
-            },
-            {
-              "src": "assets/frames/upload-3f53cc4f1733a6a19aa9/frame-04.jpg",
-              "time": "10.5s"
-            },
-            {
-              "src": "assets/frames/upload-3f53cc4f1733a6a19aa9/frame-05.jpg",
-              "time": "13.9s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧手按床垫陷出凹痕，字幕「寒从背起，这款羊毛床垫一定要用」，用俗语抓怕冷人群。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "拍半夜蜷缩、起床腰背发凉画面，旁白点出靠重量取暖越睡越累的失效。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "掀开展示80%羊毛填充与华夫格面料，讲加厚可折叠、暖而不压身。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "实拍铺床、折叠收纳两步，展示贴合不跑位，用厚度对比证明保暖。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述不用靠重量取暖，报直播间福利价，引导进直播间下单承接直播链路。"
-            }
-          },
-          "materialId": "3f53cc4f1733a6a19aa9",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 7,
-          "sourceId": "S1R7",
-          "title": "记忆棉枕·不用适应的深睡枕",
-          "product": "记忆棉枕",
-          "customer": "亚朵生活优选",
-          "chain": "直购",
-          "tag": "反常识钩子 · 护颈承托",
-          "spend": 32316.72,
-          "ctr": 22.77,
-          "cvr": 4.67,
-          "cpm": 2546.63,
+          "tag": "节点促销 · 可水洗鹅绒",
+          "spend": 20670.17,
+          "ctr": 2.5,
+          "cvr": 2.22,
+          "cpm": 382.26,
           "duration": "未提供",
-          "videoUrl": "http://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6aa22495000cc46b0fe6fafab00576150000008d00004eec?ck=2d38b4683f926d76788df325fd4453aa&m=2d38b4683f926d76788df325fd4453aa&sha256=889c92290a2e47b912f9fb00718bd13e778fee2d86b6872287227b8da5fdce5b",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3meajoaaalmakdyx4yfvbuyies5qqbf2a.f0.mp4?dis_k=9e0f16b9d9dedd8889c3eec920257010&dis_t=1794914100&m=6142094078f972c6a42538ec68a454b5&sha256=95e500d97704e632253c5d77c23fb5ced2b64a4fc4b9df81b0c9ff4d34a718b8",
           "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧头落枕面缓慢下陷，字幕「一个不用你去适应的枕头」，用反常识钩住换枕踩坑人群。"
+              "desc": "首帧主播双手抖开鹅绒被，绒朵蓬起慢镜，字幕「活动价别错过」，用蓬松视觉抓换季人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍平躺顶脖、侧睡压肩画面，旁白点出普通枕头要人去适应、越睡越僵。"
+              "desc": "对比旧棉被压身板结，旁白「冬被又沉又难洗」，放大厚重难打理、换季收纳的困扰。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "特写记忆棉慢回弹与分区结构，讲平躺不顶脖颈、侧睡承托肩颈。"
+              "desc": "展示提花面料与子母二合一结构，口播「A类可水洗雪域鹅绒，四季可用」，机制回应可洗耐用。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍平躺侧睡翻身三姿势，展示头颈始终被托住，用慢回弹对照证明。"
+              "desc": "现场拆检测口看绒朵，手压回弹对比，字幕标注蓬松度，强化真材实料信任。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述不用适应怎么睡都舒服，报直购专属价，引导点击下单承接直购链路。"
+              "desc": "复述轻暖可水洗，报直播间限时好价与加赠，引导点关注进直播间抢购。"
             }
           },
-          "materialId": "341c857ad017411c49bb",
-          "frameStatus": "failed",
-          "frameError": "range: could not convert string to float: 'N/A' | download: could not convert string to float: 'N/A'",
-          "frameUpdatedAt": "2026-12-07T01:19:10.614948+00:00"
+          "materialId": "8877c62c0538305f2055",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 4,
+          "sourceId": "S1R4",
+          "title": "灰鹅绒四季羽绒羽毛被·反季囤货福利",
+          "product": "灰鹅绒四季羽绒羽毛被",
+          "customer": "上海罗莱家用纺织品有限公司",
+          "chain": "直播",
+          "tag": "反季促销 · 子母二合一",
+          "spend": 19918.68,
+          "ctr": 1.25,
+          "cvr": 1.29,
+          "cpm": 100.14,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53eeajiaaaamaj2ylcyzuruiiesqqqbfca.f0.mp4?dis_k=3503998accc84adb8c72482fe63bc01c&dis_t=1768032550&m=6e3ac4325b93b512e03369b23ee4f9f5&sha256=4136b8597de476f2a69e27e88229111cd3d3e1bd3ed18df0b8cad41cc8b51d9f",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧主播举被喊「鹅绒被反季买，泼天的富贵来了」，用反季低价反差抓住囤货党。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头拍冬季买被贵、临时缺货空货架，旁白「等冷了再买又贵又断码」，放大错峰焦虑。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "展开二合一子母被演示拆合，口播「A类可水洗机洗，四季可用」，机制解决换季收纳。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "实拍机洗后晾晒蓬松如新，与普通被结团对比，字幕标注可机洗作耐用证据。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "复述反季福利价与怕冷首选，提示限时补贴，引导进直播间锁定库存。"
+            }
+          },
+          "materialId": "5c4a59b53c25cf81f6ce",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 5,
+          "sourceId": "S1R5",
+          "title": "多件套·牛奶绒床笠套住床垫更暖",
+          "product": "多件套",
+          "customer": "南通知某数纺织品有限公司",
+          "chain": "直播",
+          "tag": "场景痛点 · 加厚牛奶绒",
+          "spend": 16837.66,
+          "ctr": 3.39,
+          "cvr": 9.37,
+          "cpm": 169.64,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53z4acwaaabmajg5qktjvrvtyefphqak2a.f0.mp4?dis_k=2f9d50dd530766651bfef2779bebc9a4&dis_t=1795864775&m=b6c2cd3e03ca879e955ec8eb1ab38ba2",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧手摸冰凉床单打哆嗦，字幕「秋冬睡觉怕冷又嫌铺床麻烦」，直击懒人怕冷族。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "拍旧床单起皱跑位、半夜起来掖边角，旁白「一翻身床单全跑」，放大铺床繁琐痛点。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "展示加厚牛奶绒床笠全包围松紧带，口播「套住床垫更暖和」，机制回应防滑保暖。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "实拍一人30秒套好床笠，拉扯不跑位，与普通床单对比，字幕标抗静电作证据。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "复述亲肤保暖不跑床，报直播间三件套福利价，引导点购物车下单。"
+            }
+          },
+          "materialId": "2ae192138b0538574db7",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 6,
+          "sourceId": "S1R6",
+          "title": "隔脏睡袋·住酒店全程无接触",
+          "product": "隔脏睡袋",
+          "customer": "潍坊暖康商贸有限公司",
+          "chain": "直播",
+          "tag": "出行场景 · 便携隔脏",
+          "spend": 16796.72,
+          "ctr": 2.84,
+          "cvr": 10.85,
+          "cpm": 69.89,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53p4aeuaaaymabtj6q25vbu7yejj7qassa.f0.mp4?dis_k=ce4d1fd7753efd4e5822d2146006d39d&dis_t=1792037822&m=e917325226a01b8e997113f02abf4a5c",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧掀开酒店被子露出可疑污渍，字幕「你敢直接躺吗」，用卫生焦虑抓住出游人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "拍酒店床单褶皱、枕头发丝特写，旁白「贴身睡一晚心里发毛」，放大不洁恐惧。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "展开可拆分隔脏睡袋铺床，口播「全程无接触真的很安心」，机制回应物理隔离。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "实拍30秒铺好钻入、起身折叠收纳进袋，字幕标可水洗便携，强化复用证据。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "复述出差旅行必备，提示直播间单人双人可选，引导点小黄车带走。"
+            }
+          },
+          "materialId": "644c2e8ca24b5bf8a329",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 7,
+          "sourceId": "S1R7",
+          "title": "聚酯纤维枕·分区承托放松颈部",
+          "product": "聚酯纤维枕",
+          "customer": "北极绒家纺",
+          "chain": "直播",
+          "tag": "功能演示 · 分区护颈",
+          "spend": 14355.85,
+          "ctr": 2.64,
+          "cvr": 11.29,
+          "cpm": 89.52,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53rqalcaaa4eafxr4hm5vbvdaewggabmka.f0.mp4?dis_k=873455c97029d0079f5258a976fa7f8b&dis_t=1787292282&m=a3c75868f3f65ac5752394337b2db36c&sha256=e36a32d0637ea97d2912c1fb26f9a1b75b5d04e39e4d65cf1b27656636f56e0f",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧揉脖子皱眉，字幕「脖子难受的看过来」，用久坐族颈肩痛点精准圈人。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "拍普通枕中间塌陷、颈部悬空，旁白「睡醒脖子更僵」，放大支撑不足的困扰。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "手指按压分区结构，口播「分区设计稳稳承托起脖子」，机制对应高回弹护颈。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "实拍平躺颈部被托住、侧睡肩颈贴合，与旧枕对比留空，字幕标A类天丝面料。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "复述放松颈部好睡眠，报直播间限时价与枕套赠品，引导点购物车下单。"
+            }
+          },
+          "materialId": "a3330bedcb802ed2c7bc",
+          "frameStatus": "pending"
         },
         {
           "rank": 8,
           "sourceId": "S1R8",
-          "title": "桑蚕丝蚕丝被·二合一焕新生活",
-          "product": "桑蚕丝蚕丝被",
-          "customer": "上海罗莱家用纺织品有限公司",
-          "chain": "直播",
-          "tag": "材质背书 · 子母二合一",
-          "spend": 24868.03,
-          "ctr": 2.46,
-          "cvr": 2.2,
-          "cpm": 134.88,
-          "duration": "约32s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3qiazsaabkqaif2fuibvbxaqetgbadgka.f0.mp4?dis_k=6c1b59e49899c92465743a11948a4c2c&dis_t=1790254070&m=a9b7087dde59956d16360bc820d2b941&sha256=cef71c3b54a2e1326ba2ae36b901120fda1b4628e193a50b8c2b0f1122f9735f",
-          "frames": [
-            {
-              "src": "assets/frames/upload-ff7f631ec12ce81724a1/frame-01.jpg",
-              "time": "1.9s"
-            },
-            {
-              "src": "assets/frames/upload-ff7f631ec12ce81724a1/frame-02.jpg",
-              "time": "7.6s"
-            },
-            {
-              "src": "assets/frames/upload-ff7f631ec12ce81724a1/frame-03.jpg",
-              "time": "13.5s"
-            },
-            {
-              "src": "assets/frames/upload-ff7f631ec12ce81724a1/frame-04.jpg",
-              "time": "19.5s"
-            },
-            {
-              "src": "assets/frames/upload-ff7f631ec12ce81724a1/frame-05.jpg",
-              "time": "25.8s"
-            }
-          ],
+          "title": "冬季纤维被·不用套被套的冬被",
+          "product": "冬季纤维被",
+          "customer": "亚朵生活优选",
+          "chain": "小店",
+          "tag": "省事卖点 · 免被套可拆洗",
+          "spend": 11340.72,
+          "ctr": 1.94,
+          "cvr": 1.94,
+          "cpm": 96.76,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53lmaguaaakqaitd567fvbuwyenjnqa2sa.f0.mp4?dis_k=54b096acb62740ac249a6d528707b099&dis_t=1791130940&m=446c90f4dd70a8f953d6e81279be3175&sha256=65a3bae8346299f52a7c2594f6fe0dd4c7f2abb76ad6eccaab7e3de3b9a95f94",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手抚蚕丝被面泛光泽，字幕「好床品焕新生活」，用丝滑质感抓换季焕新人群。"
+              "desc": "首帧手忙脚乱套被套、被芯团成一团，字幕「套被套又失败了？」，击中家务烦人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍四季反复换被、收纳占柜画面，旁白点出被子多却难兼顾冷暖的困扰。"
+              "desc": "拍被套与被芯错位、四角打结，旁白「每次换洗像打仗」，放大套被套耗时痛点。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "拆开子母被展示二合一结构，特写桑蚕丝填充，讲一被抵三床四季通用。"
+              "desc": "拉开拉链展示可拆洗结构，口播「一条不用套被套的冬被」，机制回应免套可洗。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍拆合子母被、称重对比厚度，展示春秋冬三季切换，证明不用反复换被。"
+              "desc": "实拍直接铺床即睡、拆下外罩丢洗衣机，字幕标包裹贴合好睡感作证据。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述一被抵三床焕新生活，报直播间专属价，引导进直播间下单承接直播链路。"
+              "desc": "复述好打理又暖和，提示小店下单送收纳袋，引导点小黄车购买。"
             }
           },
-          "materialId": "ff7f631ec12ce81724a1",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "6146ee786bb0812b1aee",
+          "frameStatus": "pending"
         },
         {
           "rank": 9,
           "sourceId": "S1R9",
-          "title": "多件套·纯棉磨毛四件套",
-          "product": "多件套",
-          "customer": "杭州绒泰家居科技有限公司",
+          "title": "四季纤维被·控温可机洗免被套",
+          "product": "四季纤维被",
+          "customer": "亚朵生活优选",
           "chain": "直播",
-          "tag": "材质卖点 · 亲肤耐洗",
-          "spend": 22692.03,
-          "ctr": 3.08,
-          "cvr": 3.79,
-          "cpm": 47.77,
-          "duration": "约19s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3laajwaaaqqabehvlwzvbuwaetnmabg2a.f0.mp4?dis_k=e91be964bcc861d76cb05483edcb8883&dis_t=1791179692&m=2d90dc00acb7618d0229a1a3435d18a5&sha256=e885771db1c23a7a8679b001a04f575e4c30e6ba29ad95e919d854663f8cfd3a",
-          "frames": [
-            {
-              "src": "assets/frames/upload-1e8a064183b1702cf777/frame-01.jpg",
-              "time": "1.1s"
-            },
-            {
-              "src": "assets/frames/upload-1e8a064183b1702cf777/frame-02.jpg",
-              "time": "4.6s"
-            },
-            {
-              "src": "assets/frames/upload-1e8a064183b1702cf777/frame-03.jpg",
-              "time": "8.2s"
-            },
-            {
-              "src": "assets/frames/upload-1e8a064183b1702cf777/frame-04.jpg",
-              "time": "11.8s"
-            },
-            {
-              "src": "assets/frames/upload-1e8a064183b1702cf777/frame-05.jpg",
-              "time": "15.6s"
-            }
-          ],
+          "tag": "上新发布 · 控温免被套",
+          "spend": 10766.07,
+          "ctr": 1.64,
+          "cvr": 3.85,
+          "cpm": 294.93,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3v4chuaaerqapq5hg75vb5lyepkxqi6sa.f0.mp4?dis_k=75cc2d6558cf028e9920899c7e34bf02&dis_t=1793229395&m=4e3b6576d22a3a909f0a38a2ef4eee7f&sha256=21e4dcd39dad05b06a0d054408b219d2ed5828fee6719a9288e46e360e078ab0",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手抚磨毛床单特写绒毛，字幕「纯棉四件套触感柔滑」，用亲肤质感抓换床品人群。"
+              "desc": "首帧被子从礼袋抽出铺开，字幕「重磅上新，全新升级」，用新品感抓换季选购人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍旧床单起球、褪色、难洗画面，旁白点出便宜床品越洗越糙的困扰。"
+              "desc": "拍春秋忽冷忽热踢被、厚被闷出汗，旁白「盖厚了闷盖薄了冷」，放大控温难题。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "特写新疆棉磨毛面料与色织工艺，讲吸湿透气、色彩雅致耐脏好清洗。"
+              "desc": "展示控温纤维与可机洗内胆，口播「春秋通用可机洗免被套」，机制回应四季适配。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍铺床、揉搓、机洗三步，前后对比不起球不褪色，证明耐洗。"
+              "desc": "实拍机洗甩干后拍打回蓬，与结团旧被对比，字幕标免被套送礼袋作证据。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述亲肤耐脏好清洗，报直播间换新价，引导进直播间下单承接直播链路。"
+              "desc": "复述一条顶四季，报直播间上新价与礼袋，引导点关注进直播间。"
             }
           },
-          "materialId": "1e8a064183b1702cf777",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "3de982283da6209ec696",
+          "frameStatus": "pending"
         },
         {
           "rank": 10,
           "sourceId": "S1R10",
-          "title": "床单·加绒加厚39.9清仓",
-          "product": "床单",
-          "customer": "深圳市彬炫科技有限公司",
-          "chain": "CID",
-          "tag": "低价钩子 · 清仓紧迫",
-          "spend": 19545.09,
-          "ctr": 2.39,
-          "cvr": 13.86,
-          "cpm": 44.57,
-          "duration": "约51s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3zeb6iaaddeajjlxhlvvbtsie4teqhzca.f0.mp4?dis_k=845b7436b362f281774142d77b39753a&dis_t=1793356012&m=5723b28941c24f62d7eb3dd9644548ab&sha256=a1b9fbf90f15e60f3d0de812c7ef709c5d055daac03203aa75060714a883cc84",
-          "frames": [
-            {
-              "src": "assets/frames/upload-2aac3318335fbc475d6b/frame-01.jpg",
-              "time": "3.1s"
-            },
-            {
-              "src": "assets/frames/upload-2aac3318335fbc475d6b/frame-02.jpg",
-              "time": "12.3s"
-            },
-            {
-              "src": "assets/frames/upload-2aac3318335fbc475d6b/frame-03.jpg",
-              "time": "22.0s"
-            },
-            {
-              "src": "assets/frames/upload-2aac3318335fbc475d6b/frame-04.jpg",
-              "time": "31.8s"
-            },
-            {
-              "src": "assets/frames/upload-2aac3318335fbc475d6b/frame-05.jpg",
-              "time": "42.0s"
-            }
-          ],
+          "title": "四季蚕丝被·子母被拍一发六",
+          "product": "四季蚕丝被",
+          "customer": "上海罗莱家用纺织品有限公司",
+          "chain": "直播",
+          "tag": "组合福利 · 纯蚕丝子母被",
+          "spend": 10694.2,
+          "ctr": 4.87,
+          "cvr": 1.59,
+          "cpm": 267.52,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53lia6caaby4ai6uo5yrvbwwqe4fnadyka.f0.mp4?dis_k=1d5038d83627caa0d86828e2a790667c&dis_t=1792831162&m=3cac0958df30fc1a1331d46ac0a6c6d1&sha256=92bce65b05d13696d2b08445f2b1390e98188ecccbf0c5998dfb3768abb01dfa",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧大字「39.9」压在加绒床单上，字幕「加绒加厚大尺寸」，用低价反差抓价格敏感人群。"
+              "desc": "首帧主播抖开蚕丝被拉出长丝，字幕「拍一发六」，用拉丝视觉与福利数字抓婚房人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍旧床单薄透、起皱、滑动画面，旁白点出便宜床单不保暖不耐磨的困扰。"
+              "desc": "拍旧被板结、婚房挑被无从下手，旁白「结婚喜被挑花眼还怕买贵」，放大选择焦虑。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "手抚磨毛斜纹面料展示厚度，讲防滑耐磨、2X2.3米大尺寸铺得稳。"
+              "desc": "展示100%纯蚕丝填充与二合一子母结构，口播「可水洗蚕丝被四季可用」，机制回应耐用。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍铺床拉扯不滑、揉搓不起球，用厚度与尺寸对照证明耐用。"
+              "desc": "现场点燃蚕丝闻蛋白焦味辨真伪，字幕标检测口，强化纯蚕丝信任证据。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述仅需39.9元加绒加厚，强调清仓限时，引导点击下单承接CID链路。"
+              "desc": "复述拍一发六含全棉套件，报直播间专享价，引导点购物车锁定组合。"
             }
           },
-          "materialId": "2aac3318335fbc475d6b",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "d4f36676a9bd4fc2b1a8",
+          "frameStatus": "pending"
         }
       ]
     },
