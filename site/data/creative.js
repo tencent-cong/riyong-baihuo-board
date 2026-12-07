@@ -4132,765 +4132,544 @@ window.CREATIVE_DATA = {
       "name": "餐厨水具-餐具水具",
       "key": "kitchen-tableware",
       "owner": "",
-      "uploadedAt": "2026-11-09T06:47:48.270Z",
+      "uploadedAt": "2026-12-07T06:17:23.065Z",
       "metrics": {
-        "creativeCount": 101,
-        "ctr": 3.41,
-        "play3s": 22.93,
-        "cvr": 8.71,
-        "cpm": 43.45
+        "creativeCount": 92,
+        "ctr": 3.81,
+        "play3s": 76.45,
+        "cvr": 8.47,
+        "cpm": 46.25
       },
       "sellingWords": [
         {
-          "word": "抗菌防霉",
+          "word": "真空锁鲜不串味",
           "weight": 100
         },
         {
-          "word": "一毛钱一个",
+          "word": "食品级可接触食物",
           "weight": 95
         },
         {
-          "word": "加厚不易破",
+          "word": "一毛钱一个超省",
           "weight": 90
         },
         {
-          "word": "耐高温",
+          "word": "抽取式免撕免剪",
           "weight": 86
         },
         {
-          "word": "密封防串味",
+          "word": "加厚不易破",
           "weight": 82
         },
         {
-          "word": "保温锁温",
+          "word": "防霉防烫易清洁",
           "weight": 78
         },
         {
-          "word": "食品级材质",
+          "word": "多层分格收纳",
           "weight": 74
         },
         {
-          "word": "防滑防烫",
+          "word": "耐高温可微波",
           "weight": 70
         },
         {
-          "word": "不挂油易清洗",
+          "word": "单手开盖不挂油",
           "weight": 66
         },
         {
-          "word": "免手洗省事",
+          "word": "刨丝切片不卡顿",
           "weight": 62
         },
         {
-          "word": "抽取式好拿",
+          "word": "贴合手型不打滑",
           "weight": 58
         },
         {
-          "word": "一物多用",
+          "word": "伸缩适配水槽",
           "weight": 54
         }
       ],
       "painWords": [
         {
-          "word": "筷子发霉",
+          "word": "剩菜串味发干",
           "weight": 92
         },
         {
-          "word": "剩菜串味",
-          "weight": 88
+          "word": "冰箱杂乱难找",
+          "weight": 86
         },
         {
-          "word": "冰箱异味",
-          "weight": 84
-        },
-        {
-          "word": "洗碗油腻",
+          "word": "洗碗伤手起皮",
           "weight": 80
         },
         {
-          "word": "饭菜变凉",
-          "weight": 76
+          "word": "切菜切丝手忙脚乱",
+          "weight": 74
         },
         {
-          "word": "切菜伤手",
-          "weight": 70
+          "word": "桌面骨头残渣难收拾",
+          "weight": 68
+        },
+        {
+          "word": "倒油挂滴弄脏台面",
+          "weight": 62
         }
       ],
       "sellingContext": [
         {
-          "driver": "梅雨回南天·筷子发霉返潮",
-          "need": "想要不发霉、耐高温、能进洗碗机的筷子，母婴家庭尤其在意",
+          "driver": "梅雨回南天·冰箱返潮串味",
+          "need": "剩菜放两天就变味，想要一抽即套、锁鲜不串味的保鲜方案",
           "words": [
-            "抗菌防霉",
-            "耐高温",
-            "食品级材质"
+            "真空锁鲜不串味",
+            "抽取式免撕免剪",
+            "食品级可接触食物"
           ]
         },
         {
-          "driver": "剩菜隔夜·冰箱串味发臭",
-          "need": "想要一拉就套住碗盘、抗菌锁鲜、便宜到不心疼的保鲜罩",
+          "driver": "春节囤货待客·果品零食堆满桌",
+          "need": "客厅要体面又能装，水果零食分层摆放好拿不闷",
           "words": [
-            "一毛钱一个",
-            "密封防串味",
-            "抽取式好拿"
+            "多层分格收纳",
+            "耐高温可微波"
           ]
         },
         {
-          "driver": "三餐后洗碗·油污伤手",
-          "need": "想要加厚不破、贴合不打滑、用完即扔的一次性手套",
+          "driver": "日常做饭高频·备菜洗碗两头忙",
+          "need": "切丝刨皮不卡顿、洗碗不伤手，一套工具省下半小时",
           "words": [
-            "加厚不易破",
-            "免手洗省事",
-            "食品级材质"
+            "刨丝切片不卡顿",
+            "贴合手型不打滑",
+            "加厚不易破"
           ]
         }
       ],
       "scripts": [
-        "冰箱里的细菌比马桶还多？剩菜一定要套上保鲜罩，主动抗菌99%",
-        "一毛钱不到的保鲜罩，7天超长保鲜，素菜不发蔫荤菜留香不变味",
-        "你家的筷子该换了！316不锈钢筷子，防滑防霉不发霉",
-        "后悔没早买！19.9元50个！铝箔保温套，饭菜不怕凉了",
-        "加厚TPE手套，贴合手型不打滑，洗菜做家务干净又实惠",
-        "厨房有它太方便！刨丝切菜顺滑不卡顿，不会做饭也能轻松用"
+        "剩菜放五天还跟新的一样，秘密就是这个保鲜罩",
+        "冰箱里的细菌比马桶还多？剩菜一定要套上保鲜罩",
+        "请大数据推给需要的人，这个保鲜罩一毛钱一个",
+        "还在用塑料袋保鲜吗？铝箔真空袋避光隔氧不串味",
+        "做家务怕伤手，这款加厚手套防穿刺还贴合",
+        "装带汤的菜怕洒，这螺纹深盘防烫防滑还装得下"
       ],
       "keyPoints": [
         {
           "title": "钩子/强对比",
-          "desc": "首帧怼发霉旧筷/臭冰箱，配「细菌比马桶还多」制造反差，3秒锁住主妇"
+          "desc": "首帧怼脸拍冰箱里发干剩菜，下一秒套上保鲜罩水珠挂壁，反差直击囤菜人群"
         },
         {
           "title": "节点/季节痛点",
-          "desc": "绑梅雨回南天讲筷子发霉，绑秋冬讲饭菜变凉，绑饭点讲剩菜串味"
+          "desc": "绑定梅雨返潮与春节囤货，放大串味、桌面堆满、待客没处放三层焦虑"
         },
         {
           "title": "福利/紧迫",
-          "desc": "用「一毛钱一个」「19.9元50个」低价锚点，叠加限时特价与厂家直发"
+          "desc": "用一毛钱一个、19.9元50个、拍一发八做价格锚点，限时秒杀催单"
         },
         {
           "title": "明星/IP",
-          "desc": "以冯唐出品纯钛杯、德国精工、母婴食品级等背书建信任，弱化品牌名"
+          "desc": "无强明星背书，靠工厂直发、官方正品、检测报告与实拍对比建信任"
         }
       ],
       "topMaterials": [
         {
           "rank": 1,
           "sourceId": "S1R1",
-          "title": "保鲜膜套·一毛钱一个抗菌保鲜罩",
-          "product": "保鲜膜套",
+          "title": "带封口保鲜袋·送真空泵锁鲜",
+          "product": "带封口保鲜袋",
           "customer": "麦司肯",
           "chain": "直播",
-          "tag": "低价钩子 · 抗菌锁鲜",
-          "spend": 71626.56,
-          "ctr": 5.6,
-          "cvr": 9.74,
-          "cpm": 84.16,
-          "duration": "约265s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53xmb7oaadtmahhbhggjvbtoye665qh52a.f0.mp4?dis_k=50604deb70fe67d1d9cb0e84b7ea19c6&dis_t=1793426533&m=7628a966a6150028c6d72d0f5dd52d6c&sha256=8d6aae08a99015ac1424d2e9b582d2a81199116fcb1925842e1edaa02f67caa6",
-          "frames": [
-            {
-              "src": "assets/frames/upload-1af0f1ab1602fdec6242/frame-01.jpg",
-              "time": "15.9s"
-            },
-            {
-              "src": "assets/frames/upload-1af0f1ab1602fdec6242/frame-02.jpg",
-              "time": "63.7s"
-            },
-            {
-              "src": "assets/frames/upload-1af0f1ab1602fdec6242/frame-03.jpg",
-              "time": "114.2s"
-            },
-            {
-              "src": "assets/frames/upload-1af0f1ab1602fdec6242/frame-04.jpg",
-              "time": "164.6s"
-            },
-            {
-              "src": "assets/frames/upload-1af0f1ab1602fdec6242/frame-05.jpg",
-              "time": "217.7s"
-            }
-          ],
+          "tag": "功能演示 · 真空锁鲜",
+          "spend": 34122.24,
+          "ctr": 6.13,
+          "cvr": 14.95,
+          "cpm": 766.71,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b534acqyaafgqaj4vpm25vb7yaebtqakdca.f0.mp4?dis_k=6433fade95e1b312f7a9c3eeea4a0b63&dis_t=1795582855&m=e2f573c7aaf85874c0f0bcf04c1c8909&sha256=7d0fd53cdf894f49be4caf74c08652e3b1ab5ec91a9a354ca5c5cdadeb2fe122",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧怼满桌剩菜与发臭冰箱，字幕「请大数据推给需要的人」，一句「一毛钱一个」制造低价反差，抓住精打细算的主妇。"
+              "desc": "首帧手持鼓胀塑料袋与真空袋并排，口播「食品级送真空泵」，反差抓囤菜党。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头扫过没盖的剩菜、串味的冰箱隔层，旁白点出细菌比马桶还多，传统保鲜膜撕不开、盖不严的窘境被放大。"
+              "desc": "冷冻肉冻出冰碴、菜叶发黄，普通袋漏气串味，放大浪费食材的焦虑。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "手抽一张保鲜罩，一拉一套罩住碗盘，展示抗菌99%与加厚材质，强调通用菜罩，把低价与卫生价值同时锚定。"
+              "desc": "装肉放泵一抽即扁，展示加厚袋壁与封口条，讲隔绝空气抗氧化。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "前后对照：套前剩菜发蔫、套后五天如新，再切冰箱整齐画面，多碗盘通用演示，强化锁鲜可信度。"
+              "desc": "同块肉两袋对照，七天后真空袋仍红润，普通袋发暗，给可视证据。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述一毛钱一个、抗菌锁鲜，喊出限时特价速抢，引导点购物车下单，承接直播链路转化。"
+              "desc": "复述送泵锁鲜，报直播到手价，引导点购物袋下单。"
             }
           },
-          "materialId": "1af0f1ab1602fdec6242",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "6fb79fc5e46d633c71ed",
+          "frameStatus": "pending"
         },
         {
           "rank": 2,
           "sourceId": "S1R2",
-          "title": "户外净水工具·应急净水片囤货",
-          "product": "户外净水工具",
-          "customer": "厦门步金云网络科技有限公司",
-          "chain": "小店",
-          "tag": "应急场景 · 净化水质",
-          "spend": 44121.38,
-          "ctr": 4.84,
-          "cvr": 19.92,
-          "cpm": 152.06,
-          "duration": "约82s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53pyayoaab4qanndg56fvbw7qeq57adb2a.f0.mp4?dis_k=411157147661bf41b74537f1ec6030d9&dis_t=1792823714&m=fd7489e1da0c9be508eae63499a6c511",
-          "frames": [
-            {
-              "src": "assets/frames/upload-308dd90919ffb22fedf0/frame-01.jpg",
-              "time": "4.9s"
-            },
-            {
-              "src": "assets/frames/upload-308dd90919ffb22fedf0/frame-02.jpg",
-              "time": "19.8s"
-            },
-            {
-              "src": "assets/frames/upload-308dd90919ffb22fedf0/frame-03.jpg",
-              "time": "35.4s"
-            },
-            {
-              "src": "assets/frames/upload-308dd90919ffb22fedf0/frame-04.jpg",
-              "time": "51.1s"
-            },
-            {
-              "src": "assets/frames/upload-308dd90919ffb22fedf0/frame-05.jpg",
-              "time": "67.6s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧浑浊泥水倒入杯中，字幕「野外没干净水怎么办」，强对比制造焦虑，抓住露营与应急储备人群。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "展示户外溪水、停水断水场景，旁白强调喝生水风险，传统烧水煮沸耗时又不便，需求被放大。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "投入一片净水片，清水迅速澄清，讲高效净化直饮，守护家庭饮水健康，把应急刚需与安心感绑定。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "前后对照：浑浊水与净化后清水并排，计时展示见效速度，再演示随身携带，强化可信与便携。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述高效净化、家庭应急必备，喊出现在囤货更安心，引导点小店下单储备。"
-            }
-          },
-          "materialId": "308dd90919ffb22fedf0",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 3,
-          "sourceId": "S1R3",
           "title": "瓜果刨·刨丝切菜顺滑不卡顿",
           "product": "瓜果刨",
           "customer": "淦时",
           "chain": "CID",
-          "tag": "厨房神器 · 顺滑不卡顿",
-          "spend": 39196.99,
-          "ctr": 1.27,
-          "cvr": 18.27,
-          "cpm": 206.71,
-          "duration": "约147s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53hyahcaaa3qafutthmbvbupqeoe7aa4ka.f0.mp4?dis_k=de5698a4e83c3fea66add3416472c3a8&dis_t=1792203538&m=75db0a96e5b539b3183665e18f6ceb55&sha256=c89c71436d539a5076d6583d4ed27b85608a3169d8a2086f5c53650623d1cd1e",
-          "frames": [
-            {
-              "src": "assets/frames/upload-5e16b31b16549923e9a6/frame-01.jpg",
-              "time": "8.8s"
-            },
-            {
-              "src": "assets/frames/upload-5e16b31b16549923e9a6/frame-02.jpg",
-              "time": "35.2s"
-            },
-            {
-              "src": "assets/frames/upload-5e16b31b16549923e9a6/frame-03.jpg",
-              "time": "63.0s"
-            },
-            {
-              "src": "assets/frames/upload-5e16b31b16549923e9a6/frame-04.jpg",
-              "time": "90.9s"
-            },
-            {
-              "src": "assets/frames/upload-5e16b31b16549923e9a6/frame-05.jpg",
-              "time": "120.2s"
-            }
-          ],
+          "tag": "场景演示 · 省力快切",
+          "spend": 28902.01,
+          "ctr": 1.35,
+          "cvr": 18.58,
+          "cpm": 232.25,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53hyahcaaa3qafutthmbvbupqeoe7aa4ka.f0.mp4?dis_k=5f7a2c7215e5ea9d2c4a23877c1160f4&dis_t=1785146358&m=75db0a96e5b539b3183665e18f6ceb55&sha256=c89c71436d539a5076d6583d4ed27b85608a3169d8a2086f5c53650623d1cd1e",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧一刀刨下整根萝卜丝，字幕「厨房有它太方便」，顺滑画面制造反差，抓住怕切菜的新手与宝妈。"
+              "desc": "首帧土豆丝瀑布落下，口播「厨房有它太方便」，抓做饭手慢人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "展示传统菜刀切丝粗细不均、卡顿打滑、易伤手，旁白吐槽费时费力，放大不会做饭人群的挫败感。"
+              "desc": "刀切土豆丝粗细不匀、打滑伤手，备菜半小时上桌五分钟的落差。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "瓜果刨出场，一推成丝、一削成片，讲刨丝切菜顺滑不卡顿，不会做饭也能轻松用，价值锚点清晰。"
+              "desc": "瓜果刨贴土豆一推成丝，展示刀齿与护手器，讲顺滑不卡顿。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "连续刨土豆、黄瓜、葱丝，前后对照粗细均匀，展示不伤手与清洗方便，多食材演示强化实用。"
+              "desc": "连刨三根不断丝，冲水即净，切丝切片切块三用同框对照。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述一器多用、顺滑省力，喊出官方正品加急发货，引导点链接下单，承接CID转化。"
+              "desc": "复述不会做饭也能用，报活动价包邮，引导点链接下单。"
             }
           },
-          "materialId": "5e16b31b16549923e9a6",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "193a3cc5a2e4d9831e3b",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 3,
+          "sourceId": "S1R3",
+          "title": "果篮·多层分格待客收纳",
+          "product": "果篮",
+          "customer": "奇麟",
+          "chain": "CID",
+          "tag": "场景痛点 · 收纳体面",
+          "spend": 27503.79,
+          "ctr": 3.82,
+          "cvr": 1.39,
+          "cpm": 63.68,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53aqageaaadqafzuijmfvrubaemicaaysa.f0.mp4?dis_k=ab6255fb318cf03618be1114fb5ebf74&dis_t=1795767858&m=2d8393d3c36669c04e5c6d784d2d57cf&sha256=51c282b0814dca3ea42501d769e6ccaffd2dd414eaac413d94748bef7ed7b114",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧茶几堆满橘子瓜子袋，口播「过年没处放」，抓待客收纳人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "果皮纸袋摊一桌、拿取翻找，客人来了显乱，传统果盘装不下。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "金属多层果篮入画，分层摆果、镂空透气，讲结实耐看。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "一层水果一层零食分格摆放，单手拎起不散，客厅全景收尾。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "复述敞开好拿体面，报到手价，引导点购物车。"
+            }
+          },
+          "materialId": "e8a89a58a1b35004edda",
+          "frameStatus": "pending"
         },
         {
           "rank": 4,
           "sourceId": "S1R4",
-          "title": "陶瓷筷子·夹菜挑刺两用防霉",
-          "product": "陶瓷筷子",
-          "customer": "鲤跃(广州)品牌管理有限公司",
-          "chain": "直播",
-          "tag": "母婴食品级 · 防滑防霉",
-          "spend": 37787.13,
-          "ctr": 4.62,
-          "cvr": 8.83,
-          "cpm": 139.74,
-          "duration": "约174s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53xaau2aab7mah6ogwofvbvoaejw4actka.f0.mp4?dis_k=85f60f99886c74248f951d091537dfa1&dis_t=1792488032&m=d06ca491c6d3aa7af0435f59a7cd0067",
-          "frames": [
-            {
-              "src": "assets/frames/upload-3d5a8d8883627ae2d079/frame-01.jpg",
-              "time": "10.4s"
-            },
-            {
-              "src": "assets/frames/upload-3d5a8d8883627ae2d079/frame-02.jpg",
-              "time": "41.8s"
-            },
-            {
-              "src": "assets/frames/upload-3d5a8d8883627ae2d079/frame-03.jpg",
-              "time": "74.9s"
-            },
-            {
-              "src": "assets/frames/upload-3d5a8d8883627ae2d079/frame-04.jpg",
-              "time": "107.9s"
-            },
-            {
-              "src": "assets/frames/upload-3d5a8d8883627ae2d079/frame-05.jpg",
-              "time": "142.8s"
-            }
-          ],
+          "title": "一次性手套·加厚防穿刺不伤手",
+          "product": "一次性手套",
+          "customer": "邵阳市大祥区赴星澜百货店(个体工商户)",
+          "chain": "小店",
+          "tag": "痛点演示 · 护手耐用",
+          "spend": 21818.21,
+          "ctr": 2.06,
+          "cvr": 17.92,
+          "cpm": 35.46,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53peavcaabniah2jwwmzvbw6iekf4qcuka.f0.mp4?dis_k=26c497d48335ed1e3747019cbe60d5b9&dis_t=1795862907&m=6bbe300d3772f8c33a93f26594ae5af3&sha256=a4525052f4bacfd4a121515e3e9b69cc2e819f72d01a351d00f9180cc49554e4",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧特写发霉木筷与黑斑，字幕「你家的筷子该换了」，强对比制造不适，抓住母婴与注重卫生的家庭。"
+              "desc": "首帧双手泡在洗洁精泡沫里发红起皮，口播「做家务怕伤手」，抓主妇。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头展示旧筷开裂藏污、遇潮发霉，旁白点出普通木筷难清洗易生菌，传统方案失效，换筷需求被放大。"
+              "desc": "徒手刷锅油污糊手、指甲缝藏污，薄手套一扯就破，痛点被放大。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "陶瓷筷出场，展示玉瓷质地、耐高温防滑防霉，细长轻巧两用筷，夹菜挑刺全搞定，把健康与实用同时锚定。"
+              "desc": "加厚TPE手套上手，拉扯回弹不破，讲防穿刺贴合手型。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "夹滑溜丸子不打滑、开水烫不变形、一冲即净，前后对照旧筷污渍，强化防霉易清洗证据。"
+              "desc": "戴手套抓麻辣小龙虾、洗菜切肉，脱下手仍干净，多场景对照。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述母婴食品级、防滑防霉，喊出直播专属价，引导点购物车下单，承接直播链路。"
+              "desc": "复述抽取式方便实惠，报到手数量，引导小店下单。"
             }
           },
-          "materialId": "3d5a8d8883627ae2d079",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "d9fcf1505de5e56c60e4",
+          "frameStatus": "pending"
         },
         {
           "rank": 5,
           "sourceId": "S1R5",
-          "title": "饭菜罩·铝箔锁温大小通用",
-          "product": "饭菜罩",
-          "customer": "武汉洪山敏睿电子商务工作室(个体工商户)",
-          "chain": "小店",
-          "tag": "厂家直销 · 持久锁温",
-          "spend": 33143.28,
-          "ctr": 2.67,
-          "cvr": 19.76,
-          "cpm": 124.72,
-          "duration": "约179s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53pubkqaaca4ahtuguf5vbq7ievb6qfkca.f0.mp4?dis_k=4262a6b4d0e4b75559ae146482a50c5e&dis_t=1792463231&m=995bfa0ab7d8be2cb0acb5c2097f57c2",
-          "frames": [
-            {
-              "src": "assets/frames/upload-596b9829a2ba0425e666/frame-01.jpg",
-              "time": "10.7s"
-            },
-            {
-              "src": "assets/frames/upload-596b9829a2ba0425e666/frame-02.jpg",
-              "time": "43.0s"
-            },
-            {
-              "src": "assets/frames/upload-596b9829a2ba0425e666/frame-03.jpg",
-              "time": "77.0s"
-            },
-            {
-              "src": "assets/frames/upload-596b9829a2ba0425e666/frame-04.jpg",
-              "time": "111.0s"
-            },
-            {
-              "src": "assets/frames/upload-596b9829a2ba0425e666/frame-05.jpg",
-              "time": "146.8s"
-            }
-          ],
+          "title": "保鲜膜套·一毛钱一个抗菌罩",
+          "product": "保鲜膜套",
+          "customer": "麦司肯",
+          "chain": "直播",
+          "tag": "价格钩子 · 抗菌锁鲜",
+          "spend": 21798.8,
+          "ctr": 3.12,
+          "cvr": 21.74,
+          "cpm": 134.56,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3auacgaaalmaij46nkrvbubieemcqai2a.f0.mp4?dis_k=6a11d45ca35a9771189a65c4f2f148f7&dis_t=1791862692&m=69440f28eb61d89451806edf7d7c6794&sha256=0081b994fed77be422763d8d9794e803be2e5621b01cb3472aff029330ee587d",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧一桌热菜冒热气，字幕「源头厂家今日特价」，直给低价，抓住做饭家庭与外卖场景用户。"
+              "desc": "首帧撕开保鲜膜套失败，口播「请大数据推给需要的人」，抓剩菜党。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "展示饭菜很快变凉、苍蝇灰尘落菜、剩菜没处盖，旁白吐槽传统盘子盖不严，锁温防尘需求被放大。"
+              "desc": "保鲜膜粘手撕不齐、碗口盖不严，剩菜隔夜发干串味，痛点具体。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "铝箔保温套出场，一拉罩住大小碗盘，讲食品级铝箔持久锁温、防尘防串味，把保温与卫生价值锚定。"
+              "desc": "抽取式膜套一拉一套，松紧口贴合碗沿，讲抗菌99%食品级。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "前后对照：罩前饭菜冒凉气、罩后温度保持，演示大小通用一罩多用，再展示收纳方便。"
+              "desc": "连套三个不同碗盘不滑落，冰箱内整齐排列，给可视证据。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述厂家直销、持久锁温，喊出今日特价速来抢购，引导点小店下单。"
+              "desc": "复述一毛钱一个，报限时秒杀价，引导直播间下单。"
             }
           },
-          "materialId": "596b9829a2ba0425e666",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "70fbf875b64c3a1b6d44",
+          "frameStatus": "pending"
         },
         {
           "rank": 6,
           "sourceId": "S1R6",
-          "title": "醋壶·玻璃油壶倒油不挂油",
+          "title": "醋壶·一提开盖倒油不挂滴",
           "product": "醋壶",
-          "customer": "优勤",
+          "customer": "三门峡市湖滨区金月传媒有限公司",
           "chain": "小店",
-          "tag": "通透好辨认 · 不挂油",
-          "spend": 32372.35,
-          "ctr": 2.22,
-          "cvr": 9.98,
-          "cpm": 61.57,
-          "duration": "约45s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53qiagyaaakqajr53p6bvbvaqensbaa3ca.f0.mp4?dis_k=9a7172f11586b7c2cef7922d842cecc6&dis_t=1788850242&m=a26e09633255673e77918ebca32e2445&sha256=cf678dab514cfe0a371e5f0ce00ebe6a1a631f16b6a5b074525befa6bf676da3",
-          "frames": [
-            {
-              "src": "assets/frames/upload-6df3bfcdd4a3dd79645b/frame-01.jpg",
-              "time": "2.7s"
-            },
-            {
-              "src": "assets/frames/upload-6df3bfcdd4a3dd79645b/frame-02.jpg",
-              "time": "10.7s"
-            },
-            {
-              "src": "assets/frames/upload-6df3bfcdd4a3dd79645b/frame-03.jpg",
-              "time": "19.3s"
-            },
-            {
-              "src": "assets/frames/upload-6df3bfcdd4a3dd79645b/frame-04.jpg",
-              "time": "27.8s"
-            },
-            {
-              "src": "assets/frames/upload-6df3bfcdd4a3dd79645b/frame-05.jpg",
-              "time": "36.7s"
-            }
-          ],
+          "tag": "功能演示 · 防漏不挂油",
+          "spend": 18444.62,
+          "ctr": 3.68,
+          "cvr": 11.93,
+          "cpm": 54.47,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53aqajsaaaseadeyh6pnvbubaetecabgka.f0.mp4?dis_k=d93ceb408b6d268cd6fdd7775da80264&dis_t=1795074967&m=12cb436dbde0ceaed4a3be5eed5ee1f8",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧油壶倒油挂壁滴漏、瓶身油腻，字幕「倒油不挂油」，反差画面抓住常下厨的主妇。"
+              "desc": "首帧油瓶口挂油滴到台面，口播「单手轻松倒油」，抓下厨人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "展示旧油瓶口积油、难清洗、看不清余量，旁白吐槽打理费劲，传统油壶挂油痛点被放大。"
+              "desc": "大桶油倒多倒少难控、瓶身油腻打滑，台面一圈油渍难擦。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "玻璃油罐出场，通透好辨认，倒油不挂油，讲不锈钢油嘴与密封防漏，打理轻松，价值锚点清晰。"
+              "desc": "一提开盖单手倒油，雾化喷头细密均匀，讲避光材质不挂滴。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "连续倒油演示断油利落、瓶口干净，前后对照旧瓶油污，再展示装酱油醋通用。"
+              "desc": "倒油后瓶口干净无滴落，喷油煎蛋均匀铺锅，前后对照。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述通透好辨认、不挂油易打理，喊出下单福利，引导点小店下单。"
+              "desc": "复述两用防漏，报活动价包邮，引导点小店链接。"
             }
           },
-          "materialId": "6df3bfcdd4a3dd79645b",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "5d2e744cb5086bc1890f",
+          "frameStatus": "pending"
         },
         {
           "rank": 7,
           "sourceId": "S1R7",
-          "title": "切菜器·三合一削皮切葱丝",
-          "product": "切菜器",
-          "customer": "兴义羽逸百货经营部(个体工商户)",
-          "chain": "CID",
-          "tag": "视频同款 · 加急发货",
-          "spend": 31706.42,
-          "ctr": 2.52,
-          "cvr": 9.96,
-          "cpm": 34.44,
-          "duration": "约147s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53hyahcaaa3qafutthmbvbupqeoe7aa4ka.f0.mp4?dis_k=de5698a4e83c3fea66add3416472c3a8&dis_t=1792203538&m=75db0a96e5b539b3183665e18f6ceb55&sha256=c89c71436d539a5076d6583d4ed27b85608a3169d8a2086f5c53650623d1cd1e",
-          "frames": [
-            {
-              "src": "assets/frames/upload-caddec574cfe2f960b20/frame-01.jpg",
-              "time": "8.8s"
-            },
-            {
-              "src": "assets/frames/upload-caddec574cfe2f960b20/frame-02.jpg",
-              "time": "35.2s"
-            },
-            {
-              "src": "assets/frames/upload-caddec574cfe2f960b20/frame-03.jpg",
-              "time": "63.0s"
-            },
-            {
-              "src": "assets/frames/upload-caddec574cfe2f960b20/frame-04.jpg",
-              "time": "90.9s"
-            },
-            {
-              "src": "assets/frames/upload-caddec574cfe2f960b20/frame-05.jpg",
-              "time": "120.2s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧一刀削皮一刀切葱丝，字幕「视频同款官方正品」，动作利落制造反差，抓住爱做家常菜人群。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "展示菜刀切葱丝粗细不匀、削皮打滑伤手，旁白吐槽备菜费时，传统工具低效痛点被放大。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "三合一神器出场，削皮、刨丝、切葱丝一器搞定，讲不锈钢刀口顺滑不卡顿，把省时省力锚定。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "连续演示削土豆皮、切葱丝、刨丝，前后对照均匀度，展示清洗方便与不伤手。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述一器三用、官方正品，喊出现在下单加急发货，引导点链接下单，承接CID。"
-            }
-          },
-          "materialId": "caddec574cfe2f960b20",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 8,
-          "sourceId": "S1R8",
-          "title": "一次性手套·TPE加厚不破",
-          "product": "一次性手套",
-          "customer": "杭州沃仲贸易有限公司",
-          "chain": "CID",
-          "tag": "加厚耐用 · 家用省心",
-          "spend": 27795.1,
-          "ctr": 5.31,
-          "cvr": 9.15,
-          "cpm": 24.83,
-          "duration": "约154s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b536ab4aaadquammc7aajvbt4aeydyahqca.f0.mp4?dis_k=5982c4c2568114186ef3e534e4bbf60e&dis_t=1794127657&m=e95e10aaee04e65d721053f8135d8cc7&sha256=e34eea1a9249f0ae65ca78d2768a1fdef614c807af0fa84e554bfc082c67d5d7",
-          "frames": [
-            {
-              "src": "assets/frames/upload-244e703b412c1cb56ebd/frame-01.jpg",
-              "time": "9.3s"
-            },
-            {
-              "src": "assets/frames/upload-244e703b412c1cb56ebd/frame-02.jpg",
-              "time": "37.1s"
-            },
-            {
-              "src": "assets/frames/upload-244e703b412c1cb56ebd/frame-03.jpg",
-              "time": "66.4s"
-            },
-            {
-              "src": "assets/frames/upload-244e703b412c1cb56ebd/frame-04.jpg",
-              "time": "95.7s"
-            },
-            {
-              "src": "assets/frames/upload-244e703b412c1cb56ebd/frame-05.jpg",
-              "time": "126.6s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧戴手套拌菜、洗碗，字幕「弹性好不破」，拉扯手套回弹画面制造反差，抓住做饭做家务人群。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "展示普通手套一扯就破、油污渗手、洗碗伤手，旁白吐槽不贴合打滑，传统方案失效痛点被放大。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "TPE手套出场，拉伸展示弹性好不破，讲贴合手型不打滑，做饭拌菜打扫卫生家用超省心，价值锚定。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "装满水拉扯不破、抓滑溜食材不打滑，前后对照普通手套破损，再演示一撕即脱。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述加厚不破、干净省心，喊出实惠囤货价，引导点链接下单，承接CID。"
-            }
-          },
-          "materialId": "244e703b412c1cb56ebd",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 9,
-          "sourceId": "S1R9",
-          "title": "耐热玻璃公道杯·免开盖360出汤",
-          "product": "耐热玻璃公道杯",
-          "customer": "四会市青玉坊珠宝店(个体工商户)",
-          "chain": "小店",
-          "tag": "高硼硅耐高温 · 滤渣",
-          "spend": 24531.48,
-          "ctr": 1.95,
-          "cvr": 15.63,
-          "cpm": 46.5,
-          "duration": "约238s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3cea4gaabiqamxs5unnvbueieymiqdq2a.f0.mp4?dis_k=1898aa029a8277ef3a229bad498ee279&dis_t=1790249076",
-          "frames": [
-            {
-              "src": "assets/frames/upload-ca03d7d1100c7a945c7a/frame-01.jpg",
-              "time": "14.3s"
-            },
-            {
-              "src": "assets/frames/upload-ca03d7d1100c7a945c7a/frame-02.jpg",
-              "time": "57.1s"
-            },
-            {
-              "src": "assets/frames/upload-ca03d7d1100c7a945c7a/frame-03.jpg",
-              "time": "102.4s"
-            },
-            {
-              "src": "assets/frames/upload-ca03d7d1100c7a945c7a/frame-04.jpg",
-              "time": "147.6s"
-            },
-            {
-              "src": "assets/frames/upload-ca03d7d1100c7a945c7a/frame-05.jpg",
-              "time": "195.2s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧茶汤从月牙口360度流出，字幕「免开盖轻松泡茶」，顺滑出汤制造反差，抓住爱喝茶的居家用户。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "展示传统茶具开盖烫手、茶渣满杯、出汤洒桌，旁白吐槽泡茶繁琐，传统方案失效痛点被放大。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "公道杯出场，茶漏一体免开盖，高硼硅耐高温，细密滤网过滤茶渣，把便捷与通透同时锚定。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "连续出汤演示不洒不漏、滤网挡渣，前后对照普通杯茶渣漂浮，再展示加厚耐烫。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述免开盖、耐高温滤渣，喊出小店专属价，引导点链接下单。"
-            }
-          },
-          "materialId": "ca03d7d1100c7a945c7a",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 10,
-          "sourceId": "S1R10",
           "title": "保鲜盒·冰箱收纳防串味",
           "product": "保鲜盒",
           "customer": "淦时",
           "chain": "CID",
-          "tag": "收纳整洁 · 防串味",
-          "spend": 21350.13,
-          "ctr": 3.21,
-          "cvr": 14.15,
-          "cpm": 293.83,
-          "duration": "约112s",
+          "tag": "场景痛点 · 整洁收纳",
+          "spend": 16047.53,
+          "ctr": 3.12,
+          "cvr": 14.44,
+          "cpm": 308.96,
+          "duration": "未提供",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53z4ao6aaa7eagik4mebubvtye57hqb32a.f0.mp4?dis_k=5ed4fcd0bf2700d71960db5880690064&dis_t=1754041163&sha256=be19007b4e32f14e11d7d5d269748bf26664328818937bce32742b1e4a5f9b4f&m=e72184ee1b94648acfacfb4c4049fd89",
-          "frames": [
-            {
-              "src": "assets/frames/upload-218494a1492c8d7f583d/frame-01.jpg",
-              "time": "6.7s"
-            },
-            {
-              "src": "assets/frames/upload-218494a1492c8d7f583d/frame-02.jpg",
-              "time": "26.8s"
-            },
-            {
-              "src": "assets/frames/upload-218494a1492c8d7f583d/frame-03.jpg",
-              "time": "48.0s"
-            },
-            {
-              "src": "assets/frames/upload-218494a1492c8d7f583d/frame-04.jpg",
-              "time": "69.3s"
-            },
-            {
-              "src": "assets/frames/upload-218494a1492c8d7f583d/frame-05.jpg",
-              "time": "91.6s"
-            }
-          ],
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧打开杂乱冰箱、异味扑面，字幕「老婆买的收纳盒太好用了」，生活化反差抓住主妇与上班族。"
+              "desc": "首帧冰箱门一开杂物倾倒，口播「老婆买的收纳盒太好用」，抓家庭主妇。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "展示冰箱食材混放、串味发臭、找东西翻半天，旁白吐槽保鲜差，传统塑料袋方案失效痛点被放大。"
+              "desc": "剩菜套袋堆叠、汤水漏到隔板，找东西翻半天还串味。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "保鲜盒出场，分层收纳、四面卡扣密封，讲保鲜防串味还能让冰箱更整洁，把收纳与保鲜价值锚定。"
+              "desc": "透明保鲜盒叠放，扣盖密封，讲保鲜防串味让冰箱整洁。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "前后对照：收纳前杂乱、收纳后整齐可堆叠，装汤汁倒置不漏，展示密封证据。"
+              "desc": "同款盒装不同菜叠三层不塌，抽出即取，冰箱前后对比。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述密封防串味、冰箱更整洁，喊出下单福利，引导点链接下单，承接CID。"
+              "desc": "复述整洁好找，报组合价，引导CID链接下单。"
             }
           },
-          "materialId": "218494a1492c8d7f583d",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "5318bbd7c3319a150305",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 8,
+          "sourceId": "S1R8",
+          "title": "不锈钢筷子·防滑防霉耐高温",
+          "product": "不锈钢筷子",
+          "customer": "岳阳市云溪区郁柯莺百货商行(个体工商户)",
+          "chain": "小店",
+          "tag": "材质卖点 · 防霉易洁",
+          "spend": 14141.02,
+          "ctr": 1.73,
+          "cvr": 13.85,
+          "cpm": 119.95,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3gybuaaad6macwpwv4bvbsnqeia3agqca.f0.mp4?dis_k=19b1025a38e073d3e567582c0c074d28&dis_t=1792437716&m=b66a6c55fc34aee74273668529885cce&sha256=f6a89265e1f7a53a08afae49e6ee408e40676f4e6c591146bf5dc73428b99a03",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧木筷发黑长霉点特写，口播「精选316不锈钢」，抓换筷人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "木筷用久发霉、夹菜打滑、烫锅边易焦，传统筷子藏污难洗。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "不锈钢筷上手，圆头防滑夹豆不落，中空隔热不烫手。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "夹花生米、捞面条、冲水一擦即净，多场景对照验证。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "复述防霉耐高温，报加厚高档价，引导小店下单。"
+            }
+          },
+          "materialId": "c53cc8cb5363b188b8da",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 9,
+          "sourceId": "S1R9",
+          "title": "一次性塑料杯·加厚航空杯待客",
+          "product": "一次性塑料杯",
+          "customer": "高唐县纽康诗百货店(个体工商户)",
+          "chain": "小店",
+          "tag": "场景演示 · 厚实不软",
+          "spend": 11288.56,
+          "ctr": 2.67,
+          "cvr": 28.33,
+          "cpm": 139.37,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3uaad6aaatyagf2yjobvrviaeh6qaap2a.f0.mp4?dis_k=8930bcfa91f2b5faf24a1c5b67fe939a&dis_t=1795775828&m=6908d29122dd60714e72fe4f06b25c88&sha256=f89d90a7ba758e50fac7f6ca80b2102bc7d2e213bdd9d8e93db2c65b366594a1",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧捏扁软塌塑料杯洒水，口播「以后家里就用这种航空杯」，抓待客人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "薄杯倒热水变形、端拿软趴趴，客人多洗杯又费事。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "加厚航空杯上手捏不塌，倒满茶水端拿稳，讲可重复使用。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "倒开水不变形、叠放收纳、冲洗再用，三组对照展示。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "复述厚实招待体面，报百只装价，引导小店下单。"
+            }
+          },
+          "materialId": "e21cd08e06bcb7c75838",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 10,
+          "sourceId": "S1R10",
+          "title": "饭菜罩·铝箔保温锁住原鲜",
+          "product": "饭菜罩",
+          "customer": "义乌市承超商贸商行",
+          "chain": "小店",
+          "tag": "功能演示 · 保温保鲜",
+          "spend": 11007.24,
+          "ctr": 2.94,
+          "cvr": 18.59,
+          "cpm": 62.72,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b535ibfaaaczuagryxci5vbt2qekdvaeuca.f0.mp4?dis_k=d972201162b8b516dcf2b42542c336b6&dis_t=1795080367&m=1778f68d0d34546dc8faa27b5ea47411&sha256=35349bef93a14698ca8eaa1466853b3b52cae61491bc714ac16ee2b620d30809",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧揭开保鲜膜菜已凉透，口播「告别传统保鲜方式」，抓做饭家庭。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "等家人回家菜凉回锅、保鲜膜粘菜汤漏气，串味又费事。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "铝箔罩一拉套住盘碗，弹性收口贴合，讲锁住原鲜保温。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "套罩后手背贴罩仍温热，适配大碗小盘，多容器对照。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "复述适配各类容器，报19.9元50个，引导小店下单。"
+            }
+          },
+          "materialId": "585e6eafbe1870aeb362",
+          "frameStatus": "pending"
         }
       ]
     },
