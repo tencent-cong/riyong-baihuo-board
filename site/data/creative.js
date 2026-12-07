@@ -3,7 +3,7 @@
 window.CREATIVE_DATA = {
   "meta": {
     "period": "2026年7月（全量2,494条素材）",
-    "dataUpdatedAt": "2026-11-27",
+    "dataUpdatedAt": "2026-12-07",
     "frameUpdatedAt": "2026-12-07T01:19:10.614958+00:00",
     "owner": "创意分析组"
   },
@@ -3055,766 +3055,766 @@ window.CREATIVE_DATA = {
       "name": "餐厨水具-厨具",
       "key": "kitchen-cookware",
       "owner": "",
-      "uploadedAt": "2026-11-09T04:15:11.758Z",
+      "uploadedAt": "2026-12-07T06:13:23.734Z",
       "metrics": {
-        "creativeCount": 89,
-        "ctr": 3.28,
-        "play3s": 31.5,
-        "cvr": 5.6,
-        "cpm": 110
+        "creativeCount": 98,
+        "ctr": 3.51,
+        "play3s": 76.36,
+        "cvr": 4.27,
+        "cpm": 41.63
       },
       "sellingWords": [
         {
-          "word": "0涂层",
+          "word": "0涂层不粘",
           "weight": 100
         },
         {
-          "word": "无涂层不粘",
-          "weight": 96
-        },
-        {
-          "word": "深层氮化防锈",
-          "weight": 92
-        },
-        {
-          "word": "物理不粘",
-          "weight": 88
-        },
-        {
-          "word": "纯钛/钛合金",
-          "weight": 84
-        },
-        {
           "word": "干烧不裂",
-          "weight": 80
-        },
-        {
-          "word": "耐高温",
-          "weight": 76
-        },
-        {
-          "word": "一冲即净",
-          "weight": 72
-        },
-        {
-          "word": "少油烟",
-          "weight": 68
-        },
-        {
-          "word": "手工锻打",
-          "weight": 64
+          "weight": 95
         },
         {
           "word": "斩切两用",
+          "weight": 91
+        },
+        {
+          "word": "一冲即净",
+          "weight": 87
+        },
+        {
+          "word": "深层氮化防锈",
+          "weight": 84
+        },
+        {
+          "word": "手工锻打已开刃",
+          "weight": 80
+        },
+        {
+          "word": "耐高温浅口可炒",
+          "weight": 76
+        },
+        {
+          "word": "钛金一体成型",
+          "weight": 72
+        },
+        {
+          "word": "微压快炖省时",
+          "weight": 68
+        },
+        {
+          "word": "加厚刀背剁骨不费力",
+          "weight": 64
+        },
+        {
+          "word": "少油烟省油",
           "weight": 60
         },
         {
-          "word": "轻量易握",
+          "word": "物理不粘易清洗",
           "weight": 56
+        },
+        {
+          "word": "全灶具通用",
+          "weight": 52
+        },
+        {
+          "word": "锁鲜保温一锅多用",
+          "weight": 48
+        },
+        {
+          "word": "轻巧好颠",
+          "weight": 44
+        },
+        {
+          "word": "加厚锡纸盘免刷锅",
+          "weight": 40
         }
       ],
       "painWords": [
         {
-          "word": "涂层脱落吃进肚",
+          "word": "涂层脱落不敢用",
           "weight": 92
         },
         {
-          "word": "铁锅生锈粘锅",
+          "word": "炒菜粘锅糊底",
           "weight": 88
         },
         {
-          "word": "炖肉久炖不烂",
-          "weight": 82
+          "word": "铁锅生锈难打理",
+          "weight": 84
         },
         {
-          "word": "砂锅一烧就裂",
-          "weight": 76
+          "word": "砂锅干烧开裂",
+          "weight": 78
         },
         {
-          "word": "菜刀钝了切不动",
-          "weight": 70
+          "word": "菜刀卷刃砍骨费力",
+          "weight": 74
         },
         {
-          "word": "大锅占地方难清洗",
-          "weight": 64
+          "word": "炖肉两小时炖不烂",
+          "weight": 68
         }
       ],
       "sellingContext": [
         {
-          "driver": "日常爆炒·涂层锅掉漆焦虑",
-          "need": "想要一口无化学涂层、煎炒不粘还防锈的安心炒锅",
+          "driver": "日常爆炒·粘锅糊底与涂层焦虑爆发",
+          "need": "想要一口煎炒都不粘、无化学涂层还敢用钢丝球刷的锅，做完菜一冲就干净",
           "words": [
-            "0涂层",
-            "无涂层不粘",
-            "深层氮化防锈",
-            "物理不粘"
+            "0涂层不粘",
+            "一冲即净",
+            "少油烟省油",
+            "物理不粘易清洗"
           ]
         },
         {
-          "driver": "煲汤炖肉·久炖不烂费时间",
-          "need": "想要十几分钟把肉炖烂、锁住营养又不爆裂的锅",
+          "driver": "煲炖季/家庭聚餐·砂锅干烧开裂与炖不烂",
+          "need": "想要耐高温干烧不裂、还能浅口炒菜焖饭的砂锅，炖汤软烂入味一锅多用",
           "words": [
             "干烧不裂",
-            "耐高温",
-            "纯钛/钛合金"
+            "耐高温浅口可炒",
+            "锁鲜保温一锅多用",
+            "微压快炖省时"
           ]
         },
         {
-          "driver": "厨房备菜·刀钝切肉费劲",
-          "need": "想要一把锋利耐用、斩切两用还省力的菜刀或磨刀器",
+          "driver": "备菜剁骨·旧刀卷刃费力",
+          "need": "想要一把斩切两用、加厚刀背剁骨不费劲、开刃即用的刀，切菜切肉省力省心",
           "words": [
-            "手工锻打",
             "斩切两用",
-            "轻量易握"
+            "手工锻打已开刃",
+            "加厚刀背剁骨不费力",
+            "深层氮化防锈"
           ]
         }
       ],
       "scripts": [
-        "家里涂层锅快扔了吧，换这口0涂层铁锅，深层氮化不生锈",
-        "无涂层还物理不粘，钢铲随便刮，煎炒炸烙都不粘底",
-        "煲汤炖肉十来分钟就烂，锁住营养不流失，安全又耐用",
-        "干烧不裂的砂锅，焖饭炖汤一锅全能，比铁锅还入味",
-        "手工锻打斩切两用，切菜切肉省力，一把刀搞定厨房",
-        "一人食小锅不占地，一冲就干净，大锅难洗的烦恼没了"
+        "别再买涂层锅了，这口0涂层，钢丝球随便刷",
+        "炖猪蹄要两小时？微压锅三十分钟炖得软烂",
+        "谁说砂锅不能炒菜？这口浅口锅颠锅爆炒都顺手",
+        "别再拿家里的小菜刀砍排骨了，卷刃又费力，试试这把斩切两用",
+        "无化学涂层，深层氮化防锈，一冲即净，灶具通用",
+        "拍一发四，七天免费试用，不好用退",
+        "空气炸锅烤完懒得刷锅，垫个加厚锡纸盘，清水一冲还能重复用",
+        "9.9元疯抢30个锡纸盘，这羊毛不薅白不薅"
       ],
       "keyPoints": [
         {
           "title": "钩子/强对比",
-          "desc": "开场摔涂层锅或钢铲刮锅底，用「涂层掉了吃进肚」制造焦虑，再亮0涂层不粘对照"
+          "desc": "开场3秒用「旧锅粘锅糊底、涂层起皮脱落」的实拍特写对撞「新锅煎蛋滑走、钢丝球猛刷无痕」的顺滑画面，配口播「别再买涂层锅了，这口钢丝球随便刷」；或旧菜刀砍排骨卷刃卡骨 vs 加厚刀背一刀断骨，用反差直接筛出正在被粘锅、卷刃折磨的下厨人群。"
         },
         {
           "title": "节点/季节痛点",
-          "desc": "绑定秋冬煲汤炖肉、春节家宴爆炒场景，放大久炖不烂、油烟大、锅裂的痛点"
+          "desc": "绑定煲炖季、家庭聚餐、梅雨返潮铁锅生锈、备年货剁骨等节点：砂锅主打「干烧不裂、浅口可炒、焖饭炖汤一锅全能」，铁锅主打「深层氮化防锈、梅雨天不生锈」，微压锅主打「炖猪蹄两小时变三十分钟」，把季节场景与具体烹饪难题绑定放大。"
         },
         {
           "title": "福利/紧迫",
-          "desc": "直播间立减200、送锅盖锅铲蒸屉、限时补贴价，用赠品堆叠和倒计时催单"
+          "desc": "价格锚点用「直播间立减200」「9.9元疯抢30个锡纸盘」「不要199不要99仅需69.9」制造落差，叠加「拍一发四」「送蒸屉送锅盖送锅铲」「前100单特价秒杀」「七天免费试用不好用退」，用赠品堆叠与限时限量双压促单，直播间链路直接承接。"
         },
         {
           "title": "明星/IP",
-          "desc": "借张小泉、康巴赫、三禾等品牌直播间同款背书，达人实测+官方正品建立信任链"
+          "desc": "借张小泉、康巴赫、美的、荣事达等厨具品牌认知与「张晨光同款」「郭涛推荐」达人背书建立信任，口播强调「百年品牌+好工艺」「官方正品」「全国联保」，用品牌工艺叙事替代空泛夸赞，降低高客单锅具的决策门槛。"
         }
       ],
       "topMaterials": [
         {
           "rank": 1,
           "sourceId": "S1R1",
-          "title": "铁炒锅·家人拦着也要买的精铁无涂层锅",
-          "product": "铁炒锅",
-          "customer": "长沙青柠智慧数字科技有限公司",
-          "chain": "CID",
-          "tag": "反常识种草·0涂层不粘",
-          "spend": 60195.65,
-          "ctr": 3.03,
-          "cvr": 3.54,
-          "cpm": 200,
-          "duration": "约205s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b533ia56aabf4ai3iw57nvbxwqe37nadx2a.f0.mp4?dis_k=7ba01a02c60891273cd4770c8697d33f&dis_t=1792824084&m=974a0f581ed7b31f615835ffc9d48f61&sha256=01710ce7a957c70c0fc10092c2679c9a4744b896ee0d950802d899beea18f64d",
-          "frames": [
-            {
-              "src": "assets/frames/upload-7286cc91094a92889a62/frame-01.jpg",
-              "time": "12.3s"
-            },
-            {
-              "src": "assets/frames/upload-7286cc91094a92889a62/frame-02.jpg",
-              "time": "49.2s"
-            },
-            {
-              "src": "assets/frames/upload-7286cc91094a92889a62/frame-03.jpg",
-              "time": "88.2s"
-            },
-            {
-              "src": "assets/frames/upload-7286cc91094a92889a62/frame-04.jpg",
-              "time": "127.1s"
-            },
-            {
-              "src": "assets/frames/upload-7286cc91094a92889a62/frame-05.jpg",
-              "time": "168.2s"
-            }
-          ],
+          "title": "高碳钢菜刀·斩切两用一把刀下厨更轻松",
+          "product": "高碳钢菜刀",
+          "customer": "芭荷",
+          "chain": "直播",
+          "tag": "功能口播 · 斩切两用省力",
+          "spend": 25370.76,
+          "ctr": 2.8,
+          "cvr": 10.49,
+          "cpm": 82.9,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b536mbmaaacsqaactmvsnvbr4yeydzqfqca.f0.mp4?dis_k=f7ed7abff01a2dec6c8539302a15f4e3&dis_t=1788330367&m=58e2129c23be5ce088345ab30c9e98c8&sha256=cc6d5d0ec57d7b7618901198d249f526079d57978cd04304acf5a3ff85936230",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧家人伸手拦锅，字幕「家人拦着也要买」，制造被反对的反差，抓住怕涂层锅人群。"
+              "desc": "首帧特写一把黑刃菜刀立在案板上，刀身反光，手起刀落把整块带骨排骨一分为二，骨断面平整不崩口，配口播「好刀一把，下厨更轻松」。用「旧刀砍骨卷刃卡住」与「一刀断骨」的强反差开场，直接抓住天天备菜剁骨、被钝刀折磨的家庭主厨。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头拍旧锅涂层起皮脱落，旁白「涂层掉了还敢用？」，放大吃进肚的焦虑，逼出换锅需求。"
+              "desc": "镜头切到旧菜刀砍排骨，刀卡在骨缝里反复砸、手震得发麻，刀刃卷口、切番茄都压烂出汁。口播点出「切菜切肉费劲、刀钝了还得磨」，把「刀不好用导致备菜又慢又累」的焦虑放大，让观众意识到问题不在手艺而在刀。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "精铁锅上灶爆炒，强调无涂层靠氮化防锈，钢铲刮擦无痕，回应不粘不生锈痛点。"
+              "desc": "新刀出场，特写高碳钢刀身与手工锻打纹理、已开刃的锋利刃口，斩切两用一刀兼顾剁骨与切片。演示刀背加厚、握柄贴合手掌，口播「斩切两用，切菜切肉省力省心」，用材质与结构逐项回应卷刃、费力两大痛点，建立「一把顶两把」的价值锚点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "煎蛋滑锅、清水一冲即净的前后对照，展示免开锅即用，强化省心证据。"
+              "desc": "连续实拍三组对照：切番茄薄片不流汁、拍蒜一刀碎、剁鸡骨一刀断，再补一个切肉丝顺滑不断的镜头。前后对比旧刀压烂 vs 新刀利落，用可复现的切配证据强化锋利与耐用，顺带展示清洗一冲即净，强化厨房高频使用场景信任。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述无涂层健康，喊「点下方链接领券下单」，承接CID链路促转化。"
+              "desc": "画面回到整刀与案板成品菜，口播复述「好刀一把，下厨更轻松，切菜切肉省力省心」，叠加直播间同款福利与限时价格提示，明确「点进直播间看实拍、下单已开刃即用」，用直播链路承接，把锋利演示直接转成下单动作。"
             }
           },
-          "materialId": "7286cc91094a92889a62",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "488db524a21c6a85a5f3",
+          "frameStatus": "pending"
         },
         {
           "rank": 2,
           "sourceId": "S1R2",
-          "title": "钛合金炒锅·0涂层纯钛物理不粘",
-          "product": "钛合金炒锅",
-          "customer": "三禾经销",
+          "title": "砂锅·浅口砂锅炒菜比铁锅还入味",
+          "product": "砂锅",
+          "customer": "荣事达厨具",
           "chain": "直播",
-          "tag": "材质背书·物理不粘",
-          "spend": 38486.6,
-          "ctr": 2.83,
-          "cvr": 3.96,
-          "cpm": 206.96,
-          "duration": "约138s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53qycfaaaeleaaw3xf6jvb5bqekcdaiuca.f0.mp4?dis_k=bece2250389d1d3e04640024a09eacef&dis_t=1793154051&m=8d08666996b7bbb88c286295f38a35a9&sha256=207440ad3eac2103544260a1727098cc31233d2fc37484a574bea009300c29e7",
-          "frames": [
-            {
-              "src": "assets/frames/upload-c65f0e13b4c3839064f6/frame-01.jpg",
-              "time": "8.3s"
-            },
-            {
-              "src": "assets/frames/upload-c65f0e13b4c3839064f6/frame-02.jpg",
-              "time": "33.1s"
-            },
-            {
-              "src": "assets/frames/upload-c65f0e13b4c3839064f6/frame-03.jpg",
-              "time": "59.2s"
-            },
-            {
-              "src": "assets/frames/upload-c65f0e13b4c3839064f6/frame-04.jpg",
-              "time": "85.4s"
-            },
-            {
-              "src": "assets/frames/upload-c65f0e13b4c3839064f6/frame-05.jpg",
-              "time": "112.9s"
-            }
-          ],
+          "tag": "反常识钩子 · 干烧不裂一锅多用",
+          "spend": 17865.59,
+          "ctr": 5.91,
+          "cvr": 3.31,
+          "cpm": 72.92,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3lubfcaac4iaaei7gfbvbqxiekfoqeuka.f0.mp4?dis_k=43b2a8aa5be42cda4c19cbf77c0e418b&dis_t=1793348786&m=1efeee9d9af9a3ad10e85390b8ec4849&sha256=186ecf2b1eccc3f549de051881e0fcf8d1f0cb1c995d5bbf44e0bf344ad8ad6d",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧纯钛板特写，字幕「0涂层纯钛」，用材质稀缺感抓住注重健康的家庭主厨。"
+              "desc": "首帧一口浅口砂锅架在燃气灶上大火爆炒，锅里青菜翻飞、滋啦作响，字幕打出「谁说砂锅只能炖汤？」配口播「拒绝套路，直接给到惊喜福利」。用「砂锅=只能煲汤」的固有认知与「砂锅爆炒」的画面形成强反差，抓住爱做家常菜又怕粘锅的主妇人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "对比普通涂层锅刮花掉漆画面，旁白「化学涂层敢天天用？」，放大健康焦虑。"
+              "desc": "镜头切到普通铁锅炒菜粘底、糊锅巴铲不动，炖汤又得换另一口锅，灶台堆满锅具。口播点出「炒菜粘锅、炖汤另起一锅、砂锅一烧就裂」的三重麻烦，把「一锅不能多用、还怕开裂」的不适感放大，制造换锅需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "纯钛锅上灶煎炒，讲物理不粘不靠涂层，钢铲随便刮，回应耐用与安心需求。"
+              "desc": "砂锅出场，特写陶瓷厚壁与浅口宽沿设计，演示干烧后直接冲冷水不裂、物理不粘煎蛋滑走。口播「耐高温干烧不裂，浅口炒菜比铁锅还入味，焖饭炖汤一锅全能」，用材质耐热与浅口结构逐项回应开裂、粘锅、功能单一三大痛点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "无油煎蛋滑落、冲水即净的实拍对照，证明不粘效果，强化可信度。"
+              "desc": "三组实拍对照：砂锅炒青菜不粘底、煲仔饭锅巴金黄完整、炖汤咕嘟冒泡锁住原味，再补一个空锅干烧数分钟不裂的极端测试。用「炒、焖、炖」一锅三用的连续证据，证明浅口砂锅既能炒又能炖，强化耐用与入味。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述纯钛健康，喊「进直播间抢双11价」，承接直播链路。"
+              "desc": "成品砂锅菜端上桌，口播复述「浅口砂锅不粘还好洗，懒人福音，一锅满足全家」，叠加「今日特惠开启、手慢拍大腿」的限时福利与赠品提示，引导点进直播间看干烧实测并下单，用直播链路完成承接。"
             }
           },
-          "materialId": "c65f0e13b4c3839064f6",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "575389144dfea12a0117",
+          "frameStatus": "pending"
         },
         {
           "rank": 3,
           "sourceId": "S1R3",
-          "title": "铁高压锅·十来分钟炖烂肉的微压锅",
-          "product": "铁高压锅",
-          "customer": "辣小娘",
+          "title": "铁炒锅·0涂层极铁锅煎炒炸烙皆宜",
+          "product": "铁炒锅",
+          "customer": "创大厨具",
           "chain": "直播",
-          "tag": "效率对比·快炖锁鲜",
-          "spend": 33769.9,
-          "ctr": 2.4,
-          "cvr": 12.67,
-          "cpm": 162.76,
-          "duration": "约88s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3jaagaaaaxqacwjwmovvbusaembeaayca.f0.mp4?dis_k=45c280d0616eca3380b3f5fd4776870a&dis_t=1791773996&m=c0a368113926fd2e4c640b84628088c6&sha256=21a9ebf36c50620c070270fe6807056152c47eb5edea8b608f82318367c414a1",
-          "frames": [
-            {
-              "src": "assets/frames/upload-fe98cdcde3fbf9c46fb0/frame-01.jpg",
-              "time": "5.3s"
-            },
-            {
-              "src": "assets/frames/upload-fe98cdcde3fbf9c46fb0/frame-02.jpg",
-              "time": "21.1s"
-            },
-            {
-              "src": "assets/frames/upload-fe98cdcde3fbf9c46fb0/frame-03.jpg",
-              "time": "37.9s"
-            },
-            {
-              "src": "assets/frames/upload-fe98cdcde3fbf9c46fb0/frame-04.jpg",
-              "time": "54.6s"
-            },
-            {
-              "src": "assets/frames/upload-fe98cdcde3fbf9c46fb0/frame-05.jpg",
-              "time": "72.2s"
-            }
-          ],
+          "tag": "材质信任 · 0涂层防锈",
+          "spend": 17255.07,
+          "ctr": 1.78,
+          "cvr": 5.53,
+          "cpm": 64.16,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53gib2kaadd4ag7hrj55vbsmqeuuzahjka.f0.mp4?dis_k=adafaec0d3670a8331b9ac46ae854b79&dis_t=1781189173&m=c5dd1c34b7e36cef280045aee009f1d4",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧掀盖热气腾腾的炖肉，字幕「这不是普通炖煮锅」，用香气画面勾住煲汤人群。"
+              "desc": "首帧铁锅烧到冒烟，一勺油下锅滑开，打入鸡蛋瞬间鼓边不粘，字幕「0涂层才够味」，口播「极铁锅精铁打造，零涂层，煎炒炸烙皆宜」。用「涂层锅不敢高温」与「铁锅猛火爆炒」的反差，抓住担心涂层脱落、又爱锅气的爆炒党。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍普通锅炖两小时肉还硬，旁白「炖不烂还费燃气」，放大时间与口感双重痛点。"
+              "desc": "镜头展示旧不粘锅涂层起皮、刮花，锅铲一刮掉黑屑，口播点出「涂层掉了还敢用吗？」再切到铁锅生锈、洗完一夜返锈的画面，把「涂层健康焦虑+铁锅生锈难养」双重不适放大，逼出换锅需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "微压锅上灶，讲加厚双耳锁压，十来分钟炖烂，回应快炖锁营养需求。"
+              "desc": "极铁锅出场，特写精铁锅体与深层氮化处理表面，演示无涂层却煎蛋不粘、炒糖色不糊。口播「精铁打造零涂层，深层氮化防锈，煎炒炸烙皆宜，下单享加赠福利」，用氮化工艺与纯铁材质回应防锈与健康两大痛点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "计时器对照，筷子一夹肉脱骨，汤汁浓郁特写，给出软烂证据。"
+              "desc": "连续实拍：干烧冒烟后冷水冲不裂、钢丝球刷洗无痕、煎鱼皮完整不破、爆炒青菜锅气足。用「猛火、刷洗、煎鱼」三组极端对照证明耐用与不粘，再补一句「不易锈的铁锅，传三代都没问题」强化长期使用信任。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述安全耐用，喊「直播间下单送福利」，承接直播转化。"
+              "desc": "整锅带盖带铲摆上灶台，口播复述「0涂层极铁锅，煎炒炸烙皆宜，下单享加赠福利」，叠加直播间立减与赠锅盖锅铲的福利信息，明确「点进直播间看干烧实测、拍下即发」，用直播链路承接转化。"
             }
           },
-          "materialId": "fe98cdcde3fbf9c46fb0",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "405073bd7153abfe5047",
+          "frameStatus": "pending"
         },
         {
           "rank": 4,
           "sourceId": "S1R4",
-          "title": "油纸·空气炸锅加厚防油免洗锡纸盘",
-          "product": "油纸",
-          "customer": "云亿达洛阳商贸有限公司",
-          "chain": "小店",
-          "tag": "懒人省事·免洗防漏",
-          "spend": 28685.32,
-          "ctr": 2.21,
-          "cvr": 20.97,
-          "cpm": 17.59,
-          "duration": "约126s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3dmae2aaa3aagptf2dvvbwgyejunqatka.f0.mp4?dis_k=9d0c9f89b3595a487f8080fc54175e76&dis_t=1790585557",
-          "frames": [
-            {
-              "src": "assets/frames/upload-5dba8b8be6a1bd498d14/frame-01.jpg",
-              "time": "7.6s"
-            },
-            {
-              "src": "assets/frames/upload-5dba8b8be6a1bd498d14/frame-02.jpg",
-              "time": "30.3s"
-            },
-            {
-              "src": "assets/frames/upload-5dba8b8be6a1bd498d14/frame-03.jpg",
-              "time": "54.4s"
-            },
-            {
-              "src": "assets/frames/upload-5dba8b8be6a1bd498d14/frame-04.jpg",
-              "time": "78.4s"
-            },
-            {
-              "src": "assets/frames/upload-5dba8b8be6a1bd498d14/frame-05.jpg",
-              "time": "103.7s"
-            }
-          ],
+          "title": "炒锅·钛陶瓷0氟涂层一冲即净",
+          "product": "炒锅",
+          "customer": "兴梦想",
+          "chain": "直播",
+          "tag": "健康卖点 · 无涂层不粘",
+          "spend": 15297.99,
+          "ctr": 3.94,
+          "cvr": 6.89,
+          "cpm": 173.22,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3omazyaabbuagpaw325vbw4yetrzqdhca.f0.mp4?dis_k=b34055d9d96ea36a2a839d92ff5089f4&dis_t=1792736129&m=681bc9bc54dedc0a22a947efe3cd84b3",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧空气炸锅拉出油污底盘，字幕「炸锅洗到崩溃？」，戳中懒人清洗痛点。"
+              "desc": "首帧一口元宝造型炒锅，煎蛋在锅内自由滑动、边缘不粘，字幕「一冲即净」，口播「美的元宝钛陶瓷炒锅，一冲即净，灶具通用」。用「炒完菜锅底糊一层」与「水一冲就干净」的反差开场，抓住怕刷锅、怕涂层的主妇与上班族。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍刷锅费劲、油渍难清画面，旁白「每次炸完都要刷半天」，放大清洗焦虑。"
+              "desc": "镜头切到旧锅炒完菜锅底焦糊、钢丝球刷半天刷不掉，涂层被刮出划痕，口播点出「涂层刮花、刷锅费劲、还担心有害物质」。把「做饭十分钟刷锅半小时」的烦躁具体化，放大对无涂层易洁锅的渴望。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "垫入加厚锡纸盘，讲防油防漏可重复用，炸完直接端出，回应免洗需求。"
+              "desc": "钛陶瓷炒锅出场，特写锅面陶瓷质感与0氟涂层标识，演示煎鱼不破皮、炒糖色不粘底。口播「钛陶瓷0氟涂层，无有害涂层还是不粘锅，灶具通用」，用陶瓷材质与无氟工艺回应健康与不粘双重诉求，建立价值锚点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "炸鸡出锅底盘干净如新，一撕即弃的对照，给出免洗证据。"
+              "desc": "实拍三组对照：炒完菜直接水冲、抹布一擦即净；钢丝球刷洗无划痕；电磁炉与燃气灶来回切换都能用。用「一冲即净、随便刷、全灶通用」的可视证据，强化易洁与耐用，顺带展示轻巧好颠的锅身。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述免洗省事，喊「拍一发多，点购物车」，承接小店链路。"
+              "desc": "干净锅体摆回灶台，口播复述「一冲即净，灶具通用，这波折扣很实在」，叠加直播间立减200与限时好价提示，明确「点进直播间看实拍、下单享福利」，用直播链路把易洁演示转成下单动作。"
             }
           },
-          "materialId": "5dba8b8be6a1bd498d14",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "01ae0dbc7788db2e60ee",
+          "frameStatus": "pending"
         },
         {
           "rank": 5,
           "sourceId": "S1R5",
-          "title": "砂锅·耐高温干烧不裂的天然砂锅",
-          "product": "砂锅",
-          "customer": "荣事达厨具",
-          "chain": "直播",
-          "tag": "材质信任·干烧不裂",
-          "spend": 28635.32,
-          "ctr": 1.87,
-          "cvr": 9.34,
-          "cpm": 57.82,
-          "duration": "约75s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3naaiwaaalianandiqfvbu2aernuabc2a.f0.mp4?dis_k=ae7cad3de81f027e2fa9d26a42fb2e46&dis_t=1785588866&m=27948cafc4b528006cff804a79a404c5&sha256=6f026645292a8230710993b79e38a1d3ef2e52fb26ec699ce7929531802a2d0b",
-          "frames": [
-            {
-              "src": "assets/frames/upload-a168466e0e69718b9784/frame-01.jpg",
-              "time": "4.5s"
-            },
-            {
-              "src": "assets/frames/upload-a168466e0e69718b9784/frame-02.jpg",
-              "time": "18.0s"
-            },
-            {
-              "src": "assets/frames/upload-a168466e0e69718b9784/frame-03.jpg",
-              "time": "32.2s"
-            },
-            {
-              "src": "assets/frames/upload-a168466e0e69718b9784/frame-04.jpg",
-              "time": "46.5s"
-            },
-            {
-              "src": "assets/frames/upload-a168466e0e69718b9784/frame-05.jpg",
-              "time": "61.5s"
-            }
-          ],
+          "title": "油纸·9.9元30个锡纸盘免刷锅",
+          "product": "油纸",
+          "customer": "云亿达洛阳商贸有限公司",
+          "chain": "小店",
+          "tag": "低价钩子 · 免刷锅一次性",
+          "spend": 14995.12,
+          "ctr": 1.57,
+          "cvr": 24.9,
+          "cpm": 16.04,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3dmae2aaa3aagptf2dvvbwgyejunqatka.f0.mp4?dis_k=ad28fcd766016d5956da43ecbbf95ee9&dis_t=1794811187&m=d922186c003a5ee7e0518b01c86a3fa5&sha256=2e2858e8187904d684fbb320f870030e3c5ac7557a8ec603747055553ca27b1c",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧空锅干烧冒火，字幕「砂锅敢干烧？」，用危险画面制造好奇与质疑。"
+              "desc": "首帧一摞加厚锡纸盘啪地摊开，字幕「9.9元疯抢30个」，口播「9.9元疯抢30个锡纸盘！轻松搞定各种美食，这羊毛不薅白不薅」。用「30个才9.9」的价格反差直接砸出停留，抓住爱用空气炸锅又懒得刷锅的懒人家庭。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍旧砂锅一烧就裂、汤汁漏灶台，旁白「砂锅裂了多糟心」，放大焦虑。"
+              "desc": "镜头切到空气炸锅烤完鸡翅，锅底油渍焦糊、泡水刷半天刷不净，口播点出「烤一次刷半小时，油污还洗不掉」。把「爱吃炸物但怕刷锅」的痛点具体化，放大一次性免洗方案的需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "天然砂锅上灶，讲耐高温不易变形、健康无涂层，回应耐用与安心需求。"
+              "desc": "锡纸盘出场，特写加厚铝箔边缘与耐高温材质，演示直接垫进炸锅、烤完端起即扔。口播「加厚锡纸盘耐高温，垫着烤完不用刷锅，清水一冲还能重复用」，用加厚材质与免刷机制回应油污痛点，给出「9.9元30个」的价值锚点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "干烧后直接倒冷水不裂的实拍对照，给出耐高温硬证据。"
+              "desc": "实拍烤鸡翅、烤蔬菜、烤蛋挞三组，食物完整不粘盘、油汁全留在盘里，取出后炸锅干干净净。再补一个冲洗后二次使用的镜头，用「免刷锅+可复用」双重证据强化划算，顺带展示圆形适配多种炸锅。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述干烧不裂，喊「直播间限时价，速抢」，承接直播链路。"
+              "desc": "整摞锡纸盘摆桌，口播复述「9.9元30个，轻松搞定各种美食，这羊毛不薅白不薅」，叠加限时秒杀与前100单特价提示，明确「点进小店直接拍、全国包邮」，用小店链路承接低价冲动下单。"
             }
           },
-          "materialId": "a168466e0e69718b9784",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "57948b62b43dbdbc9027",
+          "frameStatus": "pending"
         },
         {
           "rank": 6,
           "sourceId": "S1R6",
-          "title": "煎锅·钛金大口径轻量不粘方锅",
-          "product": "煎锅",
-          "customer": "佛山市禅城区大潮百货商行",
+          "title": "钛合金炒锅·一体成型无涂层耐用易洁",
+          "product": "钛合金炒锅",
+          "customer": "开封玄榕销售有限公司",
           "chain": "直播",
-          "tag": "材质卖点·轻量多用",
-          "spend": 20140.34,
-          "ctr": 5.2,
-          "cvr": 3.6,
-          "cpm": 103.79,
-          "duration": "约217s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53cabikaac4eah4wxh7vvbseaequiafbka.f0.mp4?dis_k=b5f6fbe61233ec775025aa053d83591d&dis_t=1793457167",
-          "frames": [
-            {
-              "src": "assets/frames/upload-ef660be00daa61f32d04/frame-01.jpg",
-              "time": "13.0s"
-            },
-            {
-              "src": "assets/frames/upload-ef660be00daa61f32d04/frame-02.jpg",
-              "time": "52.2s"
-            },
-            {
-              "src": "assets/frames/upload-ef660be00daa61f32d04/frame-03.jpg",
-              "time": "93.5s"
-            },
-            {
-              "src": "assets/frames/upload-ef660be00daa61f32d04/frame-04.jpg",
-              "time": "134.8s"
-            },
-            {
-              "src": "assets/frames/upload-ef660be00daa61f32d04/frame-05.jpg",
-              "time": "178.3s"
-            }
-          ],
+          "tag": "材质演示 · 钛金无涂层",
+          "spend": 12562.4,
+          "ctr": 4.58,
+          "cvr": 3.73,
+          "cpm": 76.79,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b536icpaaaeruadgxpkirvb74qe6dzaj4ca.f0.mp4?dis_k=b0f4ead1dc9add48330090a9009c53d3&dis_t=1794035956&m=b5986ba7ce7a79ab8c72f2f2fffeadcc&sha256=8b21f88f1378edc73e6311e7466cd8aa502a7b9b15bdf1bb7b6bcafe2937c738",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧单手颠锅，字幕「女生也能轻松颠」，用轻量反差抓住怕重锅人群。"
+              "desc": "首帧钛金锅体在灯光下泛银灰光泽，锅铲用力刮擦锅面不留痕，字幕「无有害涂层」，口播「钛金材质一体成型，无有害涂层，耐用易洁」。用「涂层锅一刮就花」与「钛金随便刮」的反差，抓住担心涂层脱落的中高端厨房人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍旧锅厚重端不动、粘底难翻，旁白「炒个菜手都酸」，放大费力痛点。"
+              "desc": "镜头切到旧不粘锅涂层起泡脱落、锅底发黑，口播点出「涂层掉了混进菜里，还敢吃吗？」再展示普通锅用久了变形、粘锅，把「健康焦虑+耐用性差」双重不适放大，制造升级需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "钛金方锅上灶，讲大口径轻量、耐磨抗刮，回应省力与多用需求。"
+              "desc": "钛金炒锅出场，特写一体成型无铆钉锅身与加厚锅壁，演示干烧后冷水冲不裂、煎蛋滑走不粘。口播「钛金一体成型，无有害涂层，耐用易洁，烹饪更轻松」，用钛材质与一体工艺回应健康、耐用、易洁三痛点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "煎炒炖煮连续演示，钢铲刮擦无痕，给出耐用证据。"
+              "desc": "连续实拍：钢铲猛刮无痕、钢丝球刷洗如新、煎鱼完整不破、炒菜少油烟。用「刮、刷、煎」三组极端对照证明无涂层也耐用，再补一个带蒸笼上锅蒸菜的多功能镜头，强化一锅多用与全灶通用。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述轻量不粘，喊「主播同款进直播间」，承接直播链路。"
+              "desc": "整锅带蒸笼摆上灶台，口播复述「钛金材质一体成型，无有害涂层，耐用易洁」，叠加直播间加赠福利与限时好价，明确「点进直播间看刮擦实测、下单享加赠」，用直播链路承接高客单转化。"
             }
           },
-          "materialId": "ef660be00daa61f32d04",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "7db6072dbc74de770893",
+          "frameStatus": "pending"
         },
         {
           "rank": 7,
-          "sourceId": "S1R7",
-          "title": "钛合金奶锅·一人食纯钛小锅一冲即净",
+          "sourceId": "S1R8",
+          "title": "钛合金奶锅·纯钛无涂层一人食不吸味",
           "product": "钛合金奶锅",
           "customer": "成事好物",
           "chain": "小店",
-          "tag": "场景细分·一人食免洗",
-          "spend": 19897.1,
-          "ctr": 4.06,
-          "cvr": 3.93,
-          "cpm": 429.51,
-          "duration": "约40s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3xeby2aadtuafsz6zkfvbtoierw4qhdka.f0.mp4?dis_k=fd2a9962a7640a31b15982f0e1b43796&dis_t=1793099852&m=48ef54554c1db18f4501647d2ee38112&sha256=af8c2170c8465e422af4905d773b9a06571e0e418928eff94dd4769ebe565f69",
-          "frames": [
-            {
-              "src": "assets/frames/upload-c6dd0025d268c81994fa/frame-01.jpg",
-              "time": "2.4s"
-            },
-            {
-              "src": "assets/frames/upload-c6dd0025d268c81994fa/frame-02.jpg",
-              "time": "9.6s"
-            },
-            {
-              "src": "assets/frames/upload-c6dd0025d268c81994fa/frame-03.jpg",
-              "time": "17.3s"
-            },
-            {
-              "src": "assets/frames/upload-c6dd0025d268c81994fa/frame-04.jpg",
-              "time": "24.9s"
-            },
-            {
-              "src": "assets/frames/upload-c6dd0025d268c81994fa/frame-05.jpg",
-              "time": "32.9s"
-            }
-          ],
+          "tag": "材质信任 · 纯钛轻巧",
+          "spend": 11151.31,
+          "ctr": 4,
+          "cvr": 4.05,
+          "cpm": 420.26,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3xeby2aadtuafsz6zkfvbtoierw4qhdka.f0.mp4?dis_k=d4a77709834ecddba8e812e48f8c1c59&dis_t=1794389612&m=48ef54554c1db18f4501647d2ee38112&sha256=af8c2170c8465e422af4905d773b9a06571e0e418928eff94dd4769ebe565f69",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧小锅煮泡面，字幕「一个人也要好好吃饭」，用独居场景抓住年轻租房人群。"
+              "desc": "首帧单手拎起一口小奶锅，锅体轻到手腕一抬就起，字幕「99%+纯钛」，口播「高纯度钛材打造，无涂层不吸味，轻巧易握」。用「普通锅沉得端不动」与「纯钛锅单手拎」的反差，抓住独居、一人食、爱煮面泡面的年轻人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍大锅占地方、洗半天，旁白「大锅难清洗还占地」，放大独居清洗痛点。"
+              "desc": "镜头切到旧锅煮完泡面残留味道、下次煮奶串味，锅体厚重端锅费劲，口播点出「一锅串味、太重端不动、涂层还怕刮」。把一人食场景下的串味与笨重具体化，放大对轻巧无涂层小锅的需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "纯钛小锅出场，讲无涂层不吸味、轻巧易握，回应一人食健康需求。"
+              "desc": "纯钛奶锅出场，特写锅身钛金属拉丝质感与无涂层内壁，演示煮奶不糊底、煮面不溢锅。口播「高纯度钛材，无涂层不吸味，导热均匀，轻巧易握」，用纯钛材质回应串味、涂层、笨重三大痛点，建立健康小锅价值锚点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "煮面倒出后冲水即净的对照，展示不粘易洗证据。"
+              "desc": "实拍三组：煮牛奶不粘底、煮泡面直接端锅吃、冲水一冲即净不留味。再补一个单手颠锅、收纳进小厨房的镜头，用「轻、净、不串味」的可视证据强化一人食适配，顺带展示电磁炉燃气通用。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述一锅多用，喊「限时优惠点购物车」，承接小店链路。"
+              "desc": "小锅摆在一人食餐桌上，口播复述「纯钛无涂层不吸味，轻巧易握，导热均匀」，叠加小店限时价与赠品提示，明确「点进小店直接拍、一人食刚好」，用小店链路承接年轻独居人群的即时下单。"
             }
           },
-          "materialId": "c6dd0025d268c81994fa",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "e147091b823cce2a5644",
+          "frameStatus": "pending"
         },
         {
           "rank": 8,
-          "sourceId": "S1R8",
-          "title": "高碳钢菜刀·炮弹钢斩切一体手工锻打",
-          "product": "高碳钢菜刀",
-          "customer": "永州市冷水滩区御匠网络信息科技有限公司",
+          "sourceId": "S1R9",
+          "title": "高硼硅玻璃养生壶·恒温预约一套买齐",
+          "product": "高硼硅玻璃养生壶",
+          "customer": "安徽戈狄",
           "chain": "直播",
-          "tag": "工艺背书·斩切两用",
-          "spend": 17391.8,
-          "ctr": 2.16,
-          "cvr": 3.76,
-          "cpm": 65.06,
-          "duration": "约154s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53paarkaabq4ajts34c5vbu6aecv4acfka.f0.mp4?dis_k=7b63d47604d911196ae0590de5284077&dis_t=1787970334&m=e3fba49dad7faa0fe931e569387103da&sha256=e88d635f50f3ae47503527942c4c19331f2b9869703f9b3e21894645182a9a7e",
-          "frames": [
-            {
-              "src": "assets/frames/upload-9af5d25b6377081e807d/frame-01.jpg",
-              "time": "9.2s"
-            },
-            {
-              "src": "assets/frames/upload-9af5d25b6377081e807d/frame-02.jpg",
-              "time": "36.9s"
-            },
-            {
-              "src": "assets/frames/upload-9af5d25b6377081e807d/frame-03.jpg",
-              "time": "66.2s"
-            },
-            {
-              "src": "assets/frames/upload-9af5d25b6377081e807d/frame-04.jpg",
-              "time": "95.4s"
-            },
-            {
-              "src": "assets/frames/upload-9af5d25b6377081e807d/frame-05.jpg",
-              "time": "126.2s"
-            }
-          ],
+          "tag": "颜值种草 · 恒温预约",
+          "spend": 10832.28,
+          "ctr": 4.71,
+          "cvr": 6.08,
+          "cpm": 52.84,
+          "duration": "未提供",
+          "videoUrl": "http://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/68ce6ff3000bd6f917b7441528931c150000008d00004eec?ck=75edf3dfa20f1d7189acb1a85ee2f903&m=75edf3dfa20f1d7189acb1a85ee2f903&sha256=eabaa73c9229f6933cf5e66dbaf48212a1dc2e9a3c3abf2d67ee55b36b3320dd",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧菜刀劈砍排骨，字幕「炮弹钢锻打」，用硬核画面抓住爱下厨人群。"
+              "desc": "首帧一整套玻璃壶具摆上桌，通透壶身在灯光下透亮，字幕「一套终于买齐了」，口播「康宁锅一套终于买齐了，真好看」。用「厨房器具东拼西凑」与「一整套颜值统一」的反差，抓住爱布置厨房、注重颜值的女性用户。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍旧刀切肉打滑、剁骨卷刃，旁白「刀钝了切菜真费劲」，放大痛点。"
+              "desc": "镜头切到旧水壶烧水要守着、凉了就反复加热，茶壶容量小不够一家人喝，口播点出「烧水得盯着、凉了再热、待客不够用」。把办公室与家庭喝热水的琐碎麻烦具体化，放大恒温预约需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示加厚刀背、实木手柄，讲斩切一体手工锻打，回应锋利耐用需求。"
+              "desc": "高硼硅玻璃养生壶出场，特写耐高温玻璃壶身与方形花茶壶造型，演示恒温保温、预约煮茶。口播「高硼硅玻璃耐高温，恒温预约，家用办公室都能用，一套买齐真好看」，用玻璃材质与恒温功能回应反复烧水与颜值痛点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "切肉剁骨连续实拍，刀口不卷，给出锋利证据。"
+              "desc": "实拍三组：煮花茶汤色清透、恒温60度随时倒一杯、预约早晨自动煮好。再补一个整套摆台、招待客人的镜头，用「好看+好用」双重证据强化颜值与实用，顺带展示1L容量适配办公桌。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述一把多用，喊「直播间已开刃速抢」，承接直播链路。"
+              "desc": "整套壶具在餐桌上冒热气，口播复述「恒温预约，家用办公室，一套终于买齐了，真好看」，叠加直播间活动价与整套购福利，明确「点进直播间看整套实拍、下单配齐」，用直播链路承接颜值种草转化。"
             }
           },
-          "materialId": "9af5d25b6377081e807d",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "eb02aa8dacc1ee574bdf",
+          "frameStatus": "pending"
         },
         {
           "rank": 9,
           "sourceId": "S1R10",
-          "title": "电动磨刀器·全自动快速磨刀神器",
+          "title": "电动磨刀器·全自动快速磨刀厨房必备",
           "product": "电动磨刀器",
-          "customer": "杭州厨艺宝库科技有限公司",
+          "customer": "芭荷",
           "chain": "直播",
-          "tag": "懒人神器·快速磨刀",
-          "spend": 15656.32,
-          "ctr": 2.04,
-          "cvr": 11.12,
-          "cpm": 83.72,
-          "duration": "约80s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53habokaacp4almi6qp5vbqoae4u4afzka.f0.mp4?dis_k=04ccfc7d24581c1ca27eef27feb7a673&dis_t=1792168794&m=d9b78ffc451306c836aa2f66a593f50f&sha256=baf1bc72d5769f866ccd6e0d7bf8ed8a93b6b1b5345aeb82abdd48e7fe7e9e36",
-          "frames": [
-            {
-              "src": "assets/frames/upload-1684c0cbf3e18d43cdbe/frame-01.jpg",
-              "time": "4.8s"
-            },
-            {
-              "src": "assets/frames/upload-1684c0cbf3e18d43cdbe/frame-02.jpg",
-              "time": "19.3s"
-            },
-            {
-              "src": "assets/frames/upload-1684c0cbf3e18d43cdbe/frame-03.jpg",
-              "time": "34.6s"
-            },
-            {
-              "src": "assets/frames/upload-1684c0cbf3e18d43cdbe/frame-04.jpg",
-              "time": "49.8s"
-            },
-            {
-              "src": "assets/frames/upload-1684c0cbf3e18d43cdbe/frame-05.jpg",
-              "time": "65.9s"
-            }
-          ],
+          "tag": "痛点解决 · 快速磨刀",
+          "spend": 10083.16,
+          "ctr": 2.68,
+          "cvr": 12.98,
+          "cpm": 123.94,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3naafoaaaxyamkvopebvbu2aek5uaav2a.f0.mp4?dis_k=9abaae5bcb3456b2bba376314f1f0d71&dis_t=1791988441&m=4f47ca16c70335843812baf739e405e2",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧钝刀切番茄压烂，字幕「刀钝了别扔」，用失败画面抓住持钝刀家庭。"
+              "desc": "首帧一把钝刀在电动磨刀器上抽拉几下，切番茄瞬间薄片不流汁，字幕「厨房必备」，口播「厨房必备！张小泉电动磨刀器」。用「刀钝到切不动」与「几秒磨出锋利」的反差开场，抓住家里刀钝又不会磨刀的人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍磨刀石磨半天还磨不快，旁白「手磨又累又不锋利」，放大费力痛点。"
+              "desc": "镜头切到用传统磨刀石磨刀，角度拿不准、磨半天还是钝，手还容易划伤，口播点出「磨刀石不会用、磨不锋利还伤手」。把「刀钝了只能凑合用」的无奈具体化，放大对傻瓜式磨刀工具的需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "电动磨刀器出场，讲全自动快速磨刀，菜刀剪刀都能磨，回应省力需求。"
+              "desc": "电动磨刀器出场，特写磨刀槽与全自动结构，演示放刀进去几秒抽出即锋利，菜刀剪刀都能磨。口播「全自动磨刀，菜刀剪刀快速磨，厨房必备」，用自动结构与多刀型适配回应不会磨、磨不快、伤手三大痛点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "磨前切纸难、磨后切纸顺滑的对照，给出锋利证据。"
+              "desc": "实拍三组对照：磨前切番茄压烂 vs 磨后薄片完整；磨前剪布毛边 vs 磨后一剪到底；连续磨三把刀依旧稳定。用前后对照的可视证据证明「几秒回锋」，再补一个收纳小巧不占台面的镜头强化厨房适配。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述快速省力，喊「厨房必备进直播间」，承接直播链路。"
+              "desc": "磨好的刀切菜利落，口播复述「全自动磨刀器，菜刀剪刀快速磨，厨房必备」，叠加直播间限时价与赠品提示，明确「点进直播间看磨刀实测、下单即用」，用直播链路把锋利演示转成下单动作。"
             }
           },
-          "materialId": "1684c0cbf3e18d43cdbe",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "05395b25e690f125eb9d",
+          "frameStatus": "pending"
         },
         {
           "rank": 10,
           "sourceId": "S1R11",
-          "title": "304不锈钢蒸锅·可视拱盖多层加厚蒸锅",
-          "product": "304不锈钢蒸锅",
-          "customer": "乐有鑫",
-          "chain": "CID",
-          "tag": "功能演示·可视防烫",
-          "spend": 14995.67,
-          "ctr": 7.33,
-          "cvr": 1.25,
-          "cpm": 29.16,
-          "duration": "约229s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3tqb5saadhqai2w7hmvvbthae3goahwka.f0.mp4?dis_k=a684e4d23a5623770d5ff5f5ec98b648&dis_t=1793348773&m=26de4bc2dc589624731cc56ce11d4196",
-          "frames": [
-            {
-              "src": "assets/frames/upload-5aea01fdc0315c5e9f8b/frame-01.jpg",
-              "time": "13.7s"
-            },
-            {
-              "src": "assets/frames/upload-5aea01fdc0315c5e9f8b/frame-02.jpg",
-              "time": "54.9s"
-            },
-            {
-              "src": "assets/frames/upload-5aea01fdc0315c5e9f8b/frame-03.jpg",
-              "time": "98.4s"
-            },
-            {
-              "src": "assets/frames/upload-5aea01fdc0315c5e9f8b/frame-04.jpg",
-              "time": "141.9s"
-            },
-            {
-              "src": "assets/frames/upload-5aea01fdc0315c5e9f8b/frame-05.jpg",
-              "time": "187.7s"
-            }
-          ],
+          "title": "高碳钢菜刀·轴承钢手工锻打斩切一体",
+          "product": "高碳钢菜刀",
+          "customer": "永州市冷水滩区坤锋网络科技有限公司",
+          "chain": "小店",
+          "tag": "工艺信任 · 加厚刀背剁切",
+          "spend": 10030.4,
+          "ctr": 3.86,
+          "cvr": 2.07,
+          "cpm": 52.09,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3jebbqaacziajwps5ivvbqsiedbeqegca.f0.mp4?dis_k=af2fbd15146da69bf0d2ce14554da9d3&dis_t=1784688736&m=b98326048ca9a9e78e359a7eaf752122&sha256=7f0d6a53b894cb8b75e9365722de5409d13ac4c9c16fd0ec52407ad77bc1fbfb",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧掀开拱盖热气腾腾，字幕「蒸包子不用掀盖看」，用可视卖点抓住早餐家庭。"
+              "desc": "首帧一把带锻纹的厚背菜刀重重落在砧板上，一刀剁断整根猪骨，字幕「1.2斤斩切一体」，口播「优质钢材打造，加厚刀背轻松剁切」。用「薄刀剁骨卷刃」与「厚背一刀断骨」的反差，抓住常剁骨、砍鸡鸭的家庭用户。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍旧蒸锅盖烫手、看不清熟没熟，旁白「掀盖跑气还烫手」，放大痛点。"
+              "desc": "镜头切到普通菜刀剁排骨，刀身薄、震手、刀刃卷口，砍两下就卡骨缝，口播点出「刀太薄剁骨卷刃、还震得手麻」。把「买肉回家剁不动」的挫败感具体化，放大对厚背斩切刀的需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "304不锈钢多层蒸锅出场，讲可视拱盖好观察、防烫把手，回应安全需求。"
+              "desc": "高碳钢菜刀出场，特写轴承钢锻打纹理、加厚刀背与已开刃刃口，演示斩切一体兼顾剁骨与切片。口播「优质钢材打造，加厚刀背轻松剁切，切菜切肉得心应手」，用钢材与刀背结构回应卷刃、震手两大痛点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "多层同时蒸包子玉米，透过拱盖看熟度，给出高效证据。"
+              "desc": "连续实拍：剁排骨一刀断、砍鸡鸭不卡骨、切片薄而不断、拍蒜一刀碎。用「剁、砍、切、拍」四组动作证明斩切两用，再补一个实木手柄握感舒适的细节，强化长时间使用不累手。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述加厚防烫，喊「点链接领券下单」，承接CID链路。"
+              "desc": "整刀立在砧板上，口播复述「加厚刀背轻松剁切，切菜切肉得心应手，已开刃即用」，叠加小店限时价与厂家直发提示，明确「点进小店直接拍、开刃发货」，用小店链路承接剁骨刚需人群。"
             }
           },
-          "materialId": "5aea01fdc0315c5e9f8b",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "c32c5b430c72f148e0fe",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 11,
+          "sourceId": "S1R12",
+          "title": "烧烤夹·不锈钢防滑夹头沥油好夹",
+          "product": "烧烤夹",
+          "customer": "潮州市潮安区彩塘镇坤松五金工具店",
+          "chain": "小店",
+          "tag": "场景演示 · 防滑沥油",
+          "spend": 9682.51,
+          "ctr": 2.09,
+          "cvr": 23.93,
+          "cpm": 26.78,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3vyaasaaaciacvv2uhfubvlqebgxaacka.f0.mp4?dis_k=8de9a19d145af4e4caa27b771e61b8ed&dis_t=1795142236&m=248d3f162a574a2d40464e483897e880&sha256=b973281874edc29647bde892a9ae1cb59860ce6978aa29664f0e539cfc4bce4c",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧一双加长不锈钢夹从烤盘上夹起整块五花肉，油汁顺着夹缝滴落，字幕「防滑夹头沥油好夹」，口播「不锈钢烤肉夹，防滑夹头沥油好夹」。用「筷子夹肉打滑掉回烤盘」与「一夹稳当沥油」的反差，抓住爱在家烤肉、露营烧烤的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头切到用筷子翻烤肉，肉滑落、油溅手、夹不稳烫到手，口播点出「筷子夹不住、油溅烫手、翻面费劲」。把家庭烤肉时的手忙脚乱具体化，放大对专用烤肉夹的需求。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "烧烤夹出场，特写加厚加长不锈钢夹身与防滑齿状夹头，演示夹肉不滑、夹起自动沥油。口播「不锈钢加厚加长，食品级防滑夹头，沥油好夹」，用材质与夹头结构回应打滑、烫手两大痛点，建立厨房烧烤通用价值。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "实拍三组：夹五花肉翻面不滑、夹蔬菜不散、夹完悬空沥油不滴桌。再补一个夹子挂孔收纳、清洗一冲即净的镜头，用「稳、沥、净」的可视证据强化实用，顺带展示家用烧烤盘与露营场景通用。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "夹着烤好的肉递到镜头前，口播复述「防滑夹头沥油好夹，不锈钢加厚加长」，叠加小店低价与多件更划算提示，明确「点进小店直接拍、烧烤露营都能用」，用小店链路承接高转化下单。"
+            }
+          },
+          "materialId": "a896b0b6d6e7a473fd4b",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 12,
+          "sourceId": "S1R13",
+          "title": "辣小娘铁高压锅·微压锅三十分钟炖软烂",
+          "product": "辣小娘铁高压锅",
+          "customer": "辣小娘",
+          "chain": "直播",
+          "tag": "时间对比 · 微压快炖",
+          "spend": 9541.26,
+          "ctr": 3.61,
+          "cvr": 11.61,
+          "cpm": 218.82,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53gaammaaaayaaqu7lonvbumaeyyyabrsa.f0.mp4?dis_k=fb32a9fb0fdd2965d9fa002b2bd4b2ce&dis_t=1793839096&m=240f1e9fa489456a083a9c25fcfc99d8&sha256=a32ee6add4b0005f90d309150a9019c39ce10ec20af0de0fdf54cc218ca485e3",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧筷子夹起一块炖猪蹄，皮肉一抖就脱骨，字幕「两小时变三十分钟」，口播「炖猪蹄要两小时？微压锅三十分钟炖得软烂」。用「炖两小时」与「三十分钟软烂」的时间反差开场，抓住想炖肉又没耐心的家庭主厨。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头切到普通汤锅炖猪蹄，水烧干一半肉还硬，守着灶台两小时不敢走，口播点出「炖半天不烂、还得一直看火」。把「想喝汤却耗不起时间」的焦虑具体化，放大快炖需求。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "微压锅出场，特写钛不沾内壁与防爆锅盖、双耳结构，演示上压后三十分钟猪蹄软烂脱骨。口播「钛不沾微压锅，防爆炖汤煮粥，电磁炉煤气通用，三十分钟炖得软烂」，用微压机制与防爆结构回应耗时与安全痛点。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "实拍对照：普通锅两小时猪蹄仍硬 vs 微压锅三十分钟一夹脱骨；再补炖鸡汤十五分钟汤色浓白、煮粥不溢锅。用时间与口感双重证据证明快炖，顺带展示防爆阀与双耳端锅安全。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "掀盖热气腾腾的猪蹄端上桌，口播复述「炖猪蹄三十分钟软烂，防爆又耐用，煲汤炖肉十来分钟搞定」，叠加直播间限时价与赠品提示，明确「点进直播间看炖煮实测、下单即用」，用直播链路承接。"
+            }
+          },
+          "materialId": "c30706ea01387408e0ea",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 13,
+          "sourceId": "S1R14",
+          "title": "原汁机·大容量榨汁杯69.9元卖爆",
+          "product": "原汁机",
+          "customer": "马到",
+          "chain": "CID",
+          "tag": "价格锚点 · 快速榨汁",
+          "spend": 9346.31,
+          "ctr": 5.7,
+          "cvr": 12.01,
+          "cpm": 173.37,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53xubvkaadhuai6mmuibvbtpiekw6qgvka.f0.mp4?dis_k=ee03e51ebe145282e9f5b0414028315f&dis_t=1788337105&m=61ca54092452a5fab7d75136bea4590e&sha256=4bd40ecc56b72c845478930027291dbbb78fd89a790264fd087257c1d7f779f5",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧一整颗水果丢进榨汁杯，几秒打成细腻果汁倒满一杯，字幕「不要199不要99，仅需69.9」，口播「卖爆了！不要199不要99，大容量榨汁杯，快速榨汁，仅需69.9元」。用高价锚点与69.9的反差直接砸停留，抓住想喝鲜榨又嫌榨汁机贵的用户。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头切到外面买一杯鲜榨果汁二三十块、还不一定纯，家里榨汁机又大又难洗，口播点出「外面一杯太贵、机器难洗占地方」。把「想喝鲜榨又贵又麻烦」的痛点具体化，放大平价便携榨汁需求。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "榨汁杯出场，特写大容量杯身与刀头结构，演示放水果几秒出汁、直接拎杯带走。口播「大容量榨汁杯，快速榨汁，仅需69.9元」，用便携结构与快速出汁回应贵、麻烦两大痛点，给出69.9价值锚点。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "实拍三组：榨西瓜汁细腻无渣、榨果蔬混合汁颜色鲜亮、冲水一冲即净。再补一个装满冰块打冰沙的镜头，用「快、细、易洗」的可视证据强化实用，顺带展示办公室、健身后随身携带。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "一杯鲜榨果汁递到镜头前，口播复述「大容量榨汁杯，快速榨汁，仅需69.9元，卖爆了」，叠加CID链路限时价与包邮提示，明确「点进链接直接拍、69.9带回家」，用CID链路承接价格冲动下单。"
+            }
+          },
+          "materialId": "5d7619ee129ca26f8149",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 14,
+          "sourceId": "S1R15",
+          "title": "不锈钢剪刀·一把剪鸡骨杀鱼剪蔬菜",
+          "product": "不锈钢剪刀",
+          "customer": "漳浦县博本贸易商行",
+          "chain": "CID",
+          "tag": "多功能演示 · 强力剪骨",
+          "spend": 8665.91,
+          "ctr": 0.91,
+          "cvr": 8.49,
+          "cpm": 373.48,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53nedgcaagvyaav3hy4zvby2iemfuqmyka.f0.mp4?dis_k=dbcf34478a842ce75ded6f8936dbb8f1&dis_t=1795058688&m=28e2740d1e7b3b6d6f12ba0f7644e9d2&sha256=aec3f776b6c29260f058271a4dd121f5ef90296e63a2392e0b577bfadd814bdd",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧一把加厚不锈钢剪刀咔嚓剪断鸡骨，骨断面整齐，字幕「厨房一把就够用」，口播「厨房一把就够用，剪鸡骨、杀鱼、剪蔬菜，日常做饭超省心」。用「菜刀剁鸡骨震手」与「剪刀一剪断骨」的反差，抓住常处理鸡鸭鱼的家庭用户。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头切到用菜刀剁鸡，骨头飞溅、砧板震、刀刃卷口，杀鱼还得换刀，口播点出「剁鸡飞溅、刀钝卷刃、工具换来换去」。把处理整鸡整鱼的麻烦具体化，放大一把多功能剪刀的需求。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "不锈钢剪刀出场，特写加厚刀身与强力剪轴、防滑手柄，演示剪鸡骨、剪鱼鳍、剪蔬菜一剪到底。口播「德系加厚不锈钢，强力剪鸡鸭鹅骨头，食物剪子一把够用」，用加厚材质与剪轴结构回应剪不动、易崩口痛点。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "连续实拍：剪鸡骨不崩口、剪鱼鳍利落、剪蔬菜整齐、剪包装袋顺手。再补一个冲水一冲即净、挂孔收纳的镜头，用「剪骨、剪鱼、剪菜」多场景证据强化多功能，顺带展示清洗安全。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "剪刀剪完鸡骨放回挂钩，口播复述「厨房一把就够用，剪鸡骨、杀鱼、剪蔬菜，日常做饭超省心」，叠加CID限时价与包邮提示，明确「点进链接直接拍、一把顶多把」，用CID链路承接高转化下单。"
+            }
+          },
+          "materialId": "dcd624a887d1e7e66436",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 15,
+          "sourceId": "S1R16",
+          "title": "真空封口家用封口机·持久锁鲜食材更有营养",
+          "product": "真空封口家用封口机",
+          "customer": "耀拓",
+          "chain": "直播",
+          "tag": "保鲜痛点 · 真空锁鲜",
+          "spend": 8664.63,
+          "ctr": 3.5,
+          "cvr": 6.59,
+          "cpm": 102.47,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53gma2aaabciaiiqitevvrwmyeuazqdica.f0.mp4?dis_k=0d4b713c683d8f0bef8611ac3d657346&dis_t=1796351089&m=23eafc33d3563204a42e926b8820551d&sha256=8e5f4d4bc3c9b80fad7503f157e8b12d6c746491fe7219a3f8167f8a3629e4fe",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧一块鲜肉放进真空袋，机器抽气封口，袋子瞬间紧贴肉面，字幕「持久锁鲜」，口播「真的太好用了！持久锁鲜，食材更有营养，绝对不要错过」。用「冰箱里食材放两天就坏」与「真空封住不变质」的反差，抓住囤菜、常备食材的家庭。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头切到冰箱里蔬菜发黄、肉类冻伤结霜、零食受潮，口播点出「买多了放坏、冻肉结霜变柴、干货受潮」。把「囤菜却总浪费」的焦虑具体化，放大真空保鲜需求。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "真空封口机出场，特写抽气口与封口条，演示放袋、按键、几秒抽真空封口一气呵成。口播「智能抽真空封口机，持久锁鲜，食材更有营养，蔬菜水果肉类零食都能封」，用抽真空机制回应变质、受潮、冻伤三大痛点。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "实拍三组：封鲜肉冷冻不结霜、封蔬菜一周仍翠绿、封零食不回潮。再补一个封完直接水煮不进水、袋口一撕即开的镜头，用「冻、存、煮」的可视证据强化锁鲜与密封，顺带展示商用家用都适配。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "封好的食材整齐码进冰箱，口播复述「持久锁鲜，食材更有营养，绝对不要错过」，叠加直播间限时价与赠袋福利，明确「点进直播间看封口实测、下单送封口袋」，用直播链路承接囤菜人群转化。"
+            }
+          },
+          "materialId": "1874b1c7205bea4fe403",
+          "frameStatus": "pending"
         }
       ]
     },
