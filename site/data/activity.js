@@ -5,7 +5,7 @@ window.ACTIVITY_DATA = {
     {
       tag: "内容激励",
       title: "原生好内容激励活动",
-      image: "assets/activity/native-content.svg",
+      image: "assets/activity/native-content-campaign.webp",
       text: "查看企业微信文档，了解原生好内容激励规则。",
       link: "https://doc.weixin.qq.com/doc/w3_AA4AhgaoAD0CNoNIY6IzRRQGQT0n3?scode=AJEAIQdfAAomdV9TyJAQkAEwaMADE",
       updatedAt: "2026-12-15"
@@ -13,7 +13,7 @@ window.ACTIVITY_DATA = {
     {
       tag: "小店营销",
       title: "腾讯营销小店集福星活动",
-      image: "assets/activity/lucky-star.svg",
+      image: "assets/activity/lucky-star-campaign.webp",
       text: "打开微信公众平台原文，查看集福星活动玩法。",
       link: "https://mp.weixin.qq.com/s/XbBC92CKmKN1QdkvTAjkog",
       updatedAt: "2026-12-15"
