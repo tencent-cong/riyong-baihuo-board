@@ -3,6 +3,22 @@ window.ACTIVITY_DATA = {
   /* eventEndAt：活动本身结束时间，过后卡片自动标注「已结束 · 可回顾复盘」；endAt：卡片在首页下架时间 */
   items: [
     {
+      tag: "内容激励",
+      title: "原生好内容激励活动",
+      image: "assets/activity/native-content.svg",
+      text: "查看企业微信文档，了解原生好内容激励规则。",
+      link: "https://doc.weixin.qq.com/doc/w3_AA4AhgaoAD0CNoNIY6IzRRQGQT0n3?scode=AJEAIQdfAAomdV9TyJAQkAEwaMADE",
+      updatedAt: "2026-12-15"
+    },
+    {
+      tag: "小店营销",
+      title: "腾讯营销小店集福星活动",
+      image: "assets/activity/lucky-star.svg",
+      text: "打开微信公众平台原文，查看集福星活动玩法。",
+      link: "https://mp.weixin.qq.com/s/XbBC92CKmKN1QdkvTAjkog",
+      updatedAt: "2026-12-15"
+    },
+    {
       tag: "12.12 大促 · 消电日百",
       title: "消电日百 · 微信小店 12.12 生意经营爆量宝典",
       image: "assets/activity/double12-playbook.png",
