@@ -24,10 +24,10 @@ window.ACTIVITY_DATA = {
       image: "assets/activity/double12-playbook.png",
       text: "【企微文档】平台最新限时活动解读：12.12 大促关键变化与机会点、消电日百小店投放趋势、活动玩法与营销激励政策、投放与经营指南。点击查看宝典",
       link: "https://doc.weixin.qq.com/doc/w3_AQkAEwaMADECNQAiPJsjLRHmwBDQH?scode=AJEAIQdfAAo9uCvnUKAQkAEwaMADE",
-      eventEndAt: "2026-12-12T23:59:59+08:00",
-      startAt: "2026-12-01T00:00:00+08:00",
-      endAt: "2026-12-20T23:59:59+08:00",
-      updatedAt: "2026-12-03"
+      eventEndAt: "2026-12-30T23:59:59+08:00",
+      startAt: "2026-11-28T00:00:00+08:00",
+      endAt: "2027-01-15T23:59:59+08:00",
+      updatedAt: "2026-12-15"
     },
     {
       tag: "12.12 大促 · 活动测算器",
@@ -35,10 +35,10 @@ window.ACTIVITY_DATA = {
       image: "assets/activity/double12-calculator.png",
       text: "【经营工具】12.12 大促活动收益与投放测算器，输入经营数据即可测算活动收益、ROI 与激励，辅助大促投放决策。点击打开测算器（需在办公内网环境访问）",
       link: "http://1.14.143.207:9003/peipei",
-      eventEndAt: "2026-12-12T23:59:59+08:00",
-      startAt: "2026-12-01T00:00:00+08:00",
-      endAt: "2026-12-20T23:59:59+08:00",
-      updatedAt: "2026-12-03"
+      eventEndAt: "2026-12-30T23:59:59+08:00",
+      startAt: "2026-11-28T00:00:00+08:00",
+      endAt: "2027-01-15T23:59:59+08:00",
+      updatedAt: "2026-12-15"
     },
     {
       tag: "12.12 大促 · 玩法说明",
@@ -46,10 +46,10 @@ window.ACTIVITY_DATA = {
       image: "assets/activity/double12-marketing.png",
       text: "【一图长图】微信小店「双12 & 年终狂欢」大促激励政策：大促节奏、满减券四档权益、直播大场及迁移激励（最高累计200万点）、主播专属券与报名路径，一图看全。点击查看玩法说明",
       link: "activity/double12-marketing.html",
-      eventEndAt: "2026-12-12T23:59:59+08:00",
-      startAt: "2026-12-01T00:00:00+08:00",
-      endAt: "2026-12-20T23:59:59+08:00",
-      updatedAt: "2026-12-03"
+      eventEndAt: "2026-12-30T23:59:59+08:00",
+      startAt: "2026-11-28T00:00:00+08:00",
+      endAt: "2027-01-15T23:59:59+08:00",
+      updatedAt: "2026-12-15"
     },
     {
       tag: "11.11 大促 · 消电日百",
