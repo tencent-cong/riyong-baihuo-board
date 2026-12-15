@@ -4,7 +4,7 @@ window.CREATIVE_DATA = {
   "meta": {
     "period": "2026年7月（全量2,494条素材）",
     "dataUpdatedAt": "2026-12-07",
-    "frameUpdatedAt": "2026-12-14T23:25:10.041717+00:00",
+    "frameUpdatedAt": "2026-12-15T17:00:46.267520+00:00",
     "owner": "创意分析组"
   },
   "tracks": [
@@ -3729,7 +3729,7 @@ window.CREATIVE_DATA = {
           "materialId": "eb02aa8dacc1ee574bdf",
           "frameStatus": "failed",
           "frameError": "range: could not convert string to float: 'N/A' | download: could not convert string to float: 'N/A'",
-          "frameUpdatedAt": "2026-12-14T23:25:10.041714+00:00"
+          "frameUpdatedAt": "2026-12-15T17:00:46.267490+00:00"
         },
         {
           "rank": 9,
@@ -5177,7 +5177,7 @@ window.CREATIVE_DATA = {
           "materialId": "9d51a8683706a6a98b4d",
           "frameStatus": "failed",
           "frameError": "range: could not convert string to float: 'N/A' | download: could not convert string to float: 'N/A'",
-          "frameUpdatedAt": "2026-12-14T23:25:10.041683+00:00"
+          "frameUpdatedAt": "2026-12-15T17:00:46.267518+00:00"
         },
         {
           "rank": 3,
