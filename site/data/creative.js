@@ -4,7 +4,7 @@ window.CREATIVE_DATA = {
   "meta": {
     "period": "2026年7月（全量2,494条素材）",
     "dataUpdatedAt": "2026-12-17",
-    "frameUpdatedAt": "2026-12-17T07:10:22.535221+00:00",
+    "frameUpdatedAt": "2026-12-17T14:29:40.399136+00:00",
     "owner": "创意分析组"
   },
   "tracks": [
@@ -4052,7 +4052,7 @@ window.CREATIVE_DATA = {
           "materialId": "eb02aa8dacc1ee574bdf",
           "frameStatus": "failed",
           "frameError": "range: could not convert string to float: 'N/A' | download: could not convert string to float: 'N/A'",
-          "frameUpdatedAt": "2026-12-17T07:10:22.535207+00:00"
+          "frameUpdatedAt": "2026-12-17T14:29:40.399115+00:00"
         },
         {
           "rank": 9,
