@@ -4,7 +4,7 @@ window.CREATIVE_DATA = {
   "meta": {
     "period": "2026年7月（全量2,494条素材）",
     "dataUpdatedAt": "2026-12-17",
-    "frameUpdatedAt": "2026-12-17T03:26:04.615970+00:00",
+    "frameUpdatedAt": "2026-12-17T06:22:07.730636+00:00",
     "owner": "创意分析组"
   },
   "tracks": [
@@ -1712,9 +1712,30 @@ window.CREATIVE_DATA = {
           "ctr": 3.13,
           "cvr": 13.97,
           "cpm": 312.08,
-          "duration": "未提供",
+          "duration": "约221s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53hyaqiaabsaahgtax35vrwpqeaq7acbca.f0.mp4?dis_k=15b16781827c66e8ebd004b08eb97f34&dis_t=1796729280&m=485a8efcb29e27a58c1718d0fb33ccd2&sha256=827793414faab0a463ea6af5f1efa67f97974aa13ac7626981cc608cbe16bea9",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-199757e115db30ec316a/frame-01.jpg",
+              "time": "13.3s"
+            },
+            {
+              "src": "assets/frames/upload-199757e115db30ec316a/frame-02.jpg",
+              "time": "53.1s"
+            },
+            {
+              "src": "assets/frames/upload-199757e115db30ec316a/frame-03.jpg",
+              "time": "95.2s"
+            },
+            {
+              "src": "assets/frames/upload-199757e115db30ec316a/frame-04.jpg",
+              "time": "137.2s"
+            },
+            {
+              "src": "assets/frames/upload-199757e115db30ec316a/frame-05.jpg",
+              "time": "181.5s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -1738,7 +1759,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "199757e115db30ec316a",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         },
         {
           "rank": 2,
@@ -1752,9 +1774,30 @@ window.CREATIVE_DATA = {
           "ctr": 2.14,
           "cvr": 13.13,
           "cpm": 89.67,
-          "duration": "未提供",
+          "duration": "约62s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b534eabkaaanqajkaqoe5vrvyiecxqqafka.f0.mp4?dis_k=e7361b02883f2172d017e88681aa512d&dis_t=1796112527&m=d7b991811d3b3a5e97eae84cd624ba63",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-db87d6c02699b323a32f/frame-01.jpg",
+              "time": "3.7s"
+            },
+            {
+              "src": "assets/frames/upload-db87d6c02699b323a32f/frame-02.jpg",
+              "time": "14.9s"
+            },
+            {
+              "src": "assets/frames/upload-db87d6c02699b323a32f/frame-03.jpg",
+              "time": "26.8s"
+            },
+            {
+              "src": "assets/frames/upload-db87d6c02699b323a32f/frame-04.jpg",
+              "time": "38.6s"
+            },
+            {
+              "src": "assets/frames/upload-db87d6c02699b323a32f/frame-05.jpg",
+              "time": "51.0s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -1778,7 +1821,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "db87d6c02699b323a32f",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         },
         {
           "rank": 3,
@@ -1792,9 +1836,30 @@ window.CREATIVE_DATA = {
           "ctr": 1.5,
           "cvr": 19.4,
           "cpm": 33.94,
-          "duration": "未提供",
+          "duration": "约30s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53recw2aaf3aalbzhx5jvb7cienweqk3ka.f0.mp4?dis_k=e79cce233a2e7ac9cdcb44c675acd27b&dis_t=1796009806&m=20a5108fe3270c624b63e28130eb6af2&sha256=8f6c79c79c6ae888bc87135a4190665032f826878dc75e0362a7e192e9d05908",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-0180a8036c816c5d9c3c/frame-01.jpg",
+              "time": "1.8s"
+            },
+            {
+              "src": "assets/frames/upload-0180a8036c816c5d9c3c/frame-02.jpg",
+              "time": "7.2s"
+            },
+            {
+              "src": "assets/frames/upload-0180a8036c816c5d9c3c/frame-03.jpg",
+              "time": "12.8s"
+            },
+            {
+              "src": "assets/frames/upload-0180a8036c816c5d9c3c/frame-04.jpg",
+              "time": "18.5s"
+            },
+            {
+              "src": "assets/frames/upload-0180a8036c816c5d9c3c/frame-05.jpg",
+              "time": "24.4s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -1818,7 +1883,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "0180a8036c816c5d9c3c",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         },
         {
           "rank": 4,
@@ -1832,9 +1898,30 @@ window.CREATIVE_DATA = {
           "ctr": 0.84,
           "cvr": 15.94,
           "cpm": 37.89,
-          "duration": "未提供",
+          "duration": "约44s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3lqbjoaac4maarvx4bfvbqxaes5oaff2a.f0.mp4?dis_k=e8fe6a36a084737ecfa701e2ef9898e7&dis_t=1795588481&m=a80ec513823d0a691a0449bd30969143&sha256=0d8ceaac5681bff17c3759c67814f2c63f545063f18265fb3784cc32bce37e45",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-7382931684fb40c9a57d/frame-01.jpg",
+              "time": "2.6s"
+            },
+            {
+              "src": "assets/frames/upload-7382931684fb40c9a57d/frame-02.jpg",
+              "time": "10.6s"
+            },
+            {
+              "src": "assets/frames/upload-7382931684fb40c9a57d/frame-03.jpg",
+              "time": "18.9s"
+            },
+            {
+              "src": "assets/frames/upload-7382931684fb40c9a57d/frame-04.jpg",
+              "time": "27.3s"
+            },
+            {
+              "src": "assets/frames/upload-7382931684fb40c9a57d/frame-05.jpg",
+              "time": "36.1s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -1858,7 +1945,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "7382931684fb40c9a57d",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         },
         {
           "rank": 5,
@@ -1872,9 +1960,30 @@ window.CREATIVE_DATA = {
           "ctr": 3.54,
           "cvr": 4.21,
           "cpm": 80.59,
-          "duration": "未提供",
+          "duration": "约137s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53omaksaaaz4ae7pq3yjvru4yevfzqbkka.f0.mp4?dis_k=a595e5d9909d19ff0951379970e9146b&dis_t=1797324168&m=a1f1baca2021e647966eb1a4d2ed1dac&sha256=df540eb3e8a016658e33710c7231db88141ed94c8cb7da473f2dd49c34891a76",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-d533bdffc8b8e3bd3ba4/frame-01.jpg",
+              "time": "8.2s"
+            },
+            {
+              "src": "assets/frames/upload-d533bdffc8b8e3bd3ba4/frame-02.jpg",
+              "time": "32.9s"
+            },
+            {
+              "src": "assets/frames/upload-d533bdffc8b8e3bd3ba4/frame-03.jpg",
+              "time": "59.0s"
+            },
+            {
+              "src": "assets/frames/upload-d533bdffc8b8e3bd3ba4/frame-04.jpg",
+              "time": "85.0s"
+            },
+            {
+              "src": "assets/frames/upload-d533bdffc8b8e3bd3ba4/frame-05.jpg",
+              "time": "112.4s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -1898,7 +2007,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "d533bdffc8b8e3bd3ba4",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         },
         {
           "rank": 6,
@@ -1912,9 +2022,30 @@ window.CREATIVE_DATA = {
           "ctr": 6.54,
           "cvr": 1.03,
           "cpm": 13.11,
-          "duration": "未提供",
+          "duration": "约105s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3eeaheaaao4afnaa5zzvruiieoiqqa4sa.f0.mp4?dis_k=7d620e5bfb7a69c317cc561108489c47&dis_t=1797071967&m=7ca482f7484fa83b6d6aafc28afe58b4&sha256=d1a84936e0298dd12c433a74a74fff525cccd16409d01131e465c0e19c1d224c",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-0d70f76e3d03521b4a23/frame-01.jpg",
+              "time": "6.3s"
+            },
+            {
+              "src": "assets/frames/upload-0d70f76e3d03521b4a23/frame-02.jpg",
+              "time": "25.3s"
+            },
+            {
+              "src": "assets/frames/upload-0d70f76e3d03521b4a23/frame-03.jpg",
+              "time": "45.3s"
+            },
+            {
+              "src": "assets/frames/upload-0d70f76e3d03521b4a23/frame-04.jpg",
+              "time": "65.3s"
+            },
+            {
+              "src": "assets/frames/upload-0d70f76e3d03521b4a23/frame-05.jpg",
+              "time": "86.4s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -1938,7 +2069,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "0d70f76e3d03521b4a23",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         },
         {
           "rank": 7,
@@ -1952,9 +2084,30 @@ window.CREATIVE_DATA = {
           "ctr": 1.27,
           "cvr": 18.84,
           "cpm": 26.76,
-          "duration": "未提供",
+          "duration": "约46s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3v4abcaaafeaivjab2nvrvlyecgxqaeka.f0.mp4?dis_k=94f24321cb52d516d3101a9f67d4846f&dis_t=1795267481&m=bcc243509fd73bf7b6a9b53e4f04cdaa&sha256=613d1953d4ece55da8d482f18114b30467f51e79aac9b8f1d08190d67be2b0c4",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-f0c806a1b6c12b1cbd70/frame-01.jpg",
+              "time": "2.8s"
+            },
+            {
+              "src": "assets/frames/upload-f0c806a1b6c12b1cbd70/frame-02.jpg",
+              "time": "11.1s"
+            },
+            {
+              "src": "assets/frames/upload-f0c806a1b6c12b1cbd70/frame-03.jpg",
+              "time": "19.9s"
+            },
+            {
+              "src": "assets/frames/upload-f0c806a1b6c12b1cbd70/frame-04.jpg",
+              "time": "28.7s"
+            },
+            {
+              "src": "assets/frames/upload-f0c806a1b6c12b1cbd70/frame-05.jpg",
+              "time": "37.9s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -1978,7 +2131,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "f0c806a1b6c12b1cbd70",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         },
         {
           "rank": 8,
@@ -1992,9 +2146,30 @@ window.CREATIVE_DATA = {
           "ctr": 3.84,
           "cvr": 3.33,
           "cpm": 27.94,
-          "duration": "未提供",
+          "duration": "约189s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53w4amiaaa6uamiqquf5vrvnyeys3qbrca.f0.mp4?dis_k=7636ef05fe2b679f68515e303477a9c3&dis_t=1796472919&m=3560e33c7837cb787c0b0fb9015a8b2f&sha256=64bffe1e0630dd735667f98273ac9accdf86ae05bf06b1e7a430b5168a70c5b5",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-c364e7a6ecb2cdffd313/frame-01.jpg",
+              "time": "11.4s"
+            },
+            {
+              "src": "assets/frames/upload-c364e7a6ecb2cdffd313/frame-02.jpg",
+              "time": "45.4s"
+            },
+            {
+              "src": "assets/frames/upload-c364e7a6ecb2cdffd313/frame-03.jpg",
+              "time": "81.4s"
+            },
+            {
+              "src": "assets/frames/upload-c364e7a6ecb2cdffd313/frame-04.jpg",
+              "time": "117.3s"
+            },
+            {
+              "src": "assets/frames/upload-c364e7a6ecb2cdffd313/frame-05.jpg",
+              "time": "155.2s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -2018,7 +2193,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "c364e7a6ecb2cdffd313",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         },
         {
           "rank": 9,
@@ -2032,9 +2208,30 @@ window.CREATIVE_DATA = {
           "ctr": 1.87,
           "cvr": 23.05,
           "cpm": 96.45,
-          "duration": "未提供",
+          "duration": "约177s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3oycjwaaebuamtrvdtrvb45qetn3ajg2a.f0.mp4?dis_k=dbbf61c74f094463105e0d05797a1dfc&dis_t=1794202816&m=19101d13f4ba11e0a8312d6f334d2ca5&sha256=386edd208f27634e8854275c8908e51fb6422f575135fc3c2faa81712fc23544",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-3edb72f6de7e5ce97e6d/frame-01.jpg",
+              "time": "10.6s"
+            },
+            {
+              "src": "assets/frames/upload-3edb72f6de7e5ce97e6d/frame-02.jpg",
+              "time": "42.5s"
+            },
+            {
+              "src": "assets/frames/upload-3edb72f6de7e5ce97e6d/frame-03.jpg",
+              "time": "76.2s"
+            },
+            {
+              "src": "assets/frames/upload-3edb72f6de7e5ce97e6d/frame-04.jpg",
+              "time": "109.9s"
+            },
+            {
+              "src": "assets/frames/upload-3edb72f6de7e5ce97e6d/frame-05.jpg",
+              "time": "145.3s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -2058,7 +2255,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "3edb72f6de7e5ce97e6d",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         },
         {
           "rank": 10,
@@ -2072,9 +2270,30 @@ window.CREATIVE_DATA = {
           "ctr": 4.06,
           "cvr": 7.98,
           "cpm": 34.44,
-          "duration": "未提供",
+          "duration": "约97s",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3d4atmaabtuaj4byscfvrwhyegypqcnsa.f0.mp4?dis_k=31bae7d282c0fd3dfd1d61db85014277&dis_t=1796450494&m=5ad8cc96796d27ca9d8f8f7863f723fe&sha256=8003dd42e987a0c30b955f6bf8d7d94344d8160fbd81937ed9ed5b994d01978a",
-          "frames": [],
+          "frames": [
+            {
+              "src": "assets/frames/upload-59e094ab9db14b8fc7de/frame-01.jpg",
+              "time": "5.8s"
+            },
+            {
+              "src": "assets/frames/upload-59e094ab9db14b8fc7de/frame-02.jpg",
+              "time": "23.3s"
+            },
+            {
+              "src": "assets/frames/upload-59e094ab9db14b8fc7de/frame-03.jpg",
+              "time": "41.7s"
+            },
+            {
+              "src": "assets/frames/upload-59e094ab9db14b8fc7de/frame-04.jpg",
+              "time": "60.1s"
+            },
+            {
+              "src": "assets/frames/upload-59e094ab9db14b8fc7de/frame-05.jpg",
+              "time": "79.5s"
+            }
+          ],
           "golden5": {
             "hook": {
               "time": "0-3S",
@@ -2098,7 +2317,8 @@ window.CREATIVE_DATA = {
             }
           },
           "materialId": "59e094ab9db14b8fc7de",
-          "frameStatus": "pending"
+          "frameStatus": "ready",
+          "sourceType": "video"
         }
       ]
     },
