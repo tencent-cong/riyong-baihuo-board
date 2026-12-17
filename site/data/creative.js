@@ -1562,765 +1562,543 @@ window.CREATIVE_DATA = {
       "name": "生活日用-功效品",
       "key": "daily-effect",
       "owner": "",
-      "uploadedAt": "2026-11-27T08:43:59.331Z",
+      "uploadedAt": "2026-12-17T06:19:30.315Z",
       "metrics": {
-        "creativeCount": 12,
-        "ctr": 3.07,
-        "play3s": 16.9,
-        "cvr": 8.55,
-        "cpm": 79.6
+        "creativeCount": 19,
+        "ctr": 4.05,
+        "play3s": 18.32,
+        "cvr": 4.2,
+        "cpm": 39.01
       },
       "sellingWords": [
         {
-          "word": "自发热暖身",
+          "word": "草本温感",
           "weight": 100
         },
         {
-          "word": "草本热敷",
+          "word": "持续暖敷",
           "weight": 95
         },
         {
-          "word": "护膝护腰",
+          "word": "一贴温热",
           "weight": 90
         },
         {
-          "word": "哪里痛贴哪里",
+          "word": "独立包装",
           "weight": 86
         },
         {
-          "word": "透气不闷",
+          "word": "自发热",
           "weight": 82
         },
         {
-          "word": "久贴不移",
+          "word": "艾草生姜",
           "weight": 78
         },
         {
-          "word": "开肩直背",
+          "word": "穿戴式",
           "weight": 74
         },
         {
-          "word": "折叠便携",
+          "word": "不勒耳",
           "weight": 70
         },
         {
-          "word": "超薄无痕",
+          "word": "免蹲坐浴",
           "weight": 66
         },
         {
-          "word": "源头厂家直发",
+          "word": "透气亲肤",
           "weight": 62
         },
         {
-          "word": "温润舒适",
+          "word": "懒人友好",
           "weight": 58
         },
         {
-          "word": "四季可用",
+          "word": "多味草本",
           "weight": 54
         }
       ],
       "painWords": [
         {
-          "word": "肩颈腰腿酸胀",
+          "word": "手脚冰凉",
           "weight": 92
         },
         {
-          "word": "手脚冰凉怕冷",
+          "word": "久坐腰酸",
           "weight": 88
         },
         {
-          "word": "久坐体态差",
+          "word": "秋冬冻手凉脚",
           "weight": 84
         },
         {
-          "word": "空调房关节受寒",
-          "weight": 80
+          "word": "弯腰劳累",
+          "weight": 78
         },
         {
-          "word": "经期腹部不适",
-          "weight": 76
-        },
-        {
-          "word": "翻来覆去睡不着",
-          "weight": 70
+          "word": "怕冷发凉",
+          "weight": 72
         }
       ],
       "sellingContext": [
         {
-          "driver": "秋冬降温·手脚冰凉难入睡",
-          "need": "想要一贴就热、整夜暖身的自发热贴，替代灌水麻烦的传统热水袋",
+          "driver": "秋冬降温·手脚冰凉爆发",
+          "need": "想要一贴即热、能穿戴的随身取暖，不用等热水袋",
           "words": [
-            "自发热暖身",
-            "温润舒适",
-            "草本热敷"
+            "自发热",
+            "穿戴式",
+            "持续暖敷",
+            "艾草生姜"
           ]
         },
         {
-          "driver": "久坐久站·肩颈腰膝酸胀",
-          "need": "想要贴着不移位、能持续热敷缓解酸胀的护具或贴膏",
+          "driver": "久坐弯腰·腰腹发凉不适",
+          "need": "想用草本温感贴敷缓解酸胀，贴一贴就舒服",
           "words": [
-            "护膝护腰",
-            "哪里痛贴哪里",
-            "久贴不移"
+            "草本温感",
+            "一贴温热",
+            "持续暖敷",
+            "多味草本"
           ]
         },
         {
-          "driver": "空调房与换季·关节受寒",
-          "need": "想要超薄无痕、四季可穿、不闷汗的护膝护腿",
+          "driver": "换季防护·口罩闷勒",
+          "need": "想要加厚透气、独立包装、不勒耳的日常防护",
           "words": [
-            "超薄无痕",
-            "透气不闷",
-            "四季可用"
+            "独立包装",
+            "不勒耳",
+            "透气亲肤"
           ]
         }
       ],
       "scripts": [
-        "贴上一会就热了，那几天不舒服的姐妹们试试",
-        "19.9元100贴，哪里不舒服贴哪里",
-        "源头厂家直发，今日特价，手慢无",
-        "每天2小时，坚持一个多月，体态真的不一样",
-        "超薄无痕，空调房护膝穿一天也不闷",
-        "睡前贴一贴，暖到天亮不折腾"
+        "老祖宗留下的肚脐温养办法，懒人友好",
+        "经常弯腰久坐腰不舒服？草本温感贴敷很舒服",
+        "这天就要变冷了，可以穿戴的暖手宝提前备上",
+        "秋冬脚容易凉，睡前戴上薄薄一片暖乎乎",
+        "暖贴反季买，冬天不挨宰，趁没涨价赶紧囤",
+        "一贴温热，草本加持，给腰腹一份暖意"
       ],
       "keyPoints": [
         {
           "title": "钩子/强对比",
-          "desc": "首帧怼近酸胀关节或冰凉手脚，配「后悔没早买」，用前后体感反差抓怕冷人群"
+          "desc": "首帧手捂冰凉脚踝或揉腰，字幕「手脚冰凉别硬扛」，3秒内亮出贴片发热对比。"
         },
         {
           "title": "节点/季节痛点",
-          "desc": "绑定秋冬降温、空调房、经期那几天，放大手脚冰凉与关节受寒场景"
+          "desc": "绑定秋冬降温、反季囤货节点，放大冻手凉脚、久坐腰酸场景，强调提前备。"
         },
         {
           "title": "福利/紧迫",
-          "desc": "用19.9元100贴、源头厂家今日特价做价格锚点，限时抢购催单"
+          "desc": "用「拍一发三」「反季没涨价」做价格锚点，限时囤货制造紧迫，直播承接。"
         },
         {
           "title": "明星/IP",
-          "desc": "以国货品牌、韩国进口、源头工厂做信任背书，弱化明星依赖"
+          "desc": "借「冠军推荐」「非遗传承」背书，配合草本配方与独立包装细节建立信任。"
         }
       ],
       "topMaterials": [
         {
           "rank": 1,
           "sourceId": "S1R1",
-          "title": "足浴桶·一天疲惫交给双脚",
-          "product": "足浴桶",
-          "customer": "海大",
+          "title": "艾灸贴·老祖宗肚脐温养懒人友好",
+          "product": "艾灸贴",
+          "customer": "古宛堂",
           "chain": "直播",
-          "tag": "场景共鸣 · 折叠便携泡脚",
-          "spend": 48611.63,
-          "ctr": 1.94,
-          "cvr": 11.07,
-          "cpm": 45.66,
-          "duration": "约128s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53jqadqaaahaacru2fpfvbwtaehbgaaoca.f0.mp4?dis_k=29b45c69d64d7f73e7ebd698deb60538&dis_t=1782911105&m=64a14b3b81a30b99ce46944423c48544",
-          "frames": [
-            {
-              "src": "assets/frames/upload-d55e2c23eb7f4ea68252/frame-01.jpg",
-              "time": "7.7s"
-            },
-            {
-              "src": "assets/frames/upload-d55e2c23eb7f4ea68252/frame-02.jpg",
-              "time": "30.6s"
-            },
-            {
-              "src": "assets/frames/upload-d55e2c23eb7f4ea68252/frame-03.jpg",
-              "time": "54.9s"
-            },
-            {
-              "src": "assets/frames/upload-d55e2c23eb7f4ea68252/frame-04.jpg",
-              "time": "79.1s"
-            },
-            {
-              "src": "assets/frames/upload-d55e2c23eb7f4ea68252/frame-05.jpg",
-              "time": "104.6s"
-            }
-          ],
+          "tag": "传统养生 · 草本温感",
+          "spend": 128085.65,
+          "ctr": 3.13,
+          "cvr": 13.97,
+          "cpm": 312.08,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53hyaqiaabsaahgtax35vrwpqeaq7acbca.f0.mp4?dis_k=15b16781827c66e8ebd004b08eb97f34&dis_t=1796729280&m=485a8efcb29e27a58c1718d0fb33ccd2&sha256=827793414faab0a463ea6af5f1efa67f97974aa13ac7626981cc608cbe16bea9",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧下班回家瘫坐沙发、双脚发凉的近景，字幕「一天疲惫交给双脚」，戳中久站久走人群。"
+              "desc": "首帧肚脐特写配「老祖宗留下的肚脐温养办法」，反差传统养生与懒人，抓住怕冷久坐人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头拍灌水倒水、桶重难搬的狼狈，水凉得快、弯腰累，传统泡脚麻烦被放大。"
+              "desc": "画面揉腰捂腹，字幕「久坐发凉、手脚冰凉」，点出热水袋麻烦、膏药味重，放大温养需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "折叠足浴桶一拉成型，加固不倒结构登场，倒水不洒、收纳不占地，解决搬抬痛点。"
+              "desc": "撕开独立包装贴于肚脐，镜头给草本贴芯与温热蒸汽，强调一贴温热、懒人友好。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍注水泡脚、脚底按摩凸点特写，对比普通盆水凉快，展示保温与稳固证据。"
+              "desc": "实拍贴敷后走动、入睡场景，前后对比腹部暖意，展示贴片服帖不脱落。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述在家轻松足浴，口播直播间今日价，引导点购物袋下单，承接直播链路。"
+              "desc": "复述草本温感与独立包装，口播「趁没涨价赶紧囤」，引导进直播间下单。"
             }
           },
-          "materialId": "d55e2c23eb7f4ea68252",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "199757e115db30ec316a",
+          "frameStatus": "pending"
         },
         {
           "rank": 2,
           "sourceId": "S1R2",
-          "title": "风湿骨痛·19.9元100贴哪里都能贴",
-          "product": "风湿骨痛",
-          "customer": "膜尔",
-          "chain": "CID",
-          "tag": "价格冲击 · 多部位贴敷",
-          "spend": 24375.54,
-          "ctr": 3.33,
-          "cvr": 13.47,
-          "cpm": 44.52,
-          "duration": "约118s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3kqbyyaadc4am2ansvzvbsvaerrkahdca.f0.mp4?dis_k=3a583f35ea377a10131016cb01a5dc54&dis_t=1790001908&m=35df31b7b3eef7c1c3fb85b939bfb37b&sha256=e0cead5ce38bfc6db90719792741d747ecbc3da5abe26a6921ed5cfebfa626c8",
-          "frames": [
-            {
-              "src": "assets/frames/upload-f804fee0aa95c42d083e/frame-01.jpg",
-              "time": "7.1s"
-            },
-            {
-              "src": "assets/frames/upload-f804fee0aa95c42d083e/frame-02.jpg",
-              "time": "28.3s"
-            },
-            {
-              "src": "assets/frames/upload-f804fee0aa95c42d083e/frame-03.jpg",
-              "time": "50.8s"
-            },
-            {
-              "src": "assets/frames/upload-f804fee0aa95c42d083e/frame-04.jpg",
-              "time": "73.2s"
-            },
-            {
-              "src": "assets/frames/upload-f804fee0aa95c42d083e/frame-05.jpg",
-              "time": "96.8s"
-            }
-          ],
+          "title": "热疗贴类·久坐弯腰腰部温感贴敷",
+          "product": "热疗贴类",
+          "customer": "漯河市岑安商贸有限公司",
+          "chain": "直播",
+          "tag": "场景痛点 · 草本温感",
+          "spend": 112983.39,
+          "ctr": 2.14,
+          "cvr": 13.13,
+          "cpm": 89.67,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b534eabkaaanqajkaqoe5vrvyiecxqqafka.f0.mp4?dis_k=e7361b02883f2172d017e88681aa512d&dis_t=1796112527&m=d7b991811d3b3a5e97eae84cd624ba63",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手撕开贴膏贴向膝盖，字幕「后悔没早买！19.9元100贴」，低价直击怕贵人群。"
+              "desc": "首帧手扶后腰皱眉，字幕「经常弯腰久坐腰部不舒服」，直击腰酸人群，制造共鸣。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍中老年揉膝、扶腰起身的吃力动作，阴雨天关节发僵，普通膏药贵且贴不牢。"
+              "desc": "画面久坐办公、弯腰干活，字幕「酸胀别硬扛」，对比按摩费时，放大贴敷需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "透骨贴撕开即贴，展示贴面服帖、可贴颈肩腰膝多部位，一贴多用放大价值。"
+              "desc": "撕开贴片贴于腰部，特写草本温感层，口播「舒筋腰通贴，草本温感贴敷很舒服」。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍贴后弯腰、下蹲活动自如，对比贴前僵硬，强调久贴不移、温润舒适。"
+              "desc": "实拍贴后弯腰起身动作，前后对比活动轻松，展示贴片贴合腰部不卷边。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述19.9元100贴超值，口播限时抢购，引导点击链接下单，承接CID链路。"
+              "desc": "复述腰部专用与温感舒适，口播「累了就贴它」，引导点击直播间下单。"
             }
           },
-          "materialId": "f804fee0aa95c42d083e",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "db87d6c02699b323a32f",
+          "frameStatus": "pending"
         },
         {
           "rank": 3,
           "sourceId": "S1R3",
-          "title": "热水袋·热敷按摩双重呵护肩颈",
-          "product": "热水袋",
-          "customer": "义乌市孜馨电子商务商行",
+          "title": "暖手贴·可穿戴暖手宝提前备",
+          "product": "暖手贴",
+          "customer": "义乌市初尔日用品有限公司",
           "chain": "小店",
-          "tag": "传统暖具 · 凸点热敷",
-          "spend": 22873.03,
-          "ctr": 2.68,
-          "cvr": 7.6,
-          "cpm": 12.84,
-          "duration": "约80s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc37uaccaaafmaiocmzn5vbv7ieeh6qaika.f0.mp4?dis_k=00a1705acf256ea7c4ce8c5aab6a1949&dis_t=1788454617&m=07e42df4b234cc50e5a73974a5a93bf1",
-          "frames": [
-            {
-              "src": "assets/frames/upload-c1233cbeec5088cc2f8d/frame-01.jpg",
-              "time": "4.8s"
-            },
-            {
-              "src": "assets/frames/upload-c1233cbeec5088cc2f8d/frame-02.jpg",
-              "time": "19.1s"
-            },
-            {
-              "src": "assets/frames/upload-c1233cbeec5088cc2f8d/frame-03.jpg",
-              "time": "34.3s"
-            },
-            {
-              "src": "assets/frames/upload-c1233cbeec5088cc2f8d/frame-04.jpg",
-              "time": "49.4s"
-            },
-            {
-              "src": "assets/frames/upload-c1233cbeec5088cc2f8d/frame-05.jpg",
-              "time": "65.4s"
-            }
-          ],
+          "tag": "季节预警 · 穿戴自发热",
+          "spend": 111355.22,
+          "ctr": 1.5,
+          "cvr": 19.4,
+          "cpm": 33.94,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53recw2aaf3aalbzhx5jvb7cienweqk3ka.f0.mp4?dis_k=e79cce233a2e7ac9cdcb44c675acd27b&dis_t=1796009806&m=20a5108fe3270c624b63e28130eb6af2&sha256=8f6c79c79c6ae888bc87135a4190665032f826878dc75e0362a7e192e9d05908",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧把热水袋贴上脖颈，字幕「舒缓肩颈不适」，暖光近景抓住久坐低头族。"
+              "desc": "首帧寒风中搓手哈气，字幕「这天就要变冷了」，用降温预警抓住怕冻手人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍办公久坐揉脖子、肩颈僵硬，普通暖贴凉得快、面积小，热敷不到位。"
+              "desc": "画面学生写字、通勤冻手，字幕「再也不怕冻手凉脚」，对比热水袋不便携带。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "圆珠凸点热水袋出场，凸点贴合颈椎腰椎，注水加厚保温，热敷按摩二合一。"
+              "desc": "展示穿戴式暖手贴套上手掌，特写自发热层，口播「可以穿戴的暖手宝提前备上」。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍注水后贴敷颈肩、腰背，凸点按压特写，展示贴合曲线与持久温热。"
+              "desc": "实拍戴着手套写字、骑车，前后对比手指灵活不僵，展示贴合不滑落。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述温暖相伴、双重呵护，口播小店今日价，引导进店下单，承接小店链路。"
+              "desc": "复述穿戴自发热与提前备货，口播「趁降温前囤」，引导小店下单。"
             }
           },
-          "materialId": "c1233cbeec5088cc2f8d",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "0180a8036c816c5d9c3c",
+          "frameStatus": "pending"
         },
         {
           "rank": 4,
           "sourceId": "S1R4",
-          "title": "护肩用品·每天2小时开肩直背",
-          "product": "护肩用品",
-          "customer": "开心集团",
-          "chain": "CID",
-          "tag": "体态焦虑 · 矫姿对比",
-          "spend": 16776.49,
-          "ctr": 2.56,
-          "cvr": 1.56,
-          "cpm": 9.92,
-          "duration": "约115s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53qmcgcaaefqap2ym75fvb5ayemgbqiyka.f0.mp4?dis_k=5542ff719b1d8ea10fe05c1ceaf904bd&dis_t=1788761408&m=13823909bb0847a5b316e30b58346f1b&sha256=36d44f105149bd86fabd721f2f68e735ba07655211c1b742a14681d7dd42ec2a",
-          "frames": [
-            {
-              "src": "assets/frames/upload-26e3cdedfdb744e749a3/frame-01.jpg",
-              "time": "6.9s"
-            },
-            {
-              "src": "assets/frames/upload-26e3cdedfdb744e749a3/frame-02.jpg",
-              "time": "27.7s"
-            },
-            {
-              "src": "assets/frames/upload-26e3cdedfdb744e749a3/frame-03.jpg",
-              "time": "49.7s"
-            },
-            {
-              "src": "assets/frames/upload-26e3cdedfdb744e749a3/frame-04.jpg",
-              "time": "71.6s"
-            },
-            {
-              "src": "assets/frames/upload-26e3cdedfdb744e749a3/frame-05.jpg",
-              "time": "94.7s"
-            }
-          ],
+          "title": "暖足贴·睡前暖脚薄片暖乎乎",
+          "product": "暖足贴",
+          "customer": "义乌市杉笠电子商务商行(个体工商户)",
+          "chain": "小店",
+          "tag": "睡前场景 · 艾草生姜",
+          "spend": 41780.58,
+          "ctr": 0.84,
+          "cvr": 15.94,
+          "cpm": 37.89,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3lqbjoaac4maarvx4bfvbqxaes5oaff2a.f0.mp4?dis_k=e8fe6a36a084737ecfa701e2ef9898e7&dis_t=1795588481&m=a80ec513823d0a691a0449bd30969143&sha256=0d8ceaac5681bff17c3759c67814f2c63f545063f18265fb3784cc32bce37e45",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧侧面拍含胸驼背，字幕「开肩直背神器」，体态反差直击久坐上班族。"
+              "desc": "首帧被窝里双脚冰凉特写，字幕「秋冬脚容易凉」，直击睡前脚冷人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍低头刷手机、圆肩探颈，穿衣显壮、气质差，靠意志挺直坚持不了几分钟。"
+              "desc": "画面翻来覆去睡不着，字幕「脚底冰凉」，对比热水袋易凉，放大暖脚需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "矫姿带穿上身，肩带向后轻拉，物理提醒开肩，每天2小时不耽误做事。"
+              "desc": "撕开暖足贴贴于脚底，特写艾草生姜发热层，口播「薄薄一片暖乎乎很放松」。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍穿戴前后侧面体态对比，一个多月打卡记录，展示肩线打开的变化证据。"
+              "desc": "实拍睡前贴敷、起床揭下，前后对比脚底暖意，展示薄片不硌脚。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述拥有好体态，口播限时价与赠品，引导点击下单，承接CID链路。"
+              "desc": "复述睡前暖脚与艾草生姜，口播「今晚就贴上」，引导小店下单。"
             }
           },
-          "materialId": "26e3cdedfdb744e749a3",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "7382931684fb40c9a57d",
+          "frameStatus": "pending"
         },
         {
           "rank": 5,
           "sourceId": "S1R5",
-          "title": "暖足贴·源头厂家今日特价",
-          "product": "暖足贴",
-          "customer": "宁波臻志电子商务有限公司",
+          "title": "足贴·草本祛湿足贴试试这个方法",
+          "product": "足贴",
+          "customer": "广州骏捷商贸有限公司",
           "chain": "CID",
-          "tag": "低价直销 · 穿戴式暖脚",
-          "spend": 15445.56,
-          "ctr": 4.58,
-          "cvr": 3.69,
-          "cpm": 33.01,
-          "duration": "约167s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b5364ad6aaabmaivwv4ibvbv5yeh73qap2a.f0.mp4?dis_k=da373dd5743adaaa8fd0a506ba2dc7c8&dis_t=1792372933&m=7a4b81e30ab67417d2c7eacb75985864&sha256=d25067c2812911ac81dee5c623889ca50108ff5648b31c1efd436d5ecf603d64",
-          "frames": [
-            {
-              "src": "assets/frames/upload-97e409b33d34f35a85b9/frame-01.jpg",
-              "time": "10.0s"
-            },
-            {
-              "src": "assets/frames/upload-97e409b33d34f35a85b9/frame-02.jpg",
-              "time": "40.2s"
-            },
-            {
-              "src": "assets/frames/upload-97e409b33d34f35a85b9/frame-03.jpg",
-              "time": "71.9s"
-            },
-            {
-              "src": "assets/frames/upload-97e409b33d34f35a85b9/frame-04.jpg",
-              "time": "103.7s"
-            },
-            {
-              "src": "assets/frames/upload-97e409b33d34f35a85b9/frame-05.jpg",
-              "time": "137.2s"
-            }
-          ],
+          "tag": "悬念钩子 · 草本祛湿",
+          "spend": 41399.51,
+          "ctr": 3.54,
+          "cvr": 4.21,
+          "cpm": 80.59,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53omaksaaaz4ae7pq3yjvru4yevfzqbkka.f0.mp4?dis_k=a595e5d9909d19ff0951379970e9146b&dis_t=1797324168&m=a1f1baca2021e647966eb1a4d2ed1dac&sha256=df540eb3e8a016658e33710c7231db88141ed94c8cb7da473f2dd49c34891a76",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧撕开暖足贴套上脚踝，字幕「源头厂家今日特价」，低价加直发抓怕冷人群。"
+              "desc": "首帧脚底贴片特写，字幕「如果你也有这样的情况」，用悬念钩子留住好奇人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍冬天脚冰到睡不着、穿袜也不暖，普通暖贴贴脚底易掉、面积不够。"
+              "desc": "画面展示脚底发沉、晨起乏力，字幕「湿气重」，对比泡脚麻烦，放大足贴需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "穿戴式加长脚套出场，包住脚踝自发热，蒸汽热敷持续保暖，走路不掉。"
+              "desc": "撕开草本足贴贴于脚心，特写茯苓八珍粉芯，口播「试试这个方法」。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍套上后走动、久坐办公，脚部温热特写，对比贴片式易滑落的问题。"
+              "desc": "实拍睡前贴、晨起揭下，前后对比贴片变黑，展示草本吸附效果。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述厂家直销便宜好用，口播今日特价速抢，引导点击下单，承接CID链路。"
+              "desc": "复述草本祛湿与睡前贴敷，口播「今晚试试」，引导CID落地页下单。"
             }
           },
-          "materialId": "97e409b33d34f35a85b9",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "d533bdffc8b8e3bd3ba4",
+          "frameStatus": "pending"
         },
         {
           "rank": 6,
-          "sourceId": "S1R6",
-          "title": "孕妇护腰枕·久坐不累刷剧好帮手",
-          "product": "孕妇护腰枕",
-          "customer": "合肥网优科技有限公司",
-          "chain": "直播",
-          "tag": "居家场景 · 护颈护腰",
-          "spend": 15225.78,
-          "ctr": 3.79,
-          "cvr": 4.86,
-          "cpm": 33.03,
-          "duration": "约62s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53aadmgaag64ap6bxj3ruryaaeymaanq2a.f0.mp4?dis_k=be7680400414221cf5e81248ef1b67bd&dis_t=1785654128&m=a42415b4beabba8b8ae96b74114665e9&sha256=e9f5de25a77684211f85273619dbb620127642fb49ed9b853d2f06d680f8b05b",
-          "frames": [
-            {
-              "src": "assets/frames/upload-22bddfa77f3e5139bd8f/frame-01.jpg",
-              "time": "3.7s"
-            },
-            {
-              "src": "assets/frames/upload-22bddfa77f3e5139bd8f/frame-02.jpg",
-              "time": "15.0s"
-            },
-            {
-              "src": "assets/frames/upload-22bddfa77f3e5139bd8f/frame-03.jpg",
-              "time": "26.8s"
-            },
-            {
-              "src": "assets/frames/upload-22bddfa77f3e5139bd8f/frame-04.jpg",
-              "time": "38.6s"
-            },
-            {
-              "src": "assets/frames/upload-22bddfa77f3e5139bd8f/frame-05.jpg",
-              "time": "51.1s"
-            }
-          ],
+          "sourceId": "S1R12",
+          "title": "艾灸贴·手脚发凉艾绒肚脐贴",
+          "product": "艾灸贴",
+          "customer": "深圳卓境",
+          "chain": "CID",
+          "tag": "古法配方 · 草本便携",
+          "spend": 25619.89,
+          "ctr": 6.54,
+          "cvr": 1.03,
+          "cpm": 13.11,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3eeaheaaao4afnaa5zzvruiieoiqqa4sa.f0.mp4?dis_k=7d620e5bfb7a69c317cc561108489c47&dis_t=1797071967&m=7ca482f7484fa83b6d6aafc28afe58b4&sha256=d1a84936e0298dd12c433a74a74fff525cccd16409d01131e465c0e19c1d224c",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧靠床头刷手机，字幕「久坐不累的护腰靠枕」，居家放松画面抓孕妈与宅家族。"
+              "desc": "首帧肚脐贴特写，字幕「经常手脚发凉的」，用古法配方钩子抓住怕冷人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍沙发靠背太软、腰悬空发酸，久坐追剧起身扶腰，普通抱枕撑不住腰。"
+              "desc": "画面搓手捂脚，字幕「手脚发凉」，对比热水袋不便，放大日常贴敷需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "特大号护腰枕出场，贴合腰颈曲线，床头沙发两用，孕妇待产也能靠。"
+              "desc": "撕开艾绒肚脐贴贴于肚脐，特写桂圆花椒艾绒，口播「日常贴一贴很舒服」。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍靠上后腰背贴合、手插不进缝隙，对比普通靠垫塌陷，展示支撑证据。"
+              "desc": "实拍贴敷后入睡、出门，前后对比腹部暖意，展示便携透气。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述护颈护腰真舒服，口播直播间专属价，引导进直播间下单，承接直播链路。"
+              "desc": "复述古法配方与便携贴敷，口播「试试这款」，引导CID落地页下单。"
             }
           },
-          "materialId": "22bddfa77f3e5139bd8f",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "0d70f76e3d03521b4a23",
+          "frameStatus": "pending"
         },
         {
           "rank": 7,
-          "sourceId": "S1R7",
-          "title": "暖宝宝·那几天贴上一会就热",
-          "product": "暖宝宝",
-          "customer": "牧火",
-          "chain": "小店",
-          "tag": "经期共情 · 自发热暖宫",
-          "spend": 14575.33,
-          "ctr": 2.22,
-          "cvr": 19.62,
-          "cpm": 107.43,
-          "duration": "约43s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53jqcomaaeseapes5gxbvb4tae4zgajzsa.f0.mp4?dis_k=bdb6bfa3621cbc96e90d3b12a43cdd20&dis_t=1789007079&m=14546009a5f3ba92c865a801d1e15223&sha256=6e6aa10058ce4f94aa5a9d1733e78bfebc73ed6e2b722436445cf63976bb8b0d",
-          "frames": [
-            {
-              "src": "assets/frames/upload-2977ed54cd36f386185e/frame-01.jpg",
-              "time": "2.6s"
-            },
-            {
-              "src": "assets/frames/upload-2977ed54cd36f386185e/frame-02.jpg",
-              "time": "10.3s"
-            },
-            {
-              "src": "assets/frames/upload-2977ed54cd36f386185e/frame-03.jpg",
-              "time": "18.4s"
-            },
-            {
-              "src": "assets/frames/upload-2977ed54cd36f386185e/frame-04.jpg",
-              "time": "26.6s"
-            },
-            {
-              "src": "assets/frames/upload-2977ed54cd36f386185e/frame-05.jpg",
-              "time": "35.1s"
-            }
-          ],
+          "sourceId": "S1R13",
+          "title": "暖足贴·脚底冰凉姐妹暖乎乎",
+          "product": "暖足贴",
+          "customer": "禹州市格本美商贸有限公司",
+          "chain": "直播",
+          "tag": "女性场景 · 自发热暖脚",
+          "spend": 20955.28,
+          "ctr": 1.27,
+          "cvr": 18.84,
+          "cpm": 26.76,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3v4abcaaafeaivjab2nvrvlyecgxqaeka.f0.mp4?dis_k=94f24321cb52d516d3101a9f67d4846f&dis_t=1795267481&m=bcc243509fd73bf7b6a9b53e4f04cdaa&sha256=613d1953d4ece55da8d482f18114b30467f51e79aac9b8f1d08190d67be2b0c4",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧女生捂小腹皱眉，字幕「那几天不舒服的姐妹们」，经期共情直击女性人群。"
+              "desc": "首帧脚底贴片特写，字幕「脚底冰凉的姐妹」，用女性称呼精准圈定怕冷人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍经期腹痛蜷缩、热水袋要灌水还凉得快，出门上班没法带，难受无处缓解。"
+              "desc": "画面被窝里缩脚，字幕「全身都不冷了」，对比热水袋易凉，放大暖脚需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "暖宝宝撕开贴内衣外侧，一会就发热，暖宫暖身，薄薄一片不显形。"
+              "desc": "撕开暖足贴贴于脚底，特写自发热层，口播「戴着它暖乎乎的太舒服了」。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍贴后温度上升、外出通勤一整天仍温热，对比灌水袋笨重，展示持久证据。"
+              "desc": "实拍睡前贴、起床揭，前后对比脚底暖意，展示薄片贴合不硌脚。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述用一次就喜欢，口播小店优惠价，引导进店下单，承接小店链路。"
+              "desc": "复述自发热暖脚与睡前场景，口播「今晚就贴上」，引导进直播间下单。"
             }
           },
-          "materialId": "2977ed54cd36f386185e",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "f0c806a1b6c12b1cbd70",
+          "frameStatus": "pending"
         },
         {
           "rank": 8,
-          "sourceId": "S1R8",
-          "title": "暖腹宝·国货草本腰腹贴",
-          "product": "暖腹宝",
-          "customer": "古宛堂2",
-          "chain": "直播",
-          "tag": "国货信任 · 草本蒸汽热敷",
-          "spend": 13844.45,
-          "ctr": 2.55,
-          "cvr": 14.48,
-          "cpm": 261.08,
-          "duration": "约85s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc36qbwiaadmqaeef4sznvbt5aemt2agzca.f0.mp4?dis_k=44494f1a61e79f6dd0b663768d6b9ebc&dis_t=1787897598&m=d4f9e1d1bfa23c8c275f48416be9ad5e&sha256=50716df5b2fd71b8d6d3544f174be51763be06132488855657047944a9a2f66e",
-          "frames": [
-            {
-              "src": "assets/frames/upload-de08eb3e9acaa3df39c8/frame-01.jpg",
-              "time": "5.1s"
-            },
-            {
-              "src": "assets/frames/upload-de08eb3e9acaa3df39c8/frame-02.jpg",
-              "time": "20.5s"
-            },
-            {
-              "src": "assets/frames/upload-de08eb3e9acaa3df39c8/frame-03.jpg",
-              "time": "36.7s"
-            },
-            {
-              "src": "assets/frames/upload-de08eb3e9acaa3df39c8/frame-04.jpg",
-              "time": "52.9s"
-            },
-            {
-              "src": "assets/frames/upload-de08eb3e9acaa3df39c8/frame-05.jpg",
-              "time": "69.9s"
-            }
-          ],
+          "sourceId": "S1R6",
+          "title": "女性护理·折叠坐浴盆免蹲清洗",
+          "product": "女性护理",
+          "customer": "新郑市蔻兑百货店(个体工商户)",
+          "chain": "CID",
+          "tag": "家庭好物 · 免蹲坐浴",
+          "spend": 20581.75,
+          "ctr": 3.84,
+          "cvr": 3.33,
+          "cpm": 27.94,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53w4amiaaa6uamiqquf5vrvnyeys3qbrca.f0.mp4?dis_k=7636ef05fe2b679f68515e303477a9c3&dis_t=1796472919&m=3560e33c7837cb787c0b0fb9015a8b2f&sha256=64bffe1e0630dd735667f98273ac9accdf86ae05bf06b1e7a430b5168a70c5b5",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手捧腰腹贴，字幕「不懂宣传的国货品牌」，反差人设勾起好奇与同情。"
+              "desc": "首帧折叠盆展开，字幕「每个家庭都应该有一个」，用家庭好物钩子吸引女性人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍久坐腰腹发凉、经期坠胀，普通暖贴只发热不养，贴一会就凉透。"
+              "desc": "画面蹲地清洗腰酸，字幕「蹲着太累」，对比普通盆不便，放大免蹲需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "腰腹带出场，银杏叶苁蓉草本配方蒸汽热敷，环绕包裹腰腹，暖而不烫。"
+              "desc": "展示坐浴盆架于马桶，特写滤水结构，口播「免蹲坐浴，坐着就能洗」。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍系上腰腹带做家务、办公，贴合不移位，展示草本贴芯与持续温热。"
+              "desc": "实拍坐姿清洗、折叠收纳，前后对比省力不占地，展示孕妇可用。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述便宜又好用，口播直播间专属福利，引导进直播间下单，承接直播链路。"
+              "desc": "复述免蹲与折叠收纳，口播「家里备一个」，引导CID落地页下单。"
             }
           },
-          "materialId": "de08eb3e9acaa3df39c8",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "c364e7a6ecb2cdffd313",
+          "frameStatus": "pending"
         },
         {
           "rank": 9,
-          "sourceId": "S1R9",
-          "title": "护膝用品·春夏超薄无痕护腿套",
-          "product": "护膝用品",
-          "customer": "杭州萧山火雾服饰商行(个体工商户)",
-          "chain": "CID",
-          "tag": "季节反差 · 空调房防寒",
-          "spend": 12801.01,
-          "ctr": 1.51,
-          "cvr": 3.56,
-          "cpm": 99.6,
-          "duration": "约60s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3pias6aab74aiib2urnvbw6qef55acl2a.f0.mp4?dis_k=5734c3fc99c58fa6e2fda3b2c23f369f&dis_t=1783999402&m=df4c4f068afe4ff1812d3b8ff3166855&sha256=cbe65a9c06719ac4eba35fc069d96af095bacf42d7408edc639fccffd8872c83",
-          "frames": [
-            {
-              "src": "assets/frames/upload-7439fa01ea21ea2e4ca6/frame-01.jpg",
-              "time": "3.6s"
-            },
-            {
-              "src": "assets/frames/upload-7439fa01ea21ea2e4ca6/frame-02.jpg",
-              "time": "14.3s"
-            },
-            {
-              "src": "assets/frames/upload-7439fa01ea21ea2e4ca6/frame-03.jpg",
-              "time": "25.6s"
-            },
-            {
-              "src": "assets/frames/upload-7439fa01ea21ea2e4ca6/frame-04.jpg",
-              "time": "36.9s"
-            },
-            {
-              "src": "assets/frames/upload-7439fa01ea21ea2e4ca6/frame-05.jpg",
-              "time": "48.8s"
-            }
-          ],
+          "sourceId": "S1R7",
+          "title": "暖宝宝·反季囤货冬天不挨宰",
+          "product": "暖宝宝",
+          "customer": "牧火",
+          "chain": "直播",
+          "tag": "反季促销 · 暖身暖腹",
+          "spend": 17903.87,
+          "ctr": 1.87,
+          "cvr": 23.05,
+          "cpm": 96.45,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3oycjwaaebuamtrvdtrvb45qetn3ajg2a.f0.mp4?dis_k=dbbf61c74f094463105e0d05797a1dfc&dis_t=1794202816&m=19101d13f4ba11e0a8312d6f334d2ca5&sha256=386edd208f27634e8854275c8908e51fb6422f575135fc3c2faa81712fc23544",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧卷起裤腿露出薄护膝，字幕「春夏薄款护膝盖」，反季认知差抓空调房人群。"
+              "desc": "首帧撕开暖宝宝贴于腹部，字幕「暖贴反季买，冬天不挨宰」，用价格反差抓囤货人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍办公室空调直吹膝盖发凉、老寒腿怕风，厚护膝闷热穿不住、外露尴尬。"
+              "desc": "画面冬天裹被发抖，字幕「冬天涨价太贵」，对比现买不划算，放大反季囤货需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "超薄无痕护腿套出场，内穿隐形不勒，透气面料锁温，男女通用四季可穿。"
+              "desc": "展示暖身贴贴腹贴腰，特写持久发热层，口播「这个真的很香，趁没涨价赶紧囤」。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍穿在裤内看不出痕迹，蹲起不滑落，对比厚款臃肿，展示防滑与透气。"
+              "desc": "实拍贴后外出、办公，前后对比腹部暖意，展示一次性持久发热。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述空调房防寒不闷汗，口播限时价，引导点击下单，承接CID链路。"
+              "desc": "复述反季低价与持久保暖，口播「宝子赶紧囤」，引导进直播间下单。"
             }
           },
-          "materialId": "7439fa01ea21ea2e4ca6",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "3edb72f6de7e5ce97e6d",
+          "frameStatus": "pending"
         },
         {
           "rank": 10,
-          "sourceId": "S1R10",
-          "title": "外用贴膏或凝胶·睡前贴助眠",
-          "product": "外用贴膏或凝胶",
-          "customer": "乐比眼贴",
-          "chain": "小店",
-          "tag": "睡眠痛点 · 植萃精油",
-          "spend": 9894.07,
-          "ctr": 4.56,
-          "cvr": 11.45,
-          "cpm": 238.21,
-          "duration": "约100s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53jqaqiaabdaafulksv5vbwtaeargacbca.f0.mp4?dis_k=4d44daad8c7587156ef91f3c1d72f655&dis_t=1783848583&m=3eea325cd64557463e9cbfc07710d5fb&sha256=bcfb4addec7bef4965d3bb08ac80eca8b4e45045e0b73427edfa3bf63f658fee",
-          "frames": [
-            {
-              "src": "assets/frames/upload-dc63c6af92cc5edb307b/frame-01.jpg",
-              "time": "6.0s"
-            },
-            {
-              "src": "assets/frames/upload-dc63c6af92cc5edb307b/frame-02.jpg",
-              "time": "24.0s"
-            },
-            {
-              "src": "assets/frames/upload-dc63c6af92cc5edb307b/frame-03.jpg",
-              "time": "43.0s"
-            },
-            {
-              "src": "assets/frames/upload-dc63c6af92cc5edb307b/frame-04.jpg",
-              "time": "62.0s"
-            },
-            {
-              "src": "assets/frames/upload-dc63c6af92cc5edb307b/frame-05.jpg",
-              "time": "82.0s"
-            }
-          ],
+          "sourceId": "S1R8",
+          "title": "口罩·四层加厚独立包装不勒耳",
+          "product": "口罩",
+          "customer": "义乌市丝鹏电子商务有限公司",
+          "chain": "CID",
+          "tag": "防护刚需 · 加厚透气",
+          "spend": 16531.12,
+          "ctr": 4.06,
+          "cvr": 7.98,
+          "cpm": 34.44,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3d4atmaabtuaj4byscfvrwhyegypqcnsa.f0.mp4?dis_k=31bae7d282c0fd3dfd1d61db85014277&dis_t=1796450494&m=5ad8cc96796d27ca9d8f8f7863f723fe&sha256=8003dd42e987a0c30b955f6bf8d7d94344d8160fbd81937ed9ed5b994d01978a",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧深夜床上翻来覆去，字幕「翻来覆去睡不着」，失眠场景直击熬夜人群。"
+              "desc": "首帧拆开独立单片包装，字幕「100只独立包装」，用数量与卫生感抓住通勤人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拍数羊、刷手机越刷越清醒，第二天顶着黑眼圈，褪黑素又担心依赖。"
+              "desc": "画面戴口罩勒耳、闷热，字幕「勒耳不透气」，对比普通口罩，放大舒适需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "睡眠贴出场，撕开贴于手腕或枕边，植萃精油缓释，无褪黑素更安心。"
+              "desc": "展示四层加厚结构，特写耳带弹性，口播「透气舒适防尘不勒耳」。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍睡前贴上、关灯入睡，次日精神起床，展示使用步骤与舒缓氛围。"
+              "desc": "实拍佩戴一整天、摘下单片包装，前后对比耳部无勒痕，展示多色可选。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述植萃精油助眠，口播小店优惠，引导进店下单，承接小店链路。"
+              "desc": "复述独立包装与不勒耳，口播「家里常备」，引导CID落地页下单。"
             }
           },
-          "materialId": "dc63c6af92cc5edb307b",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "59e094ab9db14b8fc7de",
+          "frameStatus": "pending"
         }
       ]
     },
