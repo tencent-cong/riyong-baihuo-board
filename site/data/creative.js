@@ -5786,762 +5786,547 @@ window.CREATIVE_DATA = {
       "name": "家居家纺-家居工艺品",
       "key": "home-crafts",
       "owner": "",
-      "uploadedAt": "2026-11-26T03:50:43.951Z",
+      "uploadedAt": "2026-12-17T03:21:43.566Z",
       "metrics": {
-        "creativeCount": 51,
-        "ctr": 3.29,
-        "play3s": 92.71,
-        "cvr": 13.61,
-        "cpm": 23.05
+        "creativeCount": 5001,
+        "ctr": 4.86,
+        "play3s": 89.15,
+        "cvr": 3.87,
+        "cpm": 24.83
       },
       "sellingWords": [
         {
-          "word": "高度还原天然花香",
+          "word": "招财纳福",
           "weight": 100
         },
         {
-          "word": "无火冷香仪",
-          "weight": 95
+          "word": "黄铜百福",
+          "weight": 94
         },
         {
-          "word": "天然无添加",
+          "word": "寓意好",
           "weight": 90
         },
         {
-          "word": "非遗古法线香",
+          "word": "国风纹样",
           "weight": 86
         },
         {
-          "word": "持久留香不刺鼻",
+          "word": "一贴即用",
           "weight": 82
         },
         {
-          "word": "多场景可用",
+          "word": "天然香材",
           "weight": 78
         },
         {
-          "word": "平安顺遂寓意",
+          "word": "助眠安神",
           "weight": 74
         },
         {
-          "word": "非遗工艺背书",
+          "word": "水培好养",
           "weight": 70
         },
         {
-          "word": "补充液套装",
+          "word": "磁吸免钉",
           "weight": 66
         },
         {
-          "word": "防水耐磨鼓皮",
+          "word": "非遗工艺",
           "weight": 62
         },
         {
-          "word": "拿起来就能弹",
+          "word": "乔迁送礼",
           "weight": 58
         },
         {
-          "word": "收藏纪念带证书",
+          "word": "氛围感",
           "weight": 54
         }
       ],
       "painWords": [
         {
-          "word": "工业香薰太腻太冲",
+          "word": "门对门犯忌",
           "weight": 92
         },
         {
-          "word": "买香薰容易踩坑",
-          "weight": 86
+          "word": "玄关空荡没格调",
+          "weight": 88
         },
         {
-          "word": "卧室难入眠",
+          "word": "半夜翻来覆去睡不着",
+          "weight": 84
+        },
+        {
+          "word": "养花总养死",
           "weight": 80
         },
         {
-          "word": "新手学乐器慢",
-          "weight": 74
+          "word": "过年贴春联易掉",
+          "weight": 76
         },
         {
-          "word": "送礼没寓意没档次",
-          "weight": 68
+          "word": "送礼没面子",
+          "weight": 70
         }
       ],
       "sellingContext": [
         {
-          "driver": "秋冬室内密闭·空气沉闷异味重",
-          "need": "想要一款不点火、不呛鼻、能还原真实花香的天然香气，让客厅卧室车里都清爽",
+          "driver": "春节/本命年·入户门与玄关要添年味",
+          "need": "想用一件小物把福气、年味和好彩头摆进门，又不想大动装修",
           "words": [
-            "无火冷香仪",
-            "天然无添加",
-            "高度还原天然花香",
-            "多场景可用"
+            "招财纳福",
+            "黄铜百福",
+            "一贴即用",
+            "磁吸免钉"
           ]
         },
         {
-          "driver": "节庆送礼/新店开业·要体面又要好意头",
-          "need": "想找一件带非遗或吉祥寓意、有证书礼盒、拿得出手又不贵的工艺摆件",
+          "driver": "失眠焦虑·卧室夜间翻来覆去",
+          "need": "想靠天然草本气味安神助眠，替代吃药和香精喷雾",
           "words": [
-            "平安顺遂寓意",
-            "非遗工艺背书",
-            "收藏纪念带证书"
+            "天然香材",
+            "助眠安神",
+            "氛围感"
           ]
         },
         {
-          "driver": "中年零基础想学乐器·怕难怕丢人",
-          "need": "想找一件不用苦练、拿起来就能上手、还能在亲友面前露一手的乐器",
+          "driver": "乔迁/送礼·客厅玄关要显格调",
+          "need": "想用一件有文化寓意的摆件撑场面，送人有面子、自用显贵气",
           "words": [
-            "拿起来就能弹",
-            "防水耐磨鼓皮"
+            "国风纹样",
+            "非遗工艺",
+            "乔迁送礼",
+            "寓意好"
           ]
         }
       ],
       "scripts": [
-        "别用那些太腻太冲的工业香薰了，真正天然还原的香气才是好香气",
-        "高度还原天然桂花香，优雅无火设计，点上整屋都是花香味",
-        "只卖天然香的直播间，买香薰不踩坑，多款香气等着你",
-        "每一只葫芦都是大自然的馈赠，蕴含着平安顺遂的美好寓意",
-        "严选天然草本，经八道工序精心制香，淡雅宜人不上头",
-        "到我们这个年纪学新东西确实慢，这个拿起来就能弹，不用学"
+        "在家摆上黄铜百福缸，放些零钱长久留存，或有意外惊喜降临",
+        "门对门专用紫金葫芦贴，年底促销限时优惠只要个位数",
+        "半夜总醒翻来覆去睡不着，枕边放个白芷丁香苍术香包闻香助眠",
+        "高度还原天然桂花香，无火冷香仪开机即香，客厅卧室都能用",
+        "9.9到手4包水培种子，矿泉水瓶就能种，割了还能再长",
+        "老师推荐五路财神摆件，选对位置摆在家里，太有效果了"
       ],
       "keyPoints": [
         {
           "title": "钩子/强对比",
-          "desc": "首帧怼脸闻香皱眉，对比冷香仪出雾后舒展表情，配「工业香薰太冲」字幕抓鼻敏感人群"
+          "desc": "首帧怼门对门/空玄关，贴前贴后同机位对比，配「门对门别忽略」制造好奇"
         },
         {
           "title": "节点/季节痛点",
-          "desc": "绑定秋冬关窗、回南天闷味、节庆送礼，放大卧室客厅异味与送礼没面子的场景"
+          "desc": "绑定春节、本命年、乔迁、失眠夜，放大年味缺失、门对门犯忌、睡不好"
         },
         {
           "title": "福利/紧迫",
-          "desc": "套装补充液加量、直播间隐藏福利、限时直降加赠品，用「当场下单还有惊喜」催单"
+          "desc": "个位数、9.9到手4包、拍1发3做锚点，配「别等过年涨价断货」逼单"
         },
         {
           "title": "明星/IP",
-          "desc": "借非遗传承斫琴师、非遗制香工艺、台湾特有树种做信任背书，弱化品牌强化产地工艺"
+          "desc": "用「老师推荐」「老爷爷推荐」「非遗传承」做信任背书，弱化品牌强化寓意"
         }
       ],
       "topMaterials": [
         {
           "rank": 1,
           "sourceId": "S1R1",
-          "title": "无火香薰·天然冷香仪还原生活本真",
-          "product": "无火香薰",
-          "customer": "心香堂(深圳)文化发展有限公司",
-          "chain": "直播",
-          "tag": "天然香气 · 冷香仪无火扩香",
-          "spend": 90182.28,
-          "ctr": 3.18,
-          "cvr": 7.03,
-          "cpm": 354.43,
-          "duration": "约60s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53ombzqaadmyam3pxs4fvbs4yetbzqhgca.f0.mp4?dis_k=93d75fa3dcd75afb0809fe51dbacbff4&dis_t=1794200966&m=0a50ccdec700a214c5f5094c59b6c2dd&sha256=3a7507bfb65ded72e337410a4652e5461887d73d94ea1c28c4268a218bd8a912",
-          "frames": [
-            {
-              "src": "assets/frames/upload-c7d91758ec61a2cac4d3/frame-01.jpg",
-              "time": "3.6s"
-            },
-            {
-              "src": "assets/frames/upload-c7d91758ec61a2cac4d3/frame-02.jpg",
-              "time": "14.3s"
-            },
-            {
-              "src": "assets/frames/upload-c7d91758ec61a2cac4d3/frame-03.jpg",
-              "time": "25.7s"
-            },
-            {
-              "src": "assets/frames/upload-c7d91758ec61a2cac4d3/frame-04.jpg",
-              "time": "37.0s"
-            },
-            {
-              "src": "assets/frames/upload-c7d91758ec61a2cac4d3/frame-05.jpg",
-              "time": "49.0s"
-            }
-          ],
+          "title": "金属摆件·黄铜百福缸放零钱招财",
+          "product": "金属摆件",
+          "customer": "禄书意",
+          "chain": "小店",
+          "tag": "寓意口播 · 招财纳福",
+          "spend": 70611.19,
+          "ctr": 2.63,
+          "cvr": 12.2,
+          "cpm": 43.22,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53sycp6aaetmaowxj2m5vb5fqe76laj72a.f0.mp4?dis_k=ac65cf8743f890c2073045e29b58a192&dis_t=1782453263&m=fe25023b3c2b809f6b6ba21bde303f10",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手持工业香薰皱眉捂鼻，字幕「天然香气，冷香仪还原生活本真」，用呛鼻反常识对比抓住鼻敏感与宝妈人群。"
+              "desc": "首帧特写黄铜百福缸纹路反光，口播「在家摆上黄铜百福缸」，用铜器质感抓中老年与求财人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头扫过闷闭客厅，旁白「太腻太冲的工业香薰闻着头疼」，点出传统点燃式香薰烟大刺鼻，放大对天然香的需求。"
+              "desc": "镜头扫过空荡玄关，口播「家里总缺个聚财的物件」，放大玄关空、没彩头的焦虑，传统摆件又贵又土。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "冷香仪出雾特写，滴入金桂补充液，强调无火不点火、天然无添加，一机覆盖客厅茶室卧室车内多场景。"
+              "desc": "手转缸体展示百福纹与厚铜壁，口播「放些零钱长久留存」，把招财寓意落到可操作的存钱动作。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍开机三秒满屋花香，前后对比闻香表情，展示补充液余量与静音出雾，强化天然还原可信度。"
+              "desc": "实拍往缸里投硬币、摆上玄关柜，前后对比空柜与摆后，强调铜面耐磨、越放越有味道。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述高度还原桂花香，喊「直播间享优选福利」，引导点购物车进直播间下单套装，完成链路承接。"
+              "desc": "复述「或有意外惊喜降临」，报小店价并引导点下方链接下单，承接小店链路。"
             }
           },
-          "golden5Note": "",
-          "materialId": "c7d91758ec61a2cac4d3",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "19e15e88c2b407a8f2be",
+          "frameStatus": "pending"
         },
         {
           "rank": 2,
-          "sourceId": "S1R8",
-          "title": "无火香薰·高度还原桂花香优雅无火",
-          "product": "无火香薰",
-          "customer": "心香堂(深圳)文化发展有限公司",
-          "chain": "直播",
-          "tag": "花香还原 · 无火设计",
-          "spend": 49558.5,
-          "ctr": 3.52,
-          "cvr": 7.81,
-          "cpm": 409.79,
-          "duration": "约60s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53ombzqaadmyam3pxs4fvbs4yetbzqhgca.f0.mp4?dis_k=93d75fa3dcd75afb0809fe51dbacbff4&dis_t=1794200966&m=0a50ccdec700a214c5f5094c59b6c2dd&sha256=3a7507bfb65ded72e337410a4652e5461887d73d94ea1c28c4268a218bd8a912",
-          "frames": [
-            {
-              "src": "assets/frames/upload-3ef3202011c2bcf5eeb0/frame-01.jpg",
-              "time": "3.6s"
-            },
-            {
-              "src": "assets/frames/upload-3ef3202011c2bcf5eeb0/frame-02.jpg",
-              "time": "14.3s"
-            },
-            {
-              "src": "assets/frames/upload-3ef3202011c2bcf5eeb0/frame-03.jpg",
-              "time": "25.7s"
-            },
-            {
-              "src": "assets/frames/upload-3ef3202011c2bcf5eeb0/frame-04.jpg",
-              "time": "37.0s"
-            },
-            {
-              "src": "assets/frames/upload-3ef3202011c2bcf5eeb0/frame-05.jpg",
-              "time": "49.0s"
-            }
-          ],
+          "sourceId": "S1R2",
+          "title": "装饰摆件·五路财神选对位置摆家里",
+          "product": "装饰摆件",
+          "customer": "深圳市一键爆量文化传媒有限公司",
+          "chain": "CID",
+          "tag": "老师推荐 · 寓意转化",
+          "spend": 65160.61,
+          "ctr": 5.05,
+          "cvr": 1.61,
+          "cpm": 20.85,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3syabuaaa2qaf7fqf4zvrvfqedklaagsa.f0.mp4?dis_k=6517f9c9db76e4b5521069fb98d0b1f8&dis_t=1796809264&m=157da091be9c11f049e5ac26c22a5e28&sha256=9b0e19c94079736f3104aed6a69059a313f44fe4b07d80d22bdf76d8bc1a3490",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧桂花枝特写转冷香仪出雾，字幕「高度还原天然桂花香」，用真花与机器同框制造还原度反差抓花香爱好者。"
+              "desc": "首帧五路财神摆件正面，字幕「老师推荐」，口播「选对位置摆在家里」，用权威口吻抓求财人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "对比市面香精瓶刺鼻呛喉，旁白「闻多了头晕」，点出化学香精不天然，放大想要真花香的焦虑。"
+              "desc": "镜头拍客厅财位空着，口播「财位空着总觉得少点什么」，放大摆错位置、没摆的焦虑。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示冷香仪无火结构，滴入20ml金桂补充液，强调不点火无烟灰、天然无添加，客厅卧室都能用。"
+              "desc": "手摆摆件到玄关柜，展示五路财神造型与底座，口播「摆对位置太有效果」，给摆放方法。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍开机出雾与真桂花并排闻香，展示香气扩散范围与补充液刻度，用对照证明还原度。"
+              "desc": "同机位拍摆前摆后客厅对比，补拍摆件细节与尺寸，强调不占地、好打理。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述优雅无火设计，喊「直播间邀您体验」，引导进直播间领金秋特惠套装福利下单。"
+              "desc": "复述「太有效果了」，提示活动价与库存，引导点链接下单，承接CID链路。"
             }
           },
-          "materialId": "3ef3202011c2bcf5eeb0",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "336fb895d9f6416b07c2",
+          "frameStatus": "pending"
         },
         {
           "rank": 3,
-          "sourceId": "S1R2",
-          "title": "线香·椰奶兰花香气宁静时光",
-          "product": "线香",
-          "customer": "仙游县益香居工艺品商行",
-          "chain": "直播",
-          "tag": "香韵氛围 · 天然线香",
-          "spend": 3449.91,
-          "ctr": 3.1,
-          "cvr": 7.17,
-          "cpm": 85.27,
-          "duration": "约15s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53umabiaaaiualsa3if5vbviyecsrqafca.f0.mp4?dis_k=f68a2b4d1ff6ea54a3c7b8848f103b99&dis_t=1785254900&m=83c22a65f59ae7b1c0d04e18648320b8&sha256=2c4d4c671b4ad0a03768f9e2fbc522fd5c902fd6461b657541fe6d11f0dd72d1",
-          "frames": [
-            {
-              "src": "assets/frames/upload-cef33b2413167be15ce8/frame-01.jpg",
-              "time": "0.9s"
-            },
-            {
-              "src": "assets/frames/upload-cef33b2413167be15ce8/frame-02.jpg",
-              "time": "3.6s"
-            },
-            {
-              "src": "assets/frames/upload-cef33b2413167be15ce8/frame-03.jpg",
-              "time": "6.5s"
-            },
-            {
-              "src": "assets/frames/upload-cef33b2413167be15ce8/frame-04.jpg",
-              "time": "9.3s"
-            },
-            {
-              "src": "assets/frames/upload-cef33b2413167be15ce8/frame-05.jpg",
-              "time": "12.4s"
-            }
-          ],
+          "sourceId": "S1R3",
+          "title": "春节节日用品·奶奶送压岁包纳福稳岁",
+          "product": "春节节日用品",
+          "customer": "义乌市涌蕊电子商务商行",
+          "chain": "小店",
+          "tag": "情感口播 · 年俗送礼",
+          "spend": 63772.99,
+          "ctr": 2.43,
+          "cvr": 15.29,
+          "cpm": 34.82,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b535aad2aaa4yakq3qbwzvrv2aehxuaapka.f0.mp4?dis_k=712064340b3e2354db0af2e8bc0e8796&dis_t=1795265810&m=32f2d0d28b370d92dc4e39fced98df4e",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧点燃线香青烟袅袅，字幕「椰奶与兰花香气萦绕」，用烟雾慢镜头营造宁静氛围抓茶室静心人群。"
+              "desc": "首帧奶奶递红包给孙辈，口播「奶奶送压岁包，纳福稳岁」，用亲情场景抓长辈与宝妈。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头切到杂乱桌面与烦躁翻书，旁白「心静不下来」，点出日常焦虑难放松，传统香薰烟大呛人。"
+              "desc": "镜头拍普通红包薄、易皱，口播「压岁钱要有个好彩头」，放大红包廉价、没仪式感的尴尬。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示线香细直匀称、燃烧稳定，强调天然香材椰奶兰花香韵，一支可烧许久，适合喝茶看书。"
+              "desc": "特写刺绣锦缎布艺红包，手捏厚度与金线，口播「护孩子一年顺遂」，把祝福落到材质。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍插香、青烟上升与香灰完整不散，前后对比房间氛围，用烟形与燃烧时长做证据。"
+              "desc": "实拍塞钱、封口、递出，对比普通红包，展示刺绣细节与可反复使用。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述宁静时光卖点，喊「直播间福利价」，引导点购物车进直播间选香下单。"
+              "desc": "复述「纳福稳岁」，报过年价并提示断货，引导点链接下单，承接小店链路。"
             }
           },
-          "materialId": "cef33b2413167be15ce8",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "aec5f6aa38c871fd011b",
+          "frameStatus": "pending"
         },
         {
           "rank": 4,
-          "sourceId": "S1R13",
-          "title": "线香·非遗红楼入梦草本沉香",
-          "product": "线香",
-          "customer": "广州矿本贸易销售有限公司",
-          "chain": "直播",
-          "tag": "非遗工艺 · 助眠香韵",
-          "spend": 2818.48,
-          "ctr": 2.75,
-          "cvr": 7.73,
-          "cpm": 88.22,
-          "duration": "约82s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53nia3kaaboqadw2y7uzvbu2qewvvadnka.f0.mp4?dis_k=f80986b4d909df46e16cfffa0afa400e&dis_t=1780388763&m=ffac65ddf110604513bc92b9e25ca18c&sha256=7bde907a33d28c0d7833a84c451a638109c5d256a9c8c009cb189d1ee874d5cb",
-          "frames": [
-            {
-              "src": "assets/frames/upload-1edb014726209f6280d4/frame-01.jpg",
-              "time": "4.9s"
-            },
-            {
-              "src": "assets/frames/upload-1edb014726209f6280d4/frame-02.jpg",
-              "time": "19.8s"
-            },
-            {
-              "src": "assets/frames/upload-1edb014726209f6280d4/frame-03.jpg",
-              "time": "35.5s"
-            },
-            {
-              "src": "assets/frames/upload-1edb014726209f6280d4/frame-04.jpg",
-              "time": "51.1s"
-            },
-            {
-              "src": "assets/frames/upload-1edb014726209f6280d4/frame-05.jpg",
-              "time": "67.6s"
-            }
-          ],
+          "sourceId": "S1R4",
+          "title": "香薰用具·红金姻缘锦囊祥云佛手莲花",
+          "product": "香薰用具",
+          "customer": "隆尧县东良镇新晖商贸店(个体工商户)",
+          "chain": "小店",
+          "tag": "寓意口播 · 姻缘挂件",
+          "spend": 54632.77,
+          "ctr": 1.27,
+          "cvr": 13.12,
+          "cpm": 22.2,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b534eccoaaerqaopxxe7vvb5yiee7qqij2a.f0.mp4?dis_k=ba5f1044c2fc20d6b59fd1d7e6fd9b92&dis_t=1793114226&m=7fbb7dbf86acbd681ab1e6df744a4fe9",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧古书旁点燃线香，字幕「非遗红楼入梦香」，用东方草本与烟形抓失眠与国风爱好者。"
+              "desc": "首帧红金锦囊挂包上，口播「红金姻缘锦囊」，用喜庆配色抓求姻缘与送祝福人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头切到深夜翻来覆去，旁白「越躺越清醒」，点出卧室难入眠、化学香精不敢用的焦虑。"
+              "desc": "镜头拍单身子女房门，口播「孩子姻缘总让人操心」，放大父母焦虑，普通挂件没寓意。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示严选天然松塔侧柏叶、八道工序制香，强调淡雅宜人不上头，卧室舒缓伴梦。"
+              "desc": "翻面展示祥云与佛手莲花刺绣，口播「一面祥云一面佛手莲花」，把祝愿落到图案。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍睡前点香、青烟细直与香灰完整，对比普通香呛鼻，用烟形与闻香表情做证据。"
+              "desc": "实拍挂衣柜、挂包、放车内，展示小巧随身，对比普通挂件更精致。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述非遗工艺天然草本，喊「直播间福利价」，引导进直播间选香下单。"
+              "desc": "复述「传递美好祝愿」，报活动价提示限量，引导点链接下单，承接小店链路。"
             }
           },
-          "materialId": "1edb014726209f6280d4",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "15766d0a68877dd03da2",
+          "frameStatus": "pending"
         },
         {
           "rank": 5,
-          "sourceId": "S1R3",
-          "title": "植物摆件·龙头大号原皮葫芦平安寓意",
-          "product": "植物摆件",
-          "customer": "永济市胡韵葫芦手工艺制品有限公司",
-          "chain": "直播",
-          "tag": "吉祥寓意 · 原产地工艺",
-          "spend": 2217.94,
-          "ctr": 2.72,
-          "cvr": 1.83,
-          "cpm": 14.56,
-          "duration": "约38s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53auakuaaahqadoy6bevvbubievicqbksa.f0.mp4?dis_k=e093bddd36316fc64f9ebd44022f0206&dis_t=1791073594&m=72eecc95eaf5b13eff83ffb4559135ba",
-          "frames": [
-            {
-              "src": "assets/frames/upload-48dc6380d3ba07924c53/frame-01.jpg",
-              "time": "2.3s"
-            },
-            {
-              "src": "assets/frames/upload-48dc6380d3ba07924c53/frame-02.jpg",
-              "time": "9.1s"
-            },
-            {
-              "src": "assets/frames/upload-48dc6380d3ba07924c53/frame-03.jpg",
-              "time": "16.4s"
-            },
-            {
-              "src": "assets/frames/upload-48dc6380d3ba07924c53/frame-04.jpg",
-              "time": "23.6s"
-            },
-            {
-              "src": "assets/frames/upload-48dc6380d3ba07924c53/frame-05.jpg",
-              "time": "31.2s"
-            }
-          ],
+          "sourceId": "S1R5",
+          "title": "壁饰·葫芦铝箔贴八卦祥云玄关门贴",
+          "product": "壁饰",
+          "customer": "厦门集美区荟柚乾电子商务店(个体工商户)",
+          "chain": "CID",
+          "tag": "场景口播 · 一贴即用",
+          "spend": 49304.04,
+          "ctr": 1.14,
+          "cvr": 14.43,
+          "cpm": 381.24,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53zua2saab4iag77psgzvbxtievhgqdkka.f0.mp4?dis_k=c8dd8fc101db76c219a320397cd0852c&dis_t=1796969566&m=775bf7f2e5feb1369e86fa2afa7a94e8&sha256=9fa4953eeaa377165f3954c663691c174df4a76cb7f3b08c485a3b86b9517a17",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手托带龙头大号葫芦摆件，字幕「每一只葫芦都是大自然的馈赠」，用原皮纹理特写抓开业送礼人群。"
+              "desc": "首帧手撕葫芦铝箔贴背胶，口播「葫芦新款铝箔贴」，用一贴即用的动作抓装修与门对门人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头扫过空荡客厅与书房，旁白「新店开业摆什么才体面」，点出送礼没寓意没档次的尴尬。"
+              "desc": "镜头拍门对门玄关空墙，口播「门对门总觉得别扭」，放大忌讳焦虑，传统挂件要钉要钻。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示山西原产地原皮葫芦，龙头造型完整、皮质厚实，强调平安顺遂寓意，客厅书房皆可摆。"
+              "desc": "展示八卦祥云国风纹样与铝箔反光，口播「一贴即可不伤门」，把免钉落到动作。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍摆上玄关与书桌，对比普通摆件，展示尺寸与皮质光泽，用场景对照证明体面感。"
+              "desc": "实拍撕背胶、贴门、按压，前后对比空门与贴后，强调十贴装够用。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述平安顺遂寓意，喊「直播间选款有福利」，引导进直播间挑葫芦下单送礼。"
+              "desc": "复述「家庭房门玄关贴饰」，报十贴价提示活动，引导点链接下单，承接CID链路。"
             }
           },
-          "materialId": "48dc6380d3ba07924c53",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "cfbe3b7f46a18369c8be",
+          "frameStatus": "pending"
         },
         {
           "rank": 6,
-          "sourceId": "S1R4",
-          "title": "古琴·名家亲斫八宝灰胎收藏级",
-          "product": "古琴",
-          "customer": "焦作云上琴筝文化艺术有限公司",
+          "sourceId": "S1R6",
+          "title": "无火香薰·冷香仪高度还原桂花香",
+          "product": "无火香薰",
+          "customer": "心香堂(深圳)文化发展有限公司",
           "chain": "直播",
-          "tag": "非遗背书 · 收藏级工艺",
-          "spend": 2200,
-          "ctr": 67.28,
-          "cvr": 0.1,
-          "cpm": 1448.32,
-          "duration": "约25s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b536qaneaaaumac2malpfvbv5ae2l2abusa.f0.mp4?dis_k=65a644a40c9514668764706e333e0e82&dis_t=1779171163&m=0e9566e97c29a551c138526784a66bb4",
-          "frames": [
-            {
-              "src": "assets/frames/upload-e869e3c4c6814fb4ca53/frame-01.jpg",
-              "time": "1.5s"
-            },
-            {
-              "src": "assets/frames/upload-e869e3c4c6814fb4ca53/frame-02.jpg",
-              "time": "6.0s"
-            },
-            {
-              "src": "assets/frames/upload-e869e3c4c6814fb4ca53/frame-03.jpg",
-              "time": "10.7s"
-            },
-            {
-              "src": "assets/frames/upload-e869e3c4c6814fb4ca53/frame-04.jpg",
-              "time": "15.5s"
-            },
-            {
-              "src": "assets/frames/upload-e869e3c4c6814fb4ca53/frame-05.jpg",
-              "time": "20.5s"
-            }
-          ],
+          "tag": "直播口播 · 天然香氛",
+          "spend": 49266.89,
+          "ctr": 2.8,
+          "cvr": 6,
+          "cpm": 417.92,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53ombzqaadmyam3pxs4fvbs4yetbzqhgca.f0.mp4?dis_k=93d75fa3dcd75afb0809fe51dbacbff4&dis_t=1794200966&m=0a50ccdec700a214c5f5094c59b6c2dd&sha256=3a7507bfb65ded72e337410a4652e5461887d73d94ea1c28c4268a218bd8a912",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手指拨弦特写，字幕「名家亲斫·八宝灰胎」，用漆面反光与琴音抓古琴收藏与国风爱好者。"
+              "desc": "首帧冷香仪出雾特写，口播「高度还原天然桂花香」，用雾气画面抓香氛与居家人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头扫过普通练习琴，旁白「音色散、漆面糙」，点出低价琴音色不集中、难登台收藏的痛点。"
+              "desc": "镜头拍客厅闷味，口播「香薰要么刺鼻要么要加水」，放大香精呛、操作麻烦的痛点。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示非遗斫琴师亲斫过程与八宝灰胎漆面，强调音色集中松透，收藏级工艺一步到位。"
+              "desc": "展示冷香仪与补充液直插，口播「无需加水开机即香」，把无火设计落到结构。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍近距离拨弦听音，对比普通琴音色，展示漆面细节与琴身铭牌，用音色对照做证据。"
+              "desc": "实拍开机出雾、客厅茶室卧室多场景摆放，强调天然无添加、持久芬芳。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述低价可享收藏级古琴，喊「直播间福利来袭」，引导进直播间咨询下单。"
+              "desc": "复述「优雅无火设计」，提示直播间下单福利，引导进直播间，承接直播链路。"
             }
           },
-          "materialId": "e869e3c4c6814fb4ca53",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "473735c0e4d4f6845556",
+          "frameStatus": "pending"
         },
         {
           "rank": 7,
-          "sourceId": "S1R5",
-          "title": "非洲鼓·防水耐磨鼓皮新手送礼包",
-          "product": "非洲鼓",
-          "customer": "江西诗诺乐器有限公司",
-          "chain": "直播",
-          "tag": "新手友好 · 课程礼包",
-          "spend": 1987.43,
-          "ctr": 5.33,
-          "cvr": 2.44,
-          "cpm": 73.93,
-          "duration": "约43s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53fialmaaauqaauk75unurukqewyvabnsa.f0.mp4?dis_k=91332a5b641b25ddea126c6eec12133c&dis_t=1778236563&m=d19491e0d7c38a1048ac7232d305f8c9",
-          "frames": [
-            {
-              "src": "assets/frames/upload-b142892e2c60f4ac0ce5/frame-01.jpg",
-              "time": "2.6s"
-            },
-            {
-              "src": "assets/frames/upload-b142892e2c60f4ac0ce5/frame-02.jpg",
-              "time": "10.3s"
-            },
-            {
-              "src": "assets/frames/upload-b142892e2c60f4ac0ce5/frame-03.jpg",
-              "time": "18.4s"
-            },
-            {
-              "src": "assets/frames/upload-b142892e2c60f4ac0ce5/frame-04.jpg",
-              "time": "26.6s"
-            },
-            {
-              "src": "assets/frames/upload-b142892e2c60f4ac0ce5/frame-05.jpg",
-              "time": "35.1s"
-            }
-          ],
+          "sourceId": "S1R7",
+          "title": "花卉绿植·9.99发4包水培韭菜种子",
+          "product": "花卉绿植",
+          "customer": "永春丰颜青百货店(个体工商户)",
+          "chain": "CID",
+          "tag": "低价口播 · 阳台种植",
+          "spend": 46430.43,
+          "ctr": 2,
+          "cvr": 20.33,
+          "cpm": 25.43,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53iyaeyaaaemal4painnvrurqejrdaatca.f0.mp4?dis_k=02d9eb7c713b99947eb1418ff8bda314&dis_t=1796439364&m=1206566061ccb1ee6f1b2960677bab1a&sha256=8ea05cb8afff78f71ff84bdb32ada47ae1ba70ba2aaf8ebb864546b56d4e1488",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手掌拍击鼓面，字幕「鼓皮升级·防水耐磨」，用复古粉色鼓身与节奏感抓零基础音乐爱好者。"
+              "desc": "首帧矿泉水瓶里冒出韭菜，口播「9.99发4包水培韭菜种子」，用低价加奇景抓阳台种植人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头对比普通鼓皮开裂起毛，旁白「拍两下就破音」，点出新手怕买错、调音难、学不会的焦虑。"
+              "desc": "镜头拍空阳台，口播「买菜贵还怕不新鲜」，放大阳台闲置、种菜门槛高的痛点。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示机械螺母调音结构，一步到位调准音，鼓皮防水耐磨，强调新手也能快速上手。"
+              "desc": "展示种子袋与矿泉水瓶水培步骤，口播「耐寒好种，瓶子就能种」，把门槛降到零。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍泼水擦干继续拍、螺母调音前后音色对比，用防水与音准做可验证证据。"
+              "desc": "实拍剪一茬又长一茬，前后对比空瓶与绿苗，强调四季可种、割了再长。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述购鼓享课程礼包，喊「直播间下单送教学」，引导进直播间选色下单。"
+              "desc": "复述「在家吃上自己种的新鲜韭菜」，报9.99价提示加急发货，引导点链接，承接CID链路。"
             }
           },
-          "materialId": "b142892e2c60f4ac0ce5",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "6738f7246114fa74c7af",
+          "frameStatus": "pending"
         },
         {
           "rank": 8,
-          "sourceId": "S1R23",
-          "title": "无火香薰·栀子花大瓶持久留香",
-          "product": "无火香薰",
-          "customer": "义乌市誉就电子商务有限公司",
-          "chain": "直播",
-          "tag": "持久留香 · 除臭香氛",
-          "spend": 1509.98,
-          "ctr": 1.31,
-          "cvr": 13.58,
-          "cpm": 81.2,
-          "duration": "约58s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53mmaaaaaagyaal34yjrvbuyyeabrqaaca.f0.mp4?dis_k=4571c129a37e4d339572a4f0a90e9b38&dis_t=1788347735&m=a6755d74ce3d626c5eb27809fa48fe6d",
-          "frames": [
-            {
-              "src": "assets/frames/upload-42ad2a7b6cdb3cbc88f6/frame-01.jpg",
-              "time": "3.5s"
-            },
-            {
-              "src": "assets/frames/upload-42ad2a7b6cdb3cbc88f6/frame-02.jpg",
-              "time": "13.9s"
-            },
-            {
-              "src": "assets/frames/upload-42ad2a7b6cdb3cbc88f6/frame-03.jpg",
-              "time": "25.0s"
-            },
-            {
-              "src": "assets/frames/upload-42ad2a7b6cdb3cbc88f6/frame-04.jpg",
-              "time": "36.0s"
-            },
-            {
-              "src": "assets/frames/upload-42ad2a7b6cdb3cbc88f6/frame-05.jpg",
-              "time": "47.6s"
-            }
-          ],
+          "sourceId": "S1R8",
+          "title": "青龙家居饰品·青龙高万丈挂件解左低右高",
+          "product": "青龙家居饰品",
+          "customer": "尚量信息",
+          "chain": "CID",
+          "tag": "痛点口播 · 自建房忌讳",
+          "spend": 35176.18,
+          "ctr": 19.44,
+          "cvr": 0.61,
+          "cpm": 11.98,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53omaayaaahuajrnyk3fvru4yebrzqadca.f0.mp4?dis_k=1f124ca7042def68a6ac982fba39eab8&dis_t=1795855808&m=8acd2634ce4050642026424b0d1bca4c&sha256=d33f7517f4eb8ff2a7e00d1b9b52119c9f99ba8bf4a27cb1d7d3c12ff7b4b79f",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧大瓶香薰摆上玄关，字幕「自然植萃无火香薰」，用大容量与栀子花特写抓家居除味人群。"
+              "desc": "首帧仰拍邻居高楼压自家，口播「邻居比自家高怎么办」，用强冲突画面抓自建房人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头扫过卫生间与卧室闷味，旁白「香味两天就散」，点出普通香薰留香短、刺鼻不放心。"
+              "desc": "镜头拍左低右高屋顶，口播「左低右高总觉得不顺」，放大忌讳焦虑，传统办法要动土。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示大瓶精油与藤条扩香结构，强调温和持久不刺鼻，卧室客厅厕所多场景除臭留香。"
+              "desc": "展示铜青龙挂件与八卦纹，口播「青龙高万丈挂件一挂即可」，把化解落到挂件。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍插藤条后计时，对比普通小瓶一周余量，展示卫生间前后气味变化，用余量做证据。"
+              "desc": "实拍挂大门、挂窗边，展示铜面工艺与尺寸，强调源头厂家、安装简单。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述持久留香更安心，喊「直播间大瓶特惠」，引导进直播间下单囤货。"
+              "desc": "复述「解决左低右高」，报今日特价提示速抢，引导点链接下单，承接CID链路。"
             }
           },
-          "materialId": "42ad2a7b6cdb3cbc88f6",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "011b9e8173a5a711e794",
+          "frameStatus": "pending"
         },
         {
           "rank": 9,
-          "sourceId": "S1R6",
-          "title": "弦乐器玩具·空气吉他拿起来就能弹",
-          "product": "弦乐器玩具",
-          "customer": "深圳市戴乐体感科技有限公司",
-          "chain": "直播",
-          "tag": "零门槛 · AI互动教学",
-          "spend": 1504.69,
-          "ctr": 0.96,
-          "cvr": 0.63,
-          "cpm": 90.37,
-          "duration": "约55s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53quc4gaafsmacwxhfpbur7bieyocqlq2a.f0.mp4?dis_k=2163af9cbee10514f89a4a2a9f4d33d8&dis_t=1789989502&m=9234d5fa81d5e61083f7e8465bb52252&sha256=39f1bd1edfbc9cc4108d9465c009d7d65750e3443c69ee8b4e014d3fb2934dac",
-          "frames": [
-            {
-              "src": "assets/frames/upload-0833bc35abdfb1c438a1/frame-01.jpg",
-              "time": "3.3s"
-            },
-            {
-              "src": "assets/frames/upload-0833bc35abdfb1c438a1/frame-02.jpg",
-              "time": "13.1s"
-            },
-            {
-              "src": "assets/frames/upload-0833bc35abdfb1c438a1/frame-03.jpg",
-              "time": "23.5s"
-            },
-            {
-              "src": "assets/frames/upload-0833bc35abdfb1c438a1/frame-04.jpg",
-              "time": "34.0s"
-            },
-            {
-              "src": "assets/frames/upload-0833bc35abdfb1c438a1/frame-05.jpg",
-              "time": "44.9s"
-            }
-          ],
+          "sourceId": "S1R9",
+          "title": "家居饰品·五路财神加厚黄铜招财摆件",
+          "product": "家居饰品",
+          "customer": "武汉市新洲区润盆涝生活用品馆(个体工商户)",
+          "chain": "CID",
+          "tag": "材质口播 · 招财摆件",
+          "spend": 34972.89,
+          "ctr": 2.35,
+          "cvr": 9.11,
+          "cpm": 38.57,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3umda6aag5aanor7upjvbziyeb6rqmd2a.f0.mp4?dis_k=bfb1469b0ecd42c4e078fb3990bab1a8&dis_t=1794560282&m=9cbbcafe40572e9ce35565f05bccdfe7&sha256=26bf75ecb992ecbcf28dfb4ee28fa1404a417ce10ef0f68de73b3eacfc41d32c",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧中年人拿起空气吉他随手一挥就出声，字幕「不用学，拿起来就能弹」，用零门槛反差抓想学又怕难的人群。"
+              "desc": "首帧五路财神黄铜摆件反光，口播「2026新款加厚黄铜招财摆件」，用材质抓求财人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头切到落灰的真吉他，旁白「到我们这个年纪学新东西确实慢」，点出练琴枯燥易放弃的挫败。"
+              "desc": "镜头拍客厅电视柜空着，口播「摆件太轻没质感」，放大塑料摆件廉价、没分量的痛点。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示自动挡加手动挡双模式，AI互动式教学跟着亮灯弹，强调无痛自学、不用识谱。"
+              "desc": "手掂重量、敲铜面听声，口播「加厚黄铜材质」，把招财寓意落到真材实料。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍老人小孩轮流上手，三分钟弹出完整旋律，前后对比学习速度，用真人演示做证据。"
+              "desc": "实拍摆玄关、摆书房，前后对比空柜与摆后，强调国学造型、不占地。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述双模式无痛自学，喊「双11直降加赠品」，引导进直播间下单到手直接玩。"
+              "desc": "复述「招财材质国学摆件」，报活动价提示库存，引导点链接下单，承接CID链路。"
             }
           },
-          "materialId": "0833bc35abdfb1c438a1",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "bba3143eac541610fba8",
+          "frameStatus": "pending"
         },
         {
           "rank": 10,
-          "sourceId": "S1R7",
-          "title": "文化创意礼品·999纯银生肖纪念摆件",
-          "product": "文化创意礼品",
-          "customer": "清丰县谚梨百货中心(个体工商户)",
-          "chain": "直播",
-          "tag": "收藏纪念 · 证书礼盒",
-          "spend": 1140.56,
-          "ctr": 3.88,
-          "cvr": 1.52,
-          "cpm": 335.06,
-          "duration": "约46s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3gabjwaacviaf72hydvvbqmaetmyafg2a.f0.mp4?dis_k=b36907483556da004ee282069deb332d&dis_t=1794819237&m=631cb39078ddc378bf2aae17e8c93398",
-          "frames": [
-            {
-              "src": "assets/frames/upload-56c65c4414b037ef693c/frame-01.jpg",
-              "time": "2.8s"
-            },
-            {
-              "src": "assets/frames/upload-56c65c4414b037ef693c/frame-02.jpg",
-              "time": "11.0s"
-            },
-            {
-              "src": "assets/frames/upload-56c65c4414b037ef693c/frame-03.jpg",
-              "time": "19.8s"
-            },
-            {
-              "src": "assets/frames/upload-56c65c4414b037ef693c/frame-04.jpg",
-              "time": "28.5s"
-            },
-            {
-              "src": "assets/frames/upload-56c65c4414b037ef693c/frame-05.jpg",
-              "time": "37.7s"
-            }
-          ],
+          "sourceId": "S1R10",
+          "title": "家庭园艺肥料·枯草芽孢杆菌水溶肥壮根",
+          "product": "家庭园艺肥料",
+          "customer": "广州市增城区一院春芳商贸商行(个体工商户)",
+          "chain": "小店",
+          "tag": "效果口播 · 养花救急",
+          "spend": 33628.8,
+          "ctr": 2.68,
+          "cvr": 28.09,
+          "cpm": 257.85,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3ficgmaaesiappc42ubvb6kqemyvaizsa.f0.mp4?dis_k=62d5fdbdba05d7e419e0fdf70ff83c8d&dis_t=1788776916",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧打开礼盒露出银砖摆件，字幕「999纯银匠心打造」，用证书与光泽特写抓贺岁送礼收藏人群。"
+              "desc": "首帧黄叶盆栽与绿油油盆栽并排，口播「枯草芽孢杆菌助力植物生长」，用反差抓养花人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "镜头对比普通塑料摆件，旁白「送礼没分量没寓意」，点出节庆送礼怕廉价、怕没收藏价值的尴尬。"
+              "desc": "镜头拍发黄烂根的花，口播「养花总黄叶烂根」，放大养死焦虑，传统施肥要兑水麻烦。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示999纯银材质、生肖造型与限量编号，强调带证书带礼盒，收藏纪念两相宜。"
+              "desc": "展示微生物水溶肥兑水浇灌，口播「改善土壤生根壮苗」，把效果落到菌种机制。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍证书与银砖同框、称重与礼盒包装过程，用证书编号与质感做可信证据。"
+              "desc": "实拍浇灌后新芽冒出、叶片转绿，前后对比，强调根系强壮、花朵繁茂。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述限量发行收藏价值，喊「直播间贺岁价」，引导进直播间下单送礼。"
+              "desc": "复述「根系强壮叶片翠绿」，报活动价提示家庭园艺通用，引导点链接，承接小店链路。"
             }
           },
-          "materialId": "56c65c4414b037ef693c",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "f2ffdab35d16ba08e880",
+          "frameStatus": "pending"
         }
       ]
     }
