@@ -3,7 +3,7 @@
 window.CREATIVE_DATA = {
   "meta": {
     "period": "2026年7月（全量2,494条素材）",
-    "dataUpdatedAt": "2026-12-07",
+    "dataUpdatedAt": "2026-12-17",
     "frameUpdatedAt": "2026-12-17T00:53:26.008794+00:00",
     "owner": "创意分析组"
   },
@@ -2328,531 +2328,297 @@ window.CREATIVE_DATA = {
       "name": "生活日用-收纳用品",
       "key": "daily-storage",
       "owner": "",
-      "uploadedAt": "2026-11-26T03:48:31.925Z",
+      "uploadedAt": "2026-12-17T03:15:23.488Z",
       "metrics": {
         "creativeCount": 51,
-        "ctr": 3.05,
-        "play3s": 76.98,
-        "cvr": 8.66,
-        "cpm": 47.28
+        "ctr": 5.78,
+        "play3s": 79.5,
+        "cvr": 3.58,
+        "cpm": 33.55
       },
       "sellingWords": [
         {
-          "word": "免抽气压缩",
+          "word": "免抽气",
           "weight": 100
         },
         {
-          "word": "大容量省空间",
+          "word": "大容量",
           "weight": 95
         },
         {
-          "word": "加厚防潮防霉",
-          "weight": 90
+          "word": "省空间",
+          "weight": 91
         },
         {
-          "word": "一袋装下全部衣物",
+          "word": "防潮防尘",
           "weight": 86
         },
         {
-          "word": "立体可折叠",
+          "word": "换季收纳",
           "weight": 82
         },
         {
-          "word": "反复使用",
+          "word": "拍一发五",
           "weight": 78
         },
         {
-          "word": "免打孔安装",
-          "weight": 74
+          "word": "立体加厚",
+          "weight": 73
         },
         {
-          "word": "分区收纳一目了然",
-          "weight": 70
+          "word": "按压速排气",
+          "weight": 69
         },
         {
-          "word": "承重强不伤墙",
-          "weight": 66
+          "word": "密封防霉",
+          "weight": 64
         },
         {
-          "word": "通风快干",
-          "weight": 62
+          "word": "多层叠挂",
+          "weight": 59
         },
         {
-          "word": "可坐可收纳",
-          "weight": 58
+          "word": "一物多用",
+          "weight": 55
         },
         {
-          "word": "拍一发多",
-          "weight": 54
+          "word": "可折叠",
+          "weight": 50
+        },
+        {
+          "word": "分类整理",
+          "weight": 46
+        },
+        {
+          "word": "便携出行",
+          "weight": 42
+        },
+        {
+          "word": "免洗防水",
+          "weight": 38
+        },
+        {
+          "word": "稳固承重",
+          "weight": 34
         }
       ],
       "painWords": [
         {
-          "word": "换季衣物堆满衣柜",
+          "word": "换季被子没处放",
           "weight": 92
         },
         {
-          "word": "棉被占地方没处放",
+          "word": "衣柜塞到关不上",
           "weight": 88
         },
         {
-          "word": "出差行李箱装不下",
-          "weight": 82
+          "word": "抽气泵找不到",
+          "weight": 84
         },
         {
-          "word": "厨房水槽台面乱",
-          "weight": 76
+          "word": "梅雨返潮发霉",
+          "weight": 79
         },
         {
-          "word": "玄关鞋子杂乱",
-          "weight": 70
+          "word": "杂物堆一地",
+          "weight": 72
         },
         {
-          "word": "空调风扇积灰难罩",
-          "weight": 64
+          "word": "行李箱乱成团",
+          "weight": 66
         }
       ],
       "sellingContext": [
         {
-          "driver": "换季收纳·棉被衣物堆满衣柜",
-          "need": "用更小的空间装下更多被褥衣物，且防潮防霉不返潮",
+          "driver": "换季翻箱·夏凉被棉被集中下架",
+          "need": "把蓬松被子衣物压到原来三分之一，柜子立刻空出一层",
           "words": [
-            "免抽气压缩",
-            "大容量省空间",
-            "加厚防潮防霉"
+            "换季收纳",
+            "大容量",
+            "省空间",
+            "立体加厚"
           ]
         },
         {
-          "driver": "出差旅游·行李箱空间告急",
-          "need": "把整柜衣服压进一个箱子，还能反复用不破袋",
+          "driver": "梅雨回南天·衣柜返潮发霉",
+          "need": "密封隔绝湿气灰尘，贴身衣物被子不发霉不落灰",
           "words": [
-            "一袋装下全部衣物",
-            "立体可折叠",
-            "反复使用"
+            "防潮防尘",
+            "密封防霉",
+            "免抽气"
           ]
         },
         {
-          "driver": "厨房/玄关/卫浴·台面地面杂乱",
-          "need": "免打孔上墙、分区归位，让零碎物件有固定位置",
+          "driver": "开学搬家·行李箱塞不下",
+          "need": "分类压缩打包，一袋装完衣物被子，出行不狼狈",
           "words": [
-            "免打孔安装",
-            "分区收纳一目了然",
-            "承重强不伤墙"
+            "便携出行",
+            "分类整理",
+            "可折叠",
+            "一物多用"
           ]
         }
       ],
       "scripts": [
-        "换季衣物堆满衣柜，免抽气压缩袋让收纳更省空间",
-        "空间大一袋装下全部衣服，微压排气压缩一半，9丝加厚防潮可反复用",
-        "出差旅游用了这个收纳袋，朋友以为我把整个衣柜都搬行李箱里了",
-        "厨房水槽总乱？用这个置物架就能收拾得整整齐齐",
-        "免打孔安装省心省力，网格沥水保持干爽，大容量收纳洗漱好物",
-        "超大容量巨能装，能装一整个夏天的衣服"
+        "换季衣服不够放的，入手这款收纳袋，超大容量，一袋顶三袋",
+        "免抽气，按压就排气，找不到抽气泵也能三秒压扁一床被子",
+        "防潮防尘还防霉，梅雨天被子放柜里也不返潮",
+        "拍一发五才29.9，换季清仓，错过亏大了",
+        "衣柜塞到关不上？叠挂起来，一件变五件的位置",
+        "鞋子杂物堆一地？能坐还能收纳，换季衣服往里一塞就整齐"
       ],
       "keyPoints": [
         {
           "title": "钩子/强对比",
-          "desc": "开场3秒用塞满的衣柜对比压扁后的袋子，或乱台面对比整齐置物架，制造视觉冲击"
+          "desc": "开场3秒直接上前后对比：镜头先给塞到爆、柜门关不上的衣柜，再切同一柜子被压缩袋压成薄片后空出一整层，字幕打「一床被子压成一块砖」。冲突点是「蓬松大被子」对「巴掌厚压缩块」，用体积反差制造视觉冲击，抓住换季整理、租房小户型人群。首帧建议手持被子往袋里塞，动作要快、画面要满。"
         },
         {
           "title": "节点/季节痛点",
-          "desc": "绑定换季、梅雨回南天、秋季空调收纳，放大衣物返潮、棉被占地、家电积灰焦虑"
+          "desc": "绑定换季、梅雨回南天、开学搬家三个节点放大痛点：换季时夏凉被棉被集中下架没处放，梅雨天衣柜返潮发霉，开学搬家行李箱塞不下。文案用「换季衣服不够放的」「梅雨天被子返潮」这类具体场景句，把收纳需求从「想整理」升级为「不整理就发霉、就装不下」的紧迫感，配合压缩袋防潮防尘卖点承接。"
         },
         {
           "title": "福利/紧迫",
-          "desc": "用拍一发五、3个特大号、29.9元、厂家直发限时特惠做价格锚点，制造抢购紧迫"
+          "desc": "价格锚点用「拍一发五」「才29.9元」「1折包邮送到家」直接给到数量与单价，再用「换季清仓」「厂家甩卖」「后台正在备货，闪电发货」「错过亏大了」制造限时紧迫。福利要具体到件数和金额，避免只说「优惠」，让用户算得出「一袋不到几块钱」，配合小店/CID链路一键下单承接。"
         },
         {
           "title": "明星/IP",
-          "desc": "无明星背书，靠真人出镜实测压缩过程、邻居家同款、视频同款商品建立信任链"
+          "desc": "本赛道暂无明星代言，信任链靠「全网爆卖」「销量榜首」「一上线卖爆了」等销量背书，以及达人闺蜜口播「闺蜜家处处是宝藏，用过就爱不释手」的体验式推荐。可复用做法是达人实拍家里柜子前后对比，用真实居家场景替代明星，配合评论区晒单和销量数字强化可信度。"
         }
       ],
       "topMaterials": [
         {
           "rank": 1,
           "sourceId": "S1R1",
-          "title": "压缩袋·一袋装下全部衣服微压排气压缩一半",
-          "product": "压缩袋",
-          "customer": "上海佰颂物联网科技有限公司",
-          "chain": "直播",
-          "tag": "痛点直击 · 免抽气大容量",
-          "spend": 217611.69,
-          "ctr": 4.7,
-          "cvr": 9.47,
-          "cpm": 239.55,
-          "duration": "约165s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53laa7uaabumab757kvrvbwwae7jmad6sa.f0.mp4?dis_k=58212ec9593c75d705812a58494c994a&dis_t=1793844764&m=cc6509ced4a59fdc8632c70a982f2600&sha256=8c94b49db11eab7ab1084ac6b2db94e06d7a0a966ba3e1d1ad9fa617d2ac57ab",
-          "frames": [
-            {
-              "src": "assets/frames/upload-6ab01872a133d74247c4/frame-01.jpg",
-              "time": "9.9s"
-            },
-            {
-              "src": "assets/frames/upload-6ab01872a133d74247c4/frame-02.jpg",
-              "time": "39.6s"
-            },
-            {
-              "src": "assets/frames/upload-6ab01872a133d74247c4/frame-03.jpg",
-              "time": "71.0s"
-            },
-            {
-              "src": "assets/frames/upload-6ab01872a133d74247c4/frame-04.jpg",
-              "time": "102.3s"
-            },
-            {
-              "src": "assets/frames/upload-6ab01872a133d74247c4/frame-05.jpg",
-              "time": "135.3s"
-            }
-          ],
+          "title": "收纳盒·夏凉被收起来整洁又方便",
+          "product": "收纳盒",
+          "customer": "创赢",
+          "chain": "CID",
+          "tag": "换季场景 · 大容量收纳",
+          "spend": 0,
+          "ctr": 1.96,
+          "cvr": 13.16,
+          "cpm": 131.77,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53nybrkaadnaaaq5mwanvbs3qecvxagfka.f0.mp4?dis_k=7cdfb8b8b370e672722e917b355f6838&dis_t=1788419141&m=9f8235f77ce8efc8a77f0b99d55abfc5&sha256=19bdca862f90c640e9bfcc9cad4c3b3530819cf765d5628aae0ed3673f5ee467",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧镜头怼着爆满衣柜，旁白「空间大一袋装下全部衣服」，用满柜与空袋反差抓住换季人群。"
+              "desc": "首帧手持一床蓬松夏凉被站在塞满的衣柜前，字幕「天冷了，夏凉被往哪塞？」。开场话术「天冷了夏凉被什么的都可以用这个收纳盒收起来」，用「被子蓬松占地方」与「柜子已经关不上」的冲突抓住换季整理人群，3秒内抛出「收起来」的解决方案预期，降低划走率。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "拉开柜门棉被衣物塌落一地，传统叠放占空间还返潮，放大换季收纳焦虑。"
+              "desc": "镜头扫过衣柜上层堆成山的被子、柜门被顶得合不拢的细节，旁白「换季被子一收就没地方放，堆着又落灰」。传统做法是直接塞柜顶或装普通袋子，结果蓬松占空间、还容易返潮。此处把「没处放」的焦虑放大到「不处理就乱一整个冬天」，让观众产生必须马上解决的需求。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "衣物塞入袋中手压排气，体积缩半，9丝加厚材质防潮可反复用，给出省空间锚点。"
+              "desc": "商品出场：双手把被子对折塞进收纳盒，盒体方正有支撑、拉链一拉即合，字幕打「大容量·一盒装一床被」。机制上强调盒体定型不塌、可叠放，解决「蓬松占地方」和「堆着落灰」两个痛点，价值锚点是「一个盒子换出一层柜子空间」，让用户直观看到容量与整洁度。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍装三床被子压一压前后对比，袋子立起不塌，证明加厚耐磨可复用。"
+              "desc": "可拍摄步骤：先展示空盒尺寸对比，再实拍塞入被子、拉上拉链、把两个盒子上下叠放进衣柜的全过程，前后对照同一柜子从塞爆到空出一层。证据是柜门能顺利关上、盒子叠放不歪。再补一个场景：把换季衣物也装一盒，强化「不止装被子」的多用途信任。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述一袋装下全部衣服，直播间限时价引导点击下单，承接直播链路。"
+              "desc": "结尾复述核心利益「换季被子收起来，整洁又省空间」，字幕给福利「拍一发多、限时价」，口播「点下方链接，换季前先备上」。行动指令明确指向CID落地页下单，用「换季不整理就乱一冬」的紧迫感推动点击，完成从痛点到转化的承接。"
             }
           },
-          "materialId": "6ab01872a133d74247c4",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "5a0a74080c90bf066e3f",
+          "frameStatus": "pending"
         },
         {
           "rank": 2,
-          "sourceId": "S1R21",
-          "title": "压缩袋·3个特大号加厚抽压两用换季收纳",
+          "sourceId": "S1R2",
+          "title": "压缩袋·免抽气密封轻松收纳省空间",
           "product": "压缩袋",
-          "customer": "义乌市姬皖电子商务有限公司",
+          "customer": "道中道",
           "chain": "CID",
-          "tag": "规格促销 · 特大号加厚",
-          "spend": 81249.53,
-          "ctr": 3.84,
-          "cvr": 10.19,
-          "cpm": 25.95,
-          "duration": "约133s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3xydekaagiuaosbht2nvbzpqeiw7amrka.f0.mp4?dis_k=855b30fa51aa9132ebae7d5523081ce8&dis_t=1794485763&m=2440503622594609b12457a02e2872db&sha256=397364c16a089f3eaf419fbd2f580032fdf743369d9b973fefb43084958d2ee0",
-          "frames": [
-            {
-              "src": "assets/frames/upload-1424d13cfe5ef88f2044/frame-01.jpg",
-              "time": "8.0s"
-            },
-            {
-              "src": "assets/frames/upload-1424d13cfe5ef88f2044/frame-02.jpg",
-              "time": "31.8s"
-            },
-            {
-              "src": "assets/frames/upload-1424d13cfe5ef88f2044/frame-03.jpg",
-              "time": "57.0s"
-            },
-            {
-              "src": "assets/frames/upload-1424d13cfe5ef88f2044/frame-04.jpg",
-              "time": "82.2s"
-            },
-            {
-              "src": "assets/frames/upload-1424d13cfe5ef88f2044/frame-05.jpg",
-              "time": "108.8s"
-            }
-          ],
+          "tag": "换季必备 · 免抽气压缩",
+          "spend": 0,
+          "ctr": 3.53,
+          "cvr": 2.58,
+          "cpm": 18.36,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc37ucb4aaeluadw45gbnvb57ied36qihsa.f0.mp4?dis_k=5bf99631e8811b08eddfd2018285f1ab&dis_t=1790836755&m=164294d8dd90661cfc597cd37c01063a&sha256=0aaaed36786183fdff8bf0f081ed2f1c51dd1bc2557b3bd1d61a5c612924f828",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧摆出3个特大号袋子并标注「3个特大号」，用规格数量直击换季囤货人群。"
+              "desc": "首帧一床厚棉被被塞进透明压缩袋，字幕「换季必备·免抽气」。开场话术「换季就用大容量压缩袋，免抽气密封设计」，用「不用找抽气泵」这个反常识点抓眼球——多数人以为压缩袋必须配泵，这里直接说免抽气，制造认知反差，锁定怕麻烦的换季人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "棉被衣物堆满床铺无处安放，普通袋子一压就破，放大容量与耐用焦虑。"
+              "desc": "镜头给到衣柜里堆得关不上的被子、找不到抽气泵的抽屉乱翻画面，旁白「被子蓬松占半柜，抽气泵还老找不到」。传统压缩袋要接泵、要插电，操作繁琐还容易漏气，用户因此放弃整理。此处把「麻烦」放大成「所以一直没收拾」，让免抽气的需求变得迫切。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "抽压两用设计，塞入衣物后按压排气，加厚袋体不鼓包，突出两用机制。"
+              "desc": "商品出场：双手把被子塞进立体压缩袋，拉链封口后直接用手按压，袋体迅速瘪下去，字幕「免抽气·按压即排」。机制上强调密封条加立体袋型，解决「没泵没法用」和「漏气回弹」两个痛点，价值锚点是「不用工具、徒手就能压」，让用户觉得门槛极低。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍抽气与手压两种方式对比，压缩后整齐码放，证明省空间效果。"
+              "desc": "可拍摄步骤：实拍塞被、封口、按压排气三步，前后对照同一床被子从鼓胀到压扁成薄块，再放进衣柜空出一层。证据是袋体明显变薄、封口无回弹。再补一个场景：把换季衣物也装一袋，强化「大容量」的信任，画面保持透明袋可见衣物，增强真实感。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述3个特大号加厚，限时特惠引导点击，承接CID下单链路。"
+              "desc": "结尾复述「免抽气密封、轻松收纳、节省空间」，字幕给「换季必备·限时价」，口播「点下方链接，换季前先囤上」。行动指令指向CID落地页，用「换季不压就没地方放」的紧迫感推动下单，完成从免抽气卖点到转化的承接。"
             }
           },
-          "materialId": "1424d13cfe5ef88f2044",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "ca514aa9683765c4922d",
+          "frameStatus": "pending"
         },
         {
           "rank": 3,
-          "sourceId": "S1R22",
-          "title": "压缩袋·免抽气马卡龙换季衣物省空间",
-          "product": "压缩袋",
-          "customer": "太力",
-          "chain": "小店",
-          "tag": "场景痛点 · 免抽气",
-          "spend": 78009,
-          "ctr": 2.4,
-          "cvr": 17.45,
-          "cpm": 69.09,
-          "duration": "约283s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53yidc6aagsmantgfxjfvbzqqef7baml2a.f0.mp4?dis_k=8dd2174d27116eb7efa416c01bb76330&dis_t=1794032514&m=83888ce778c6a6b3bfb4a6548908819b&sha256=35cba9a872e6d251cf8fcdcf2959b17c4c398170a665f45a220c9492de934b30",
-          "frames": [
-            {
-              "src": "assets/frames/upload-cff00ea7aba999acea8e/frame-01.jpg",
-              "time": "17.0s"
-            },
-            {
-              "src": "assets/frames/upload-cff00ea7aba999acea8e/frame-02.jpg",
-              "time": "67.9s"
-            },
-            {
-              "src": "assets/frames/upload-cff00ea7aba999acea8e/frame-03.jpg",
-              "time": "121.6s"
-            },
-            {
-              "src": "assets/frames/upload-cff00ea7aba999acea8e/frame-04.jpg",
-              "time": "175.3s"
-            },
-            {
-              "src": "assets/frames/upload-cff00ea7aba999acea8e/frame-05.jpg",
-              "time": "231.9s"
-            }
-          ],
+          "sourceId": "S1R3",
+          "title": "衣架·折叠伸缩晾四件套不捂不透气",
+          "product": "衣架",
+          "customer": "道中道",
+          "chain": "CID",
+          "tag": "晾晒场景 · 折叠伸缩",
+          "spend": 0,
+          "ctr": 3.63,
+          "cvr": 6.85,
+          "cpm": 46.65,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3tea5maabl4aginnkfzvbxgie22mqdvsa.f0.mp4?dis_k=8e0ffcf0b38fc89446a516afc026f93a&dis_t=1790823853&m=a808e3e14a933b24c38804cd9cfdd58f&sha256=cd463a1e5121296b502751862e574ae4e2f23a40dc4eecfa02ecd50c36742b7a",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧衣柜爆满，字幕「换季衣物堆满衣柜」，用真实场景抓住换季整理人群。"
+              "desc": "首帧双手把四件套浴巾摊开挂上折叠衣架，字幕「晾四件套再也不捂着了」。开场话术「折叠伸缩衣架，晾四件套浴巾再也不担心捂着不透气了」，用「普通衣架叠着晾会捂出味」的冲突抓眼球，锁定晒被子晒床品、家里有阳台晾晒需求的人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "棉被衣物塞不下柜门关不上，传统抽气泵费时费力，放大免工具需求。"
+              "desc": "镜头给到普通衣架上四件套叠成一团、中间发潮发闷的细节，旁白「叠着晾，中间永远干不透，还一股味」。传统衣架宽度固定，大件床品只能对折挂，导致不透气、晾不干。此处把「捂味」这个具体不适放大，让用户意识到不是没晾，是晾法不对。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "免抽气设计手压即排气，马卡龙配色袋体立起，突出省空间与颜值。"
+              "desc": "商品出场：双手拉开折叠衣架，架体横向伸缩变宽，把四件套整幅摊开挂上，字幕「折叠伸缩·整幅摊开」。机制上强调可伸缩加宽、多点支撑，解决「大件只能对折」和「中间不透气」两个痛点，价值锚点是「一个衣架晾一整幅床品」，让用户看到省事又干得快。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍手压排气前后体积对比，袋子整齐叠放，证明免工具也能压扁。"
+              "desc": "可拍摄步骤：先展示衣架折叠状态与展开状态对比，再实拍挂上四件套、浴巾，前后对照普通衣架叠挂与伸缩架摊开的差别。证据是床品整幅展开、通风面更大。再补一个场景：挂被子或大浴巾，强化「一件多用」的信任，画面保持阳台自然光增强真实感。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述免抽气省空间，小店限时价引导下单，承接小店链路。"
+              "desc": "结尾复述「折叠伸缩、晾大件不捂不透气」，字幕给「限时价·拍多发」，口播「点下方链接，换季晒被子先备上」。行动指令指向CID落地页，用「被子捂出味还得重洗」的损失感推动下单，完成从晾晒痛点到转化的承接。"
             }
           },
-          "materialId": "cff00ea7aba999acea8e",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "e27605e5debfdd7c17db",
+          "frameStatus": "pending"
         },
         {
           "rank": 4,
-          "sourceId": "S1R23",
-          "title": "压缩袋·出差旅游整柜衣服搬进箱子",
-          "product": "压缩袋",
-          "customer": "太力",
-          "chain": "小店",
-          "tag": "场景反差 · 行李箱收纳",
-          "spend": 67579.95,
-          "ctr": 3.85,
-          "cvr": 9.93,
-          "cpm": 69.04,
-          "duration": "约273s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3omafuaaafmam5ynhk5vbu4yeljzqawsa.f0.mp4?dis_k=06233f120af1bfa091c3dda4b589e4f9&dis_t=1792736079&m=12cb2ce99ef4e30be1c56e2ff7494e35&sha256=8f1e505df6b51a33a4c56fe2762df173f2b37499c945c1923b43f4b6cd75a11a",
-          "frames": [
-            {
-              "src": "assets/frames/upload-1fb0d8f89d67f6d230fa/frame-01.jpg",
-              "time": "16.4s"
-            },
-            {
-              "src": "assets/frames/upload-1fb0d8f89d67f6d230fa/frame-02.jpg",
-              "time": "65.5s"
-            },
-            {
-              "src": "assets/frames/upload-1fb0d8f89d67f6d230fa/frame-03.jpg",
-              "time": "117.3s"
-            },
-            {
-              "src": "assets/frames/upload-1fb0d8f89d67f6d230fa/frame-04.jpg",
-              "time": "169.2s"
-            },
-            {
-              "src": "assets/frames/upload-1fb0d8f89d67f6d230fa/frame-05.jpg",
-              "time": "223.7s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧打开行李箱塞满衣物，旁白「朋友以为我把整个衣柜搬来了」，制造反差。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "出差行李装不下衣服，普通袋子鼓胀占位，放大出行收纳焦虑。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "衣物装入免抽气袋手压排气，扁平整齐码入箱，突出立体省空间。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "实拍装箱前后对比，箱子合盖轻松，证明压缩后容量翻倍。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述整柜衣服进箱子，小店限时价引导下单，承接小店链路。"
-            }
-          },
-          "materialId": "1fb0d8f89d67f6d230fa",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 5,
-          "sourceId": "S1R2",
-          "title": "收纳盒·抽屉式千鸟格大容量折叠拍一发十",
-          "product": "收纳盒",
-          "customer": "膜尔",
-          "chain": "CID",
-          "tag": "福利钩子 · 大容量折叠",
-          "spend": 67239.09,
-          "ctr": 1.23,
-          "cvr": 26.24,
-          "cpm": 87.16,
-          "duration": "约163s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3deb5waade4ak32nzf5ubsgie3mmqhw2a.f0.mp4?dis_k=a7cb8cafff748ca77bd34119e2721414&dis_t=1757560615&m=f2d861937698d2d9fc01eb9d959ed09a&sha256=722f4d706213e9049c36b0182e106cff4c1d445a0d40dd651be1926ef2245dd5",
-          "frames": [
-            {
-              "src": "assets/frames/upload-59b711c50644e7ae5dfa/frame-01.jpg",
-              "time": "9.8s"
-            },
-            {
-              "src": "assets/frames/upload-59b711c50644e7ae5dfa/frame-02.jpg",
-              "time": "39.1s"
-            },
-            {
-              "src": "assets/frames/upload-59b711c50644e7ae5dfa/frame-03.jpg",
-              "time": "70.0s"
-            },
-            {
-              "src": "assets/frames/upload-59b711c50644e7ae5dfa/frame-04.jpg",
-              "time": "100.9s"
-            },
-            {
-              "src": "assets/frames/upload-59b711c50644e7ae5dfa/frame-05.jpg",
-              "time": "133.5s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧抽屉拉出整齐千鸟格收纳盒，字幕「后悔没早买」，用后悔情绪抓眼球。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "抽屉内衣袜子混作一团翻找费劲，普通盒子不可折叠占地方，放大整理焦虑。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "抽屉式分格设计，衣物分类码放，折叠收纳不占空间，突出大容量机制。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "实拍分类前后抽屉对比，拉出即取一目了然，证明分格效果。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述拍一发十福利，限时特惠引导点击，承接CID下单链路。"
-            }
-          },
-          "materialId": "59b711c50644e7ae5dfa",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 6,
-          "sourceId": "S1R3",
-          "title": "金属置物架·乱扔衣服一物多用折叠收纳",
-          "product": "金属置物架",
-          "customer": "道中道",
-          "chain": "CID",
-          "tag": "场景痛点 · 一物多用",
-          "spend": 50518.22,
-          "ctr": 1.16,
-          "cvr": 2.83,
-          "cpm": 14.29,
-          "duration": "约255s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53tic3yaaf2eamtmxtgbvb7gqexsnalpca.f0.mp4?dis_k=de0ab4532de4757c8698afcb93a84fc6&dis_t=1794536826&m=dc28e51530e3fbca5e9e0b6c59e927ba&sha256=03fbec490233541f20de500a8cdaa529d7a98b9ce7f26b01be3d9d04a9793827",
-          "frames": [
-            {
-              "src": "assets/frames/upload-cd54c52857f1841daba7/frame-01.jpg",
-              "time": "15.3s"
-            },
-            {
-              "src": "assets/frames/upload-cd54c52857f1841daba7/frame-02.jpg",
-              "time": "61.2s"
-            },
-            {
-              "src": "assets/frames/upload-cd54c52857f1841daba7/frame-03.jpg",
-              "time": "109.7s"
-            },
-            {
-              "src": "assets/frames/upload-cd54c52857f1841daba7/frame-04.jpg",
-              "time": "158.1s"
-            },
-            {
-              "src": "assets/frames/upload-cd54c52857f1841daba7/frame-05.jpg",
-              "time": "209.2s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧沙发上衣服乱扔成堆，字幕「快把你家乱扔的衣服收纳起来」，直击痛点。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "椅子沙发堆满穿过衣服，衣柜塞不下，传统衣架占地不稳，放大杂乱焦虑。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "金属折叠架展开挂衣，一物多用可移动，突出承重与省地机制。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "实拍衣服挂上架子前后对比，地面清空，证明收纳效果。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述一物多用方便实用，引导点击下单，承接CID链路。"
-            }
-          },
-          "materialId": "cd54c52857f1841daba7",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 7,
           "sourceId": "S1R4",
-          "title": "收纳包·大容量防潮防尘拍一发五29.9元",
+          "title": "收纳包·大容量防潮防尘拍一发五29.9",
           "product": "收纳包",
           "customer": "杭州广麦",
           "chain": "CID",
-          "tag": "福利促销 · 大容量防潮",
-          "spend": 50331.24,
-          "ctr": 4.37,
-          "cvr": 23,
-          "cpm": 101.34,
-          "duration": "约95s",
+          "tag": "福利爆款 · 拍一发五",
+          "spend": 0,
+          "ctr": 2.73,
+          "cvr": 25.33,
+          "cpm": 69.64,
+          "duration": "未提供",
           "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc35iabyaaavyaeej5tsrvbv2qedtvaahca.f0.mp4?dis_k=3a87d98dcfbff06bed7eb895950c512f&dis_t=1790140039&m=245349215deaca61bb440a249a414e6a&sha256=27cf06d62494304f29b4bb11629f24585a72067ac5e8ad59215af9841091de6f",
           "frames": [
             {
@@ -2879,214 +2645,668 @@ window.CREATIVE_DATA = {
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧堆叠多个收纳袋，字幕「全网爆卖大容量收纳袋」，用销量背书抓眼球。"
+              "desc": "首帧一只手拎起塞满衣物的透明收纳袋，字幕「全网爆卖·拍一发五」。开场话术「全网爆卖大容量收纳袋，防潮防尘，省空间，拍一发五才29.9元」，用「爆卖」加「拍一发五」的数量冲击抓眼球，锁定对价格敏感、换季要囤收纳袋的人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "衣物棉被受潮发霉，普通袋子不密封，放大防潮防尘需求。"
+              "desc": "镜头给到衣柜里衣物散乱、被子占满柜子的画面，旁白「换季衣服没处放，柜子塞到关不上」。传统做法是硬塞或买贵价收纳箱，结果要么装不下、要么落灰返潮。此处把「装不下」和「怕潮」两个焦虑叠加，让用户觉得必须用密封袋解决，需求被放大。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "免抽气立体袋塞入衣物手压密封，防潮防尘省空间，突出密封机制。"
+              "desc": "商品出场：双手把衣物塞进收纳袋，拉链封口后袋体变薄，字幕「大容量·防潮防尘·省空间」。机制上强调密封防潮防尘、立体大容量，解决「装不下」和「落灰返潮」两个痛点，价值锚点是「拍一发五才29.9」，让用户算得出单袋成本极低。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍装袋密封前后对比，袋体立起整齐码放，证明大容量。"
+              "desc": "可拍摄步骤：实拍塞衣、封口、压扁三步，前后对照同一堆衣物从散乱到整齐入袋，再放进衣柜空出一层。证据是袋体明显变薄、封口严密。再补一个场景：把被子也装一袋，强化「大容量」信任，画面保持透明袋可见衣物，增强真实感。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述拍一发五才29.9元，限时抢购引导点击，承接CID链路。"
+              "desc": "结尾复述「大容量、防潮防尘、省空间」，字幕给「拍一发五·才29.9元」，口播「点下方链接，换季清仓先囤上」。行动指令指向CID落地页，用「拍一发五错过亏大了」的紧迫感推动下单，完成从福利到转化的承接。"
             }
           },
           "materialId": "64b4fe46261c0c4dd938",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "sourceType": "video",
+          "frameStatus": "ready"
+        },
+        {
+          "rank": 5,
+          "sourceId": "S1R5",
+          "title": "粘钩·衣架连接扣叠挂释放衣柜空间",
+          "product": "粘钩",
+          "customer": "鹤安",
+          "chain": "小店",
+          "tag": "衣柜扩容 · 叠挂省空间",
+          "spend": 0,
+          "ctr": 1.78,
+          "cvr": 20.16,
+          "cpm": 25.52,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3jaahuaaaauahvkl3hnvbwsaepjeaa6sa.f0.mp4?dis_k=9767b4cec9e59f694b4c96f2482e635c&dis_t=1790495106&m=b8fe7e50e22bface960d9e703ee1a289&sha256=205ff6ac727acfa4571d38c03b62fa72fb3b347570af954d00923ba4327c6f7d",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧一排衣架被连接扣串成竖排，字幕「衣柜瞬间多出一半空间」。开场话术「创新衣架设计，轻松叠挂衣物，释放衣柜空间」，用「一件变五件的位置」的视觉反差抓眼球，锁定衣柜塞满、租房小户型人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到衣柜里衣架挤成一排、衣服互相压皱的画面，旁白「衣柜挂满了还关不上门，衣服压得全是褶」。传统做法是横着挂，一件占一个位，空间利用率低。此处把「关不上门」和「压出褶」放大，让用户意识到不是衣服多，是挂法浪费空间。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把连接扣卡在衣架上，再挂上第二件、第三件，衣架竖向串联，字幕「叠挂串联·一件变五件」。机制上强调连接扣可串联叠加、承重稳，解决「横挂占位」和「压皱」两个痛点，价值锚点是「不换衣柜也能扩容」，让用户觉得低成本解决大问题。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示空衣柜挂满一排衣架，再装上连接扣竖向叠挂，前后对照同一柜子从塞满到空出一半。证据是衣架竖排整齐、衣服不压皱。再补一个场景：挂裤子或围巾，强化「搭配更便捷」的信任，画面保持衣柜实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「叠挂串联、释放衣柜空间、搭配更便捷」，字幕给「限时价·多件装」，口播「点下方链接，衣柜不够用的先备上」。行动指令指向小店下单，用「不扩容就得换衣柜」的对比推动下单，完成从空间痛点到转化的承接。"
+            }
+          },
+          "materialId": "f91b5507535181d5a63b",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 6,
+          "sourceId": "S1R6",
+          "title": "空调防尘罩·加厚全包挂机通用防尘",
+          "product": "空调防尘罩",
+          "customer": "昆明底阮商贸有限公司",
+          "chain": "CID",
+          "tag": "防尘场景 · 全包通用",
+          "spend": 0,
+          "ctr": 1.97,
+          "cvr": 8.87,
+          "cpm": 10.96,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b537aawiaabviaaohtybbvbx6aemt4aczca.f0.mp4?dis_k=073000ce605448000691db3b991e94a9&dis_t=1786340182&m=c718a0524f131d72558a720fb6590d1f&sha256=6aaa9ee74a5175cabba0fe6a594b6ad65bae7c2a7b325bf5fb54644da3c1f0b6",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧一只手把防尘罩套上壁挂空调，字幕「空调不用时，别让它吃灰」。开场话术「加厚空调防尘罩，壁挂式通用全包」，用「空调闲置积灰、下次开机吹灰」的冲突抓眼球，锁定换季停用空调、家里有老人小孩的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到空调顶部积灰、出风口发黑的细节，旁白「空调一停用就落灰，下次开机先吹一脸灰」。传统做法是盖块布或不管，结果罩不严、灰照样进。此处把「吹一脸灰」这个具体不适放大，让用户意识到防尘罩不是可有可无。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把全包防尘罩套上空调，弹力边收紧贴合，字幕「加厚·全包·通用挂机」。机制上强调弹力全包、加厚耐用，解决「罩不严」和「易破」两个痛点，价值锚点是「一台罩住，换季不用擦」，让用户觉得省事又卫生。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示空调积灰状态，再实拍套罩、收紧弹力边，前后对照罩上后严丝合缝。证据是边角全包、无缝隙。再补一个场景：不同品牌挂机都能套，强化「通用」的信任，画面保持家居实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「加厚全包、通用挂机、防尘耐用」，字幕给「限时价·拍多发」，口播「点下方链接，换季停用空调先罩上」。行动指令指向CID落地页，用「不罩就得开机前擦半天」的损失感推动下单，完成从防尘痛点到转化的承接。"
+            }
+          },
+          "materialId": "46eb86d439ab6169e063",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 7,
+          "sourceId": "S1R8",
+          "title": "储物箱·科学分层车载家用多功能收纳",
+          "product": "储物箱",
+          "customer": "马鞍山市日日新电子商务有限公司",
+          "chain": "小店",
+          "tag": "分层收纳 · 车载家用",
+          "spend": 0,
+          "ctr": 2.82,
+          "cvr": 7.57,
+          "cpm": 61.57,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53nuabkaaaaaac65fxkjvbu3iecvwqafka.f0.mp4?dis_k=49112db72798a9e1dbb8dfb143df80a7&dis_t=1790392945&m=fd2c7f1f804ab9a72c9d1abea71fa4e8",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧打开后备箱，杂物散落一地，字幕「后备箱乱成仓库？」。开场话术「经典配色收纳箱，精选材质持久耐用，科学分层设计」，用「后备箱乱」与「分层整齐」的冲突抓眼球，锁定有车一族、经常采购或自驾出行的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到后备箱里矿泉水、工具、杂物混在一起的画面，旁白「东西一多就滚来滚去，找半天找不到」。传统做法是随便堆或装塑料袋，结果一刹车就散、还容易压坏。此处把「滚来滚去」和「找不到」放大，让用户觉得必须用分层箱解决。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把物品按层放进储物箱，上下分层、盖子一扣，字幕「科学分层·持久耐用」。机制上强调分层隔断加厚箱体，解决「混在一起」和「压坏」两个痛点，价值锚点是「一箱装完、打开就找到」，让用户看到秩序感。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示乱堆状态，再实拍分层装箱、扣盖、放进后备箱，前后对照从散乱到整齐。证据是箱子稳固不晃、分层清晰。再补一个场景：放家里衣柜或床底，强化「车载家用多功能」的信任，画面保持实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「科学分层、持久耐用、车载家用都能用」，字幕给「限时价·大小号可选」，口播「点下方链接，后备箱先整理起来」。行动指令指向小店下单，用「一刹车就散」的痛点推动下单，完成从收纳痛点到转化的承接。"
+            }
+          },
+          "materialId": "67bcddb9f28473a481b7",
+          "frameStatus": "pending"
         },
         {
           "rank": 8,
-          "sourceId": "S1R5",
-          "title": "内衣收纳袋·家用免抽气真空收纳袋",
-          "product": "内衣收纳袋",
-          "customer": "海口风霸清商贸有限公司",
+          "sourceId": "S1R9",
+          "title": "裤架·折叠伸缩多层防滑衣柜收纳",
+          "product": "裤架",
+          "customer": "膜尔",
           "chain": "CID",
-          "tag": "爆款热卖 · 免抽气",
-          "spend": 47325.02,
-          "ctr": 1.4,
-          "cvr": 15.75,
-          "cpm": 86.66,
-          "duration": "约211s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53iqasuaab3eadxshv7vvbwraefjcacksa.f0.mp4?dis_k=e754771cce844f9c226d90cd6c89b1ea&dis_t=1794380340&m=0301346cd771b3331ed50ec35d9a7d12&sha256=21a9271b57b45d66f72ec37c5efc515b5d02f10f7220b46fe776bff99a1a98bc",
-          "frames": [
-            {
-              "src": "assets/frames/upload-1620bed5c5b594c1a5fa/frame-01.jpg",
-              "time": "12.6s"
-            },
-            {
-              "src": "assets/frames/upload-1620bed5c5b594c1a5fa/frame-02.jpg",
-              "time": "50.5s"
-            },
-            {
-              "src": "assets/frames/upload-1620bed5c5b594c1a5fa/frame-03.jpg",
-              "time": "90.6s"
-            },
-            {
-              "src": "assets/frames/upload-1620bed5c5b594c1a5fa/frame-04.jpg",
-              "time": "130.6s"
-            },
-            {
-              "src": "assets/frames/upload-1620bed5c5b594c1a5fa/frame-05.jpg",
-              "time": "172.7s"
-            }
-          ],
+          "tag": "衣柜收纳 · 多层防滑",
+          "spend": 0,
+          "ctr": 1.31,
+          "cvr": 22.24,
+          "cpm": 77.09,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b534ybe4aacnuaee54h45vbrzqej3taetsa.f0.mp4?dis_k=bdca9f442362ec1bcc3851abd0357830&dis_t=1787104438&m=5283fcbaa47a7d235d429c42bf10c4da&sha256=88a84c3b716984ccdcf66ae37ca38765930e15a5cdd10f91cb6aeab69533730e",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧内衣袜子散乱抽屉，字幕「爆款热卖中」，用热卖标签吸引整理人群。"
+              "desc": "首帧双手把五条裤子一次挂上折叠裤架，字幕「五条裤子只占一个位」。开场话术「折叠裤架伸缩多功能多层裤子衣架，防滑架」，用「五条变一个位」的数量反差抓眼球，锁定裤子多、衣柜挂不下的上班族和家庭人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "内衣混放翻找费劲，普通袋子不密封易返潮，放大分类与防潮焦虑。"
+              "desc": "镜头给到衣柜里裤子横七竖八、抽一条带倒一片的画面，旁白「裤子挂不下，抽一条倒一片，还全是褶」。传统裤架一条占一个位，空间利用率低还易滑落。此处把「抽一条倒一片」的狼狈放大，让用户觉得必须换裤架。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "免抽气袋分装内衣手压排气，密封防潮，突出分类收纳机制。"
+              "desc": "商品出场：双手拉开折叠裤架，多层横杆展开，把裤子逐条挂上，字幕「折叠伸缩·多层防滑」。机制上强调多层横杆加防滑设计，解决「占位」和「滑落」两个痛点，价值锚点是「一个架挂五条」，让用户算得出空间省多少。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍分装前后抽屉对比，袋体扁平整齐，证明省空间。"
+              "desc": "可拍摄步骤：先展示普通裤架挂满一排，再换折叠裤架多层挂，前后对照同一柜子从塞满到空出一半。证据是裤子整齐不滑落、抽一条不倒。再补一个场景：挂围巾或领带，强化「多功能」的信任，画面保持衣柜实景增强代入感。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述免抽气家用收纳，引导点击下单，承接CID链路。"
+              "desc": "结尾复述「折叠伸缩、多层防滑、衣柜收纳」，字幕给「2个装·限时价」，口播「点下方链接，衣柜不够用的先换上」。行动指令指向CID落地页，用「抽一条倒一片」的痛点推动下单，完成从收纳痛点到转化的承接。"
             }
           },
-          "materialId": "1620bed5c5b594c1a5fa",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "40c48dafde11536067b2",
+          "frameStatus": "pending"
         },
         {
           "rank": 9,
-          "sourceId": "S1R6",
-          "title": "空调防尘罩·轻松套上不挑机型来年洁净",
-          "product": "空调防尘罩",
-          "customer": "义乌市被野电子商务商行(个体工商户)",
-          "chain": "小店",
-          "tag": "季节节点 · 通用防尘",
-          "spend": 40164.3,
-          "ctr": 1.31,
-          "cvr": 28.22,
-          "cpm": 29.58,
-          "duration": "约106s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53qeabwaaawqaml7g6tbvbvaiedoaqag2a.f0.mp4?dis_k=41c74b04694bef0bca2b9ba895660c91&dis_t=1793009705&m=6e191b6fd1004fa926182a39683d4743&sha256=480bc1bbf39791459b017b1c86e0c06398d22b39de1337ea89216b676ec77849",
-          "frames": [
-            {
-              "src": "assets/frames/upload-bfbd2b09195f23b94a62/frame-01.jpg",
-              "time": "6.4s"
-            },
-            {
-              "src": "assets/frames/upload-bfbd2b09195f23b94a62/frame-02.jpg",
-              "time": "25.5s"
-            },
-            {
-              "src": "assets/frames/upload-bfbd2b09195f23b94a62/frame-03.jpg",
-              "time": "45.7s"
-            },
-            {
-              "src": "assets/frames/upload-bfbd2b09195f23b94a62/frame-04.jpg",
-              "time": "65.9s"
-            },
-            {
-              "src": "assets/frames/upload-bfbd2b09195f23b94a62/frame-05.jpg",
-              "time": "87.2s"
-            }
-          ],
+          "sourceId": "S1R10",
+          "title": "皮革收纳凳·能坐还能收纳换季衣服",
+          "product": "皮革收纳凳",
+          "customer": "奇麟",
+          "chain": "CID",
+          "tag": "一物两用 · 坐墩收纳",
+          "spend": 0,
+          "ctr": 2.43,
+          "cvr": 9.31,
+          "cpm": 227.59,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53meahgaaakqab23575zvbuyieonqqa42a.f0.mp4?dis_k=7b561c893388cc7cb038088c0eecb9c2&dis_t=1790966031&m=4297ab77d71b54ab8e6e5e2ecf7d80c9&sha256=28c5ed716687ed2193e77c81a4de54b083b2aa00963c4be53f692325522424c5",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧挂机空调积灰，字幕「秋季空调防尘好选择」，绑定换季节点抓人群。"
+              "desc": "首帧客厅地面鞋子杂物堆一地，字幕「乱糟糟？能坐还能收」。开场话术「鞋子杂物堆一地，看着乱糟糟？收纳坐墩，能坐还能收纳换季衣服」，用「乱」与「一墩两用」的冲突抓眼球，锁定客厅小、换鞋没凳、换季没处放的人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "空调停用后落灰难清理，来年开机吹灰，传统罩子不贴合，放大防尘焦虑。"
+              "desc": "镜头给到门口鞋子散落、换季衣物堆在沙发上的画面，旁白「换鞋没地方坐，衣服堆着没处放，客厅越住越乱」。传统做法是买凳子又买收纳箱，占地方还花钱。此处把「乱」和「没处坐」两个痛点叠加，让用户觉得一物两用才是解法。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "弹力罩轻松套上不挑机型，全包贴合，突出通用与省心机制。"
+              "desc": "商品出场：双手掀开坐墩盖子，把换季衣服塞进去，再盖上坐上去，字幕「能坐·能收纳·免洗防水」。机制上强调皮革免洗防水加内部大容量，解决「没处坐」和「没处放」两个痛点，价值锚点是「一个墩顶两件家具」，让用户觉得省空间又省钱。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍套罩前后对比，罩体服帖不滑落，证明通用贴合。"
+              "desc": "可拍摄步骤：先展示空墩，再实拍塞入衣物被子、盖上、坐上去承重，前后对照客厅从杂乱到整洁。证据是坐上去不塌、内部装得满。再补一个场景：当换鞋凳用，强化「客厅卧室都能放」的信任，画面保持家居实景增强代入感。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述来年依旧洁净如新，小店限时价引导下单，承接小店链路。"
+              "desc": "结尾复述「能坐还能收纳、免洗防水、换季衣服往里塞」，字幕给「限时价·多色可选」，口播「点下方链接，客厅乱先备一个」。行动指令指向CID落地页，用「一物两用省空间」的价值推动下单，完成从痛点到转化的承接。"
             }
           },
-          "materialId": "bfbd2b09195f23b94a62",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "248e205067308296f33c",
+          "frameStatus": "pending"
         },
         {
           "rank": 10,
-          "sourceId": "S1R7",
-          "title": "衣帽架·橡胶木可移动收纳整洁上档次",
-          "product": "衣帽架",
+          "sourceId": "S1R11",
+          "title": "金属置物架·分层分类大容量可抽拉",
+          "product": "金属置物架",
           "customer": "奇麟",
           "chain": "CID",
-          "tag": "对比升级 · 实木可移动",
-          "spend": 36284.43,
-          "ctr": 1.56,
-          "cvr": 7.43,
-          "cpm": 198.01,
-          "duration": "约111s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53fmcw2aaf6eacpkhj4rvb6kyenuvqk3ka.f0.mp4?dis_k=d8ba7cfe4cb4e8e232692335f25ecff4&dis_t=1793870580&m=b9e2c0ec7b0a6d835424fde622c81d8a&sha256=d766abd636a27da70ef7583dec8f546dc5de54cf9a7379497019a844ff451aba",
-          "frames": [
-            {
-              "src": "assets/frames/upload-422b3fa63aaf5a180ce7/frame-01.jpg",
-              "time": "6.6s"
-            },
-            {
-              "src": "assets/frames/upload-422b3fa63aaf5a180ce7/frame-02.jpg",
-              "time": "26.6s"
-            },
-            {
-              "src": "assets/frames/upload-422b3fa63aaf5a180ce7/frame-03.jpg",
-              "time": "47.6s"
-            },
-            {
-              "src": "assets/frames/upload-422b3fa63aaf5a180ce7/frame-04.jpg",
-              "time": "68.6s"
-            },
-            {
-              "src": "assets/frames/upload-422b3fa63aaf5a180ce7/frame-05.jpg",
-              "time": "90.8s"
-            }
-          ],
+          "tag": "分层收纳 · 可抽拉大容量",
+          "spend": 0,
+          "ctr": 2.6,
+          "cvr": 8.18,
+          "cpm": 282.13,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3eeaaqaaanyak2rwajzvbuiiebaqqacca.f0.mp4?dis_k=0142693d916af17747fd18372e6d85f0&dis_t=1791010266&m=c3c61b0f3c9a27af21117fb2cfde3e54&sha256=884637b4db9c534606f92006b9e0f43f8e3689f7d784774464ee340b8b0217a0",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧普通衣架摇晃倾倒，字幕「普通衣架廉价不稳」，用对比制造冲突。"
+              "desc": "首帧双手拉开置物架抽屉，里面分类码满物品，字幕「大容量还能抽拉」。开场话术「这款置物架分层分类收纳，顶部也可放置物品，大容量还可抽拉」，用「抽拉」这个动作反差抓眼球，锁定厨房、阳台、储物间杂物多的人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "塑料衣架挂满衣服变形倒塌，玄关杂乱，放大不稳与廉价焦虑。"
+              "desc": "镜头给到角落堆满瓶罐杂物、找东西要翻半天的画面，旁白「东西堆一角，找一样翻半天，越翻越乱」。传统做法是堆地上或买固定柜，结果拿取不便、还占地方。此处把「翻半天」的烦躁放大，让用户觉得必须用可抽拉分层架。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "橡胶木衣帽架出场，可移动承重稳，突出高端耐看与收纳机制。"
+              "desc": "商品出场：双手把瓶罐分层摆上置物架，顶部也放物品，再拉开抽屉取物，字幕「分层分类·顶部可用·可抽拉」。机制上强调多层分层加抽拉结构，解决「翻找」和「占地方」两个痛点，价值锚点是「一架子顶一个柜」，让用户看到容量与便利。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍挂满衣物推拉移动，架体不晃，证明稳固与可移动。"
+              "desc": "可拍摄步骤：先展示杂物堆角落，再实拍分层摆放、顶部利用、抽拉取物，前后对照从杂乱到整齐。证据是抽拉顺滑、分层清晰。再补一个场景：放厨房或阳台，强化「多场景适用」的信任，画面保持实景增强代入感。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述收纳整洁上档次，引导点击下单，承接CID链路。"
+              "desc": "结尾复述「分层分类、大容量可抽拉、顶部也能放」，字幕给「限时价·多规格」，口播「点下方链接，角落乱先摆上」。行动指令指向CID落地页，用「找东西翻半天」的痛点推动下单，完成从收纳痛点到转化的承接。"
             }
           },
-          "materialId": "422b3fa63aaf5a180ce7",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "b19c335011ef639cbb4c",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 11,
+          "sourceId": "S1R13",
+          "title": "床品配件·卡扣固定床单不滑动可循环",
+          "product": "床品配件",
+          "customer": "饶平县建饶镇美美电子商务商行(个体工商户)",
+          "chain": "小店",
+          "tag": "床品固定 · 防滑可循环",
+          "spend": 0,
+          "ctr": 0.99,
+          "cvr": 24.4,
+          "cpm": 15.05,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b535qa54aabyyai6oau4zvbx3ae33wadxsa.f0.mp4?dis_k=dbf9fd742138ea9b05c2546f1d397f5d&dis_t=1790496676&m=92e8c4ac831554af9190dba8f58f058a&sha256=0c9187764551729182175b37fd425f480cdd07d3f46f4ea5f52e0bdb85985716",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧一只手把床单从床垫上扯起，字幕「床单又跑了？」。开场话术「告别床单滑动困扰，卡扣轻松固定，清洗便捷可循环使用」，用「一觉醒来床单皱成一团」的冲突抓眼球，锁定宿舍、有小孩、睡觉爱翻身的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到床单滑到一边、露出床垫的画面，旁白「睡一觉床单就跑到一边，天天铺天天乱」。传统做法是塞床垫下或不管，结果一翻身又滑、还硌人。此处把「天天铺天天乱」的烦躁放大，让用户觉得必须用固定器。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把卡扣夹在床单和床垫边，一按即固定，字幕「卡扣固定·可循环使用」。机制上强调无针卡扣夹紧、可拆洗循环用，解决「一翻身就滑」和「硌人」两个痛点，价值锚点是「一次固定整晚不乱」，让用户觉得省事又安全。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示床单滑落状态，再实拍夹上卡扣、拉扯床单不滑，前后对照从皱乱到平整。证据是拉扯不脱、卡扣不硌。再补一个场景：换洗时拆下再装，强化「清洗便捷可循环」的信任，画面保持卧室实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「卡扣固定、床单不滑、可循环使用」，字幕给「限时价·多件装」，口播「点下方链接，宿舍家里都先备上」。行动指令指向小店下单，用「天天铺床单」的烦躁推动下单，完成从痛点到转化的承接。"
+            }
+          },
+          "materialId": "6b742795307b28cd9112",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 12,
+          "sourceId": "S1R14",
+          "title": "鞋袋·懒人洗鞋袋机洗防变形",
+          "product": "鞋袋",
+          "customer": "厦门海沧吉希津电子商务商行(个体工商户)",
+          "chain": "CID",
+          "tag": "懒人洗护 · 机洗防变形",
+          "spend": 0,
+          "ctr": 1.3,
+          "cvr": 16.51,
+          "cpm": 833.16,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc364cz4aaf2eaeqevrrnvb75yet33qlhsa.f0.mp4?dis_k=ded3778b6255b98e4d25455c3f729ddf&dis_t=1790236367&m=3906c5255e5c0adeba668a2f9594f9a1&sha256=6d47e63ecae59db33bfcce308312c97511902ab6016ac43985d99d913508f1ab",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧双手把脏鞋塞进洗鞋袋再丢进洗衣机，字幕「洗鞋根本用不到手」。开场话术「洗鞋子的懒人神器，根本用不到手」，用「不用手刷」的反常识抓眼球，锁定怕手洗、鞋子多、宿舍和上班族人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到水盆里泡着脏鞋、刷子刷到一半的画面，旁白「手刷又累又刷不干净，还怕把鞋刷变形」。传统做法是手刷或直接机洗，结果费时又伤鞋。此处把「累」和「怕变形」两个痛点放大，让用户觉得必须用洗鞋袋。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把鞋装进洗鞋袋、拉链封口，丢进洗衣机，字幕「机洗护鞋·防变形」。机制上强调袋体包裹缓冲、防变形，解决「手刷累」和「机洗伤鞋」两个痛点，价值锚点是「丢进去就干净」，让用户觉得省事又护鞋。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示脏鞋，再实拍装袋、封口、机洗，前后对照洗后鞋面干净不变形。证据是鞋型保持、无磨损。再补一个场景：洗运动鞋或帆布鞋，强化「懒人神器」的信任，画面保持洗衣机实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「懒人洗鞋、机洗防变形、不用手刷」，字幕给「限时价·多件装」，口播「点下方链接，洗鞋先备上」。行动指令指向CID落地页，用「手刷又累又伤鞋」的痛点推动下单，完成从洗护痛点到转化的承接。"
+            }
+          },
+          "materialId": "aaaf95ce80e76c63e905",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 13,
+          "sourceId": "S1R17",
+          "title": "竹置物架·三层转角稳固圆角安全",
+          "product": "竹置物架",
+          "customer": "义乌畲艾电子商务商行(个体工商户)",
+          "chain": "小店",
+          "tag": "桌面收纳 · 三层稳固",
+          "spend": 0,
+          "ctr": 4.43,
+          "cvr": 22.19,
+          "cpm": 44.26,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3xmdmmaag5eabef6hzzvb3oyey25qnrsa.f0.mp4?dis_k=198d6891bea93a177ec5cf41a3e9bd81&dis_t=1791087708",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧双手把茶具、书本摆上三层转角置物架，字幕「桌面乱？三层收干净」。开场话术「优质实木精工打造，三层结构稳固可靠，圆角设计安全贴心」，用「桌面乱」与「三层整齐」的冲突抓眼球，锁定办公桌、茶台、厨房台面杂物多的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到桌面堆满茶具书本、边角磕碰的画面，旁白「东西堆一桌，找起来乱，还怕磕到孩子」。传统做法是平铺或买塑料架，结果不稳、边角尖。此处把「乱」和「怕磕碰」两个痛点叠加，让用户觉得必须换稳固圆角架。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把茶具书本分层摆上三层架，转角贴合桌面，字幕「三层稳固·圆角安全」。机制上强调实木三层结构加圆角打磨，解决「不稳」和「磕碰」两个痛点，价值锚点是「一架子收完桌面」，让用户看到秩序与安全。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示桌面杂乱，再实拍分层摆放、转角利用，前后对照从堆满到整齐。证据是架子稳固不晃、圆角不硌手。再补一个场景：放厨房或书架，强化「多场景适用」的信任，画面保持实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「三层稳固、圆角安全、桌面转角都能放」，字幕给「限时价·多规格」，口播「点下方链接，桌面乱先摆上」。行动指令指向小店下单，用「桌面堆满找不着」的痛点推动下单，完成从收纳痛点到转化的承接。"
+            }
+          },
+          "materialId": "8f3da74806fc6b5494b7",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 14,
+          "sourceId": "S1R18",
+          "title": "金属衣架·吊带内衣多功能旋转挂架",
+          "product": "金属衣架",
+          "customer": "义乌市比格熊家居用品有限公司",
+          "chain": "小店",
+          "tag": "衣柜收纳 · 旋转多功能",
+          "spend": 0,
+          "ctr": 1.99,
+          "cvr": 29.7,
+          "cpm": 66.7,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3vqb44aad7ualcoou4burtlaez2wahtsa.f0.mp4?dis_k=96fe5d3961dd1da2dc41da82867ffbab&dis_t=1775730553&m=ff11b462342f32680e42af70b86d26bd&sha256=d82e2656868c1a127efe4592fa04c9bd14a6151793b1c0064431c8907c9f7fe0",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧双手把一排吊带挂上旋转挂架，字幕「吊带再也不打结」。开场话术「吊带衣架内衣挂钩多功能挂架背心收纳神器，旋转挂衣」，用「吊带缠成一团」的冲突抓眼球，锁定女生衣柜、宿舍人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到抽屉里吊带内衣缠成一团、找一件扯一片的画面，旁白「吊带一放就缠，找一件扯一片，还压变形」。传统做法是叠放或挂普通衣架，结果打结、滑落。此处把「缠成一团」的烦躁放大，让用户觉得必须用专用挂架。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把吊带逐条挂上多钩挂架，旋转取用，字幕「多钩挂·可旋转·不滑落」。机制上强调多钩分区加旋转结构，解决「打结」和「滑落」两个痛点，价值锚点是「一挂收完所有吊带」，让用户看到整齐与顺手。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示抽屉缠乱状态，再实拍逐条挂上、旋转取用，前后对照从缠乱到整齐。证据是吊带不滑落、取用不扯。再补一个场景：挂围巾或背心，强化「多功能」的信任，画面保持衣柜实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「多钩挂、可旋转、吊带内衣不打结」，字幕给「限时价·多件装」，口播「点下方链接，衣柜先备上」。行动指令指向小店下单，用「找一件扯一片」的痛点推动下单，完成从收纳痛点到转化的承接。"
+            }
+          },
+          "materialId": "9f03f8f1006ffe475191",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 15,
+          "sourceId": "S1R19",
+          "title": "内衣收纳袋·三合一便携旅行分类整理",
+          "product": "内衣收纳袋",
+          "customer": "义乌市槿飞电子商务商行(个体工商户)",
+          "chain": "小店",
+          "tag": "出行收纳 · 三合一便携",
+          "spend": 0,
+          "ctr": 1.15,
+          "cvr": 19.07,
+          "cpm": 22.37,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc32iayqaabnqabnoixhnvbxuqerdjadcca.f0.mp4?dis_k=0ca4cfe4e54c1839438de483f7a58016&dis_t=1788922438&m=03dabbc2a827cf8871fd732142dd2d62&sha256=f689a5dbc697ba8acd4f0162d84bbbd0bfbca7b151a755cea071503e1490c2f1",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧打开行李箱，内衣袜子混成一团，字幕「行李箱乱成团？」。开场话术「告别凌乱行李箱，专属内衣收纳包让贴身衣物井然有序」，用「翻箱找内衣」的尴尬冲突抓眼球，锁定出差旅行、宿舍人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到行李箱里内衣袜子混在衣服堆里、翻找时被同伴看到的画面，旁白「贴身衣物混着放，翻箱找还尴尬，压得变形」。传统做法是随便塞，结果乱、不卫生、还变形。此处把「尴尬」和「变形」放大，让用户觉得必须用专属收纳袋。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把内衣、内裤、袜子分格放进三合一收纳袋，拉链一拉，字幕「三合一·分区·防变形」。机制上强调三区分隔加防变形结构，解决「混放」和「压变形」两个痛点，价值锚点是「一袋收完贴身衣物」，让用户看到整洁与体面。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示行李箱混乱状态，再实拍分格装入、拉链封口、放进箱子，前后对照从乱到整齐。证据是分区清晰、内衣不变形。再补一个场景：出差随身带，强化「便携」的信任，画面保持行李箱实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「三合一、分区收纳、防变形便携」，字幕给「限时价·多件装」，口播「点下方链接，出差旅行先备上」。行动指令指向小店下单，用「翻箱尴尬」的痛点推动下单，完成从出行痛点到转化的承接。"
+            }
+          },
+          "materialId": "08ea45f306d58c93db10",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 16,
+          "sourceId": "S1R21",
+          "title": "桌布·软玻璃透明桌垫防水防油防烫",
+          "product": "桌布",
+          "customer": "义乌市虞粤电子商务商行(个体工商户)",
+          "chain": "小店",
+          "tag": "餐桌保护 · 免洗防水防油",
+          "spend": 0,
+          "ctr": 2.45,
+          "cvr": 7.29,
+          "cpm": 52.32,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b534ubikaaciealip3fjvvbrzieqxsqfbka.f0.mp4?dis_k=32efac310e6e5da422f6b6353b781295&dis_t=1785148016&m=c99550103e0b18128a35252939b0e8d9&sha256=212ad6b2f59f524c8f399b3620627db9594889506f64b91d582dd13414d30a68",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧把酱油倒在透明桌垫上，一擦即净，字幕「防水防油还防烫」。开场话术「这款软玻璃桌垫，透明磨砂，软硬适中，防水防油还能防烫」，用「酱油倒桌上」的冲击画面抓眼球，锁定有餐桌、茶几、怕烫坏桌面的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到餐桌被烫出白印、油渍渗进木纹的画面，旁白「吃饭烫出印、油渗进桌缝，擦都擦不掉」。传统做法是铺布或不管，结果布易脏、桌面受损。此处把「擦不掉」的损失放大，让用户觉得必须用防水防油桌垫。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把软玻璃桌垫铺上餐桌，透明磨砂贴合，字幕「防水防油防烫·免洗」。机制上强调PVC材质防水防油防烫、透明不遮桌面，解决「烫印」和「渗油」两个痛点，价值锚点是「一铺护住整张桌」，让用户觉得省心。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示桌面烫印油渍，再实拍铺上桌垫、倒水倒油一擦即净，前后对照桌面完好。证据是水油不渗、擦拭干净。再补一个场景：茶几或书桌也能铺，强化「多场景」的信任，画面保持餐厅实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「防水防油防烫、透明免洗、护桌面」，字幕给「可定制·限时价」，口播「点下方链接，餐桌先铺上」。行动指令指向小店下单，用「烫出印擦不掉」的损失感推动下单，完成从护桌痛点到转化的承接。"
+            }
+          },
+          "materialId": "13ab4c1557de8681340c",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 17,
+          "sourceId": "S1R22",
+          "title": "塑料家用收纳手推车·双层可移动书本收纳",
+          "product": "塑料家用收纳手推车",
+          "customer": "优勤",
+          "chain": "小店",
+          "tag": "可移动收纳 · 双层小推车",
+          "spend": 0,
+          "ctr": 1.83,
+          "cvr": 12.94,
+          "cpm": 35.57,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b536qal2aaasmaokegcvburv5aexx2abpka.f0.mp4?dis_k=8f847ed1090e40d9c5143324ea5ad76d&dis_t=1774344298&m=22d3a749916cb839320946c4a2ce606a",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧双手推着双层小推车从桌下滑出，装满书本文具，字幕「桌下也能收」。开场话术「双层小推车置物架，轻松收纳文具书本，让空间整洁取用更方便」，用「桌下空间被浪费」的冲突抓眼球，锁定学生、办公桌乱、家里有娃的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到桌下堆满书包书本、找东西要蹲下翻的画面，旁白「桌下堆成山，找本书要蹲半天，越翻越乱」。传统做法是堆地上或买固定柜，结果拿取不便、还占地方。此处把「蹲半天」的烦躁放大，让用户觉得必须用可移动小推车。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把书本文具分层放上小推车，推到桌下，字幕「双层·可移动·取用方便」。机制上强调双层分层加滑轮移动，解决「蹲下翻找」和「占地方」两个痛点，价值锚点是「一推就到手边」，让用户看到便利。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示桌下杂乱，再实拍分层摆放、推入桌下、拉出取物，前后对照从乱到整齐。证据是推拉顺滑、分层清晰。再补一个场景：放厨房或客厅，强化「多场景」的信任，画面保持家居实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「双层可移动、书本文具都能收、取用方便」，字幕给「限时价·多规格」，口播「点下方链接，桌下先整理起来」。行动指令指向小店下单，用「蹲半天找书」的痛点推动下单，完成从收纳痛点到转化的承接。"
+            }
+          },
+          "materialId": "ae8dedc94c18f7905dc9",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 18,
+          "sourceId": "S1R23",
+          "title": "矮凳·防猫抓油蜡皮坐墩收纳二合一",
+          "product": "矮凳",
+          "customer": "周口市淮阳区宥昌百货店(个体工商户)",
+          "chain": "直播",
+          "tag": "一物两用 · 防猫抓收纳凳",
+          "spend": 0,
+          "ctr": 3.94,
+          "cvr": 7.24,
+          "cpm": 66.21,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3wqcu4aafmmajtwncznvb7naej22aktsa.f0.mp4?dis_k=5e706f9fd9a97eb1ada353d915e6817d&dis_t=1789384666&m=94458fab6c12c44df7b41e97cbb0a904",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧一只手掀开坐墩盖子，里面塞满衣物被子，字幕「能坐还能收，猫还抓不烂」。开场话术「家用客厅收纳皮墩墩坐墩二合一，衣物被子复古创意收纳袋」，用「一墩两用」加「防猫抓」的冲突抓眼球，锁定养猫家庭、客厅小、换季没处放的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到沙发堆满换季衣物、猫抓坏布艺凳的画面，旁白「衣服堆沙发，凳子还被猫抓烂，客厅越住越乱」。传统做法是买凳子又买收纳箱，结果占地方还怕猫抓。此处把「乱」和「猫抓」两个痛点叠加，让用户觉得一物两用才划算。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手掀盖塞入衣物被子，再盖上坐上去，字幕「二合一·防猫抓·油蜡皮」。机制上强调油蜡皮防猫抓加内部大容量，解决「没处放」和「怕抓坏」两个痛点，价值锚点是「一个墩顶两件家具」，让用户觉得省空间又耐用。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示沙发堆衣、凳子被抓，再实拍塞入衣物、盖上、坐上去，前后对照客厅从乱到整洁。证据是坐上去不塌、皮面耐抓。再补一个场景：当换鞋凳用，强化「客厅卧室都能放」的信任，画面保持家居实景增强代入感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「能坐能收、防猫抓、换季衣物往里塞」，字幕给「直播限时价·多色可选」，口播「点下方链接，客厅乱先备一个」。行动指令指向直播间下单，用「一物两用省空间」的价值推动下单，完成从痛点到转化的承接。"
+            }
+          },
+          "materialId": "f6834f46e0aab2e1bebd",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 19,
+          "sourceId": "S1R24",
+          "title": "压缩袋·免抽气让柜子干净整洁",
+          "product": "压缩袋",
+          "customer": "道中道",
+          "chain": "CID",
+          "tag": "换季收纳 · 免抽气压缩",
+          "spend": 0,
+          "ctr": 1.2,
+          "cvr": 13.27,
+          "cpm": 33.81,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53tqafkaaaqeabnw5gxrvbvhaekwoaavka.f0.mp4?dis_k=5dcdf9ea29c90bf1fd8cadd15c117c84&dis_t=1789281076&m=5b6f4fdc76ed33853bf38661fa759082&sha256=1d920634e9094de0418564520e2e6fa5effb0af681a76bcb862a9dab137fb0c3",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧打开衣柜，衣物被子塞到关不上，字幕「想要柜子干净整洁」。开场话术「想要家里柜子干净整洁，免抽气压缩袋真的太好用了」，用「柜子关不上」与「干净整洁」的冲突抓眼球，锁定换季整理、衣柜爆满的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到衣柜里被子蓬松占半柜、衣物散乱的画面，旁白「换季被子一放就满，柜门都合不拢」。传统做法是硬塞或买抽气泵，结果占地方还麻烦。此处把「合不拢」的窘迫放大，让用户觉得必须用免抽气压缩袋。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把被子塞进压缩袋，拉链封口后按压排气，袋体迅速变薄，字幕「免抽气·按压即排·省空间」。机制上强调免抽气密封加立体袋型，解决「占地方」和「没泵麻烦」两个痛点，价值锚点是「一袋换出一层柜」，让用户看到空间。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示柜子塞满，再实拍装袋、封口、按压排气、放进衣柜，前后对照从关不上到空出一层。证据是袋体明显变薄、柜门能关上。再补一个场景：装换季衣物，强化「大容量」的信任，画面保持透明袋可见衣物增强真实感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「免抽气、按压即排、柜子干净整洁」，字幕给「限时价·拍多发」，口播「点下方链接，换季前先囤上」。行动指令指向CID落地页，用「柜子关不上」的痛点推动下单，完成从收纳痛点到转化的承接。"
+            }
+          },
+          "materialId": "f8fc4a8f2bb8d9a64fb2",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 20,
+          "sourceId": "S1R25",
+          "title": "压缩袋·免抽气3秒速排防潮防霉",
+          "product": "压缩袋",
+          "customer": "海大2",
+          "chain": "直播",
+          "tag": "换季收纳 · 3秒速排",
+          "spend": 0,
+          "ctr": 2.42,
+          "cvr": 13.59,
+          "cpm": 80.42,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53cydf6aags4abss55w5vbyfqel4lamx2a.f0.mp4?dis_k=5d231ea70538b6e176d2443300272601&dis_t=1790658180&m=85cc77f46e580cd5b5c52221d2280eca",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧双手按压压缩袋，袋体3秒瘪下去，字幕「免抽气3秒速排」。开场话术「用压缩收纳袋，告别凌乱，防潮防霉更省空间」，用「3秒」的时间反差抓眼球，锁定怕麻烦、换季要快速整理的人群。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "镜头给到衣柜凌乱、被子返潮有味的画面，旁白「换季一乱就返潮，被子放柜里一股霉味」。传统做法是抽气泵加普通袋，结果慢、还防不住潮。此处把「霉味」这个具体不适放大，让用户觉得必须用防潮防霉压缩袋。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "商品出场：双手把被子塞进立体压缩袋，封口后按压，袋体迅速变薄，字幕「免抽气·3秒速排·防潮防霉」。机制上强调立体加厚加密封防潮，解决「慢」和「返潮」两个痛点，价值锚点是「3秒压扁一床被」，让用户看到效率。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "可拍摄步骤：先展示柜子凌乱，再实拍装袋、封口、按压排气、放进衣柜，前后对照从塞满到空出一层。证据是袋体明显变薄、封口严密。再补一个场景：装换季衣物，强化「大容量」的信任，画面保持透明袋可见衣物增强真实感。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "结尾复述「免抽气3秒速排、防潮防霉、更省空间」，字幕给「直播限时价·拍多发」，口播「点下方链接，换季前先囤上」。行动指令指向直播间下单，用「返潮发霉」的损失感推动下单，完成从收纳痛点到转化的承接。"
+            }
+          },
+          "materialId": "c630cb835b3217a4798c",
+          "frameStatus": "pending"
         }
       ]
     },
