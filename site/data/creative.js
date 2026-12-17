@@ -5261,744 +5261,547 @@ window.CREATIVE_DATA = {
       "name": "生活日用-其他",
       "key": "daily-other",
       "owner": "",
-      "uploadedAt": "2026-11-26T03:53:18.304Z",
+      "uploadedAt": "2026-12-17T03:23:35.213Z",
       "metrics": {
-        "creativeCount": 51,
-        "ctr": 3.48,
-        "play3s": 89.42,
-        "cvr": 18.6,
-        "cpm": 27.07
+        "creativeCount": 5001,
+        "ctr": 4.09,
+        "play3s": 86.48,
+        "cvr": 4.19,
+        "cpm": 21.68
       },
       "sellingWords": [
         {
-          "word": "100%小山羊绒",
+          "word": "一贴舒缓",
           "weight": 100
         },
         {
-          "word": "锁温薄磨毛",
+          "word": "草本配方",
           "weight": 95
         },
         {
-          "word": "强劲动力",
+          "word": "快速制热",
           "weight": 90
         },
         {
-          "word": "去皮去筋",
+          "word": "防风防寒",
           "weight": 86
         },
         {
-          "word": "双面加厚",
+          "word": "防水防污",
           "weight": 82
         },
         {
-          "word": "越嚼越香",
+          "word": "免工具替换",
           "weight": 78
         },
         {
-          "word": "持久续航",
+          "word": "防臭防返味",
           "weight": 74
         },
         {
-          "word": "开袋即食",
+          "word": "可折叠便携",
           "weight": 70
         },
         {
-          "word": "无添加",
+          "word": "加绒加厚",
           "weight": 66
         },
         {
-          "word": "修身显瘦",
+          "word": "防滑抓地",
           "weight": 62
         },
         {
-          "word": "加厚安温",
+          "word": "免缝修补",
           "weight": 58
         },
         {
-          "word": "独立小包装",
+          "word": "一喷遮痕",
           "weight": 54
         }
       ],
       "painWords": [
         {
-          "word": "秋冬内搭显臃肿",
-          "weight": 90
+          "word": "颈肩腰腿僵硬",
+          "weight": 92
         },
         {
-          "word": "嘴馋没味儿",
-          "weight": 86
+          "word": "冬天脚冷被窝凉",
+          "weight": 88
         },
         {
-          "word": "钻孔没劲效率低",
-          "weight": 82
+          "word": "门窗漏风返潮",
+          "weight": 84
         },
         {
-          "word": "办公室午睡受凉",
-          "weight": 78
+          "word": "下水返臭反水",
+          "weight": 80
         },
         {
-          "word": "下饭菜寡淡",
-          "weight": 74
+          "word": "衣物破洞拉链坏",
+          "weight": 76
         },
         {
-          "word": "户外爬山闷汗",
-          "weight": 70
+          "word": "冰雪路面打滑",
+          "weight": 72
         }
       ],
       "sellingContext": [
         {
-          "driver": "秋冬换季·内搭臃肿显胖",
-          "need": "想要一件薄而暖、贴身穿不显胖的打底",
+          "driver": "秋冬降温·肩颈腰腿僵硬酸痛",
+          "need": "想在家就能温感舒缓，不用跑理疗店",
           "words": [
-            "100%小山羊绒",
-            "锁温薄磨毛",
-            "修身显瘦"
+            "一贴舒缓",
+            "草本配方",
+            "快速制热"
           ]
         },
         {
-          "driver": "办公室/沙发·午睡盖膝受凉",
-          "need": "一条能披能盖、双面加厚不占地的保暖毯",
+          "driver": "寒潮雨雪·门窗漏风与出行打滑",
+          "need": "花小钱把冷风和湿滑挡在门外",
           "words": [
-            "双面加厚",
-            "加厚安温"
+            "防风防寒",
+            "防水防污",
+            "防滑抓地",
+            "加绒加厚"
           ]
         },
         {
-          "driver": "家常下饭·嘴馋没胃口",
-          "need": "开袋即食、脆嫩爽口的下饭解馋小菜",
+          "driver": "居家小破损·返臭返水反复修",
+          "need": "免请师傅、免工具，自己动手一次修好",
           "words": [
-            "去皮去筋",
-            "开袋即食",
-            "独立小包装"
+            "免工具替换",
+            "防臭防返味",
+            "免缝修补",
+            "一喷遮痕"
           ]
         }
       ],
       "scripts": [
-        "100%小山羊绒，半高领修身打底，薄薄一件就暖",
-        "锁温薄磨毛打底，轻暖不笨重，爬山逛景区防风不闷汗",
-        "强劲动力设计，满足多样钻孔需求，提升工作效率",
-        "去皮去筋口感细腻，独立小包装干净卫生，开袋即食",
-        "双面加厚披肩毯，办公室午睡、沙发盖膝都能用",
-        "传统工艺精制，保留原味无添加，解馋代餐好选择"
+        "哪里觉得紧绷就贴哪，草本配方，贴敷很舒服",
+        "在家想热敷不用跑理疗店，铺上躺着就能暖",
+        "冰雪路面出门怕滑倒，套上五齿防滑鞋套抓地更稳",
+        "雨季来临，家里有电动车的，加长加厚防水防污",
+        "旧衣改造无需针线，锁边剪刀轻松剪出时尚新款",
+        "手摇自喷漆，一喷遮刮痕，防锈耐用"
       ],
       "keyPoints": [
         {
           "title": "钩子/强对比",
-          "desc": "首帧怼近材质特写或前后对比：薄打底上身不臃肿、钻孔一钻到底，3秒立住反差"
+          "desc": "首帧贴敷前后对比或冰面踩踏特写，3秒内抛出「哪里紧绷贴哪」的痛点钩子。"
         },
         {
           "title": "节点/季节痛点",
-          "desc": "绑定秋冬换季与办公室午睡，放大内搭臃肿、盖膝受凉、户外闷汗的具体场景"
+          "desc": "绑定寒潮、雨季、春节返乡，放大漏风、打滑、返臭等场景焦虑。"
         },
         {
           "title": "福利/紧迫",
-          "desc": "用买三十袋送二十袋、5袋39.9元、两件装等锚点，叠加限时立减制造下单紧迫"
+          "desc": "用「拍一发五」「19.9元100贴」做价格锚点，叠加限时清仓、厂家直发制造紧迫。"
         },
         {
           "title": "明星/IP",
-          "desc": "借冯唐同款等人名背书做信任链，口播强调同款同材质，弱化品牌只留功能"
+          "desc": "以「师傅推荐」「店主亲测」替代明星，靠素人实测与口碑话术建立信任链。"
         }
       ],
       "topMaterials": [
         {
           "rank": 1,
           "sourceId": "S1R1",
-          "title": "羊毛衫·冯唐同款半高领纯小山羊绒",
-          "product": "羊毛衫",
-          "customer": "成事好物",
-          "chain": "直播",
-          "tag": "人设背书 · 100%小山羊绒",
-          "spend": 0,
-          "ctr": 2.35,
-          "cvr": 1.59,
-          "cpm": 572.81,
-          "duration": "约41s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3naam2aaaoiaie775q5vbu2aezvuabtka.f0.mp4?dis_k=3ecd75e02838f714e50b32798122ca25&dis_t=1794985769&m=652010f28ab744a46c4a5ba22ea3b051&sha256=8b4cf871d7370495e42f1847af5e090135e79f47058f8139b120780b9f316073",
-          "frames": [
-            {
-              "src": "assets/frames/upload-ada7dc2b98f8aa76b96d/frame-01.jpg",
-              "time": "2.5s"
-            },
-            {
-              "src": "assets/frames/upload-ada7dc2b98f8aa76b96d/frame-02.jpg",
-              "time": "9.9s"
-            },
-            {
-              "src": "assets/frames/upload-ada7dc2b98f8aa76b96d/frame-03.jpg",
-              "time": "17.7s"
-            },
-            {
-              "src": "assets/frames/upload-ada7dc2b98f8aa76b96d/frame-04.jpg",
-              "time": "25.5s"
-            },
-            {
-              "src": "assets/frames/upload-ada7dc2b98f8aa76b96d/frame-05.jpg",
-              "time": "33.7s"
-            }
-          ],
-          "golden5": {
-            "hook": {
-              "time": "0-3S",
-              "desc": "首帧手持羊绒衫怼近镜头，口播「冯唐同款半高领羊绒衫」，用名人同款制造反差，抓住怕冷又怕显胖的秋冬女性。"
-            },
-            "pain": {
-              "time": "3-10S",
-              "desc": "画面切到厚毛衣上身臃肿、领口扎脖的尴尬，口播点出普通打底又厚又刺，放大换季内搭难选的焦虑。"
-            },
-            "cure": {
-              "time": "10-20S",
-              "desc": "镜头展示半高领贴合颈线、面料轻拉回弹，强调100%小山羊绒薄而暖，逐项回应臃肿与扎肤痛点。"
-            },
-            "demo": {
-              "time": "20-27S",
-              "desc": "实拍上身前后对照：外搭大衣不鼓包，手揉面料不起球，贴近皮肤展示柔软，强化材质可信度。"
-            },
-            "ending": {
-              "time": "27-30S",
-              "desc": "复述纯羊绒薄暖不臃肿，报出直播价与限时福利，引导点进直播间下单，承接直播链路。"
-            }
-          },
-          "materialId": "ada7dc2b98f8aa76b96d",
-          "frameStatus": "ready",
-          "sourceType": "video"
-        },
-        {
-          "rank": 2,
-          "sourceId": "S1R2",
-          "title": "抗皱面部精油·家里常用好物专场",
-          "product": "抗皱面部精油",
-          "customer": "哆哆轻奢",
-          "chain": "直播",
-          "tag": "专场导购 · 抗皱紧致",
-          "spend": 0,
-          "ctr": 1.89,
-          "cvr": 64.55,
-          "cpm": 114.05,
+          "title": "藏秘红花透骨贴·哪里紧绷贴哪",
+          "product": "藏秘红花透骨贴",
+          "customer": "深圳卓境",
+          "chain": "CID",
+          "tag": "痛点直击 · 一贴舒缓",
+          "spend": 164699.52,
+          "ctr": 0.86,
+          "cvr": 8.73,
+          "cpm": 23.9,
           "duration": "未提供",
-          "videoUrl": "http://pgdt.gtimg.cn/141/20204/snscosdownload/SZ/reserved/6a4b0c7b00059cc12d9417b39a6ebc1e0000008d00004eec?ck=3699d7c4fef507d09115a3ec740275e4&m=3699d7c4fef507d09115a3ec740275e4&sha256=b2347615440d4efb17391fd57a9a109a8989f537cfd7b24a35a1f2d6baf3a875",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3fadjiaagniaoenh4l5vbykaesquanfca.f0.mp4?dis_k=bc46cc3b3bbf8cbfe2b3a4fb62d41082&dis_t=1796699260&m=9d13f22d20b9684ad61e67b73379700a&sha256=50b28b0ab16bfcf370b88b3c44e5b991e347a584b470b907ec66f5479f44ecfc",
           "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧主播手托多件家用好物，口播「家里常用的都帮你挑好」，以专场导购感抓住爱囤日用品的宝妈。"
+              "desc": "首帧特写手按肩颈皱眉，口播「哪里觉得紧绷就贴哪」，用久坐僵硬反常识切入，抓住上班族与中老年人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "画面切到面部干纹、上妆卡粉特写，口播点出换季皮肤松垮难打理，放大熟龄肌护理焦虑。"
+              "desc": "画面切到揉腰捶腿、贴膏药撕扯的狼狈，放大传统膏药黏腻难撕的失效感，让酸痛焦虑被看见。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "滴出精油在掌心搓热按压面部，强调按摩油质地好推开、紧致抗皱，回应干纹卡粉痛点。"
+              "desc": "撕开贴片露出草本颗粒，贴敷后温感泛红，强调草本配方与贴敷舒服，回应紧绷痛点。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍按摩手法与吸收前后对照，皮肤由干到润有光泽，展示不油腻不闷痘的使用证据。"
+              "desc": "实拍贴颈、贴腰、贴膝三处，前后对比活动幅度，展示贴片服帖不卷边，强化多场景可用。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述抗皱紧致、一瓶多用，报出专场价与赠品，引导点进直播间，承接直播链路。"
+              "desc": "复述「拍一发五」福利价，提示限时抢购，引导点击下方链接下单，承接CID链路。"
             }
           },
-          "materialId": "9d51a8683706a6a98b4d",
-          "frameStatus": "failed",
-          "frameError": "range: could not convert string to float: 'N/A' | download: could not convert string to float: 'N/A'",
-          "frameUpdatedAt": "2026-12-17T00:53:26.008790+00:00"
+          "materialId": "6a14d19301fd0a1e8f57",
+          "frameStatus": "pending"
+        },
+        {
+          "rank": 2,
+          "sourceId": "S1R2",
+          "title": "法兰绒电热毯·几十块钱的快乐",
+          "product": "法兰绒电热毯",
+          "customer": "通许县清泽百货商行(个体工商户)",
+          "chain": "直播",
+          "tag": "体验种草 · 快速制热",
+          "spend": 65626.59,
+          "ctr": 2.27,
+          "cvr": 7.49,
+          "cpm": 52.13,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3g4a5aaab7iapeswoczvbwnye2a3qduca.f0.mp4?dis_k=6b687180de678edaebe9ffc52a73194a&dis_t=1792932418&m=f9e13877adc1932c9f80a624bffb7a5e&sha256=c3c592540c84b1faf3a7cc93d817fb07c09c082595e0108749973f2bf5d151bb",
+          "frames": [],
+          "golden5": {
+            "hook": {
+              "time": "0-3S",
+              "desc": "首帧主播抱着电热毯笑说「推荐快一年了谁懂啊」，用真实体验感抓怕冷人群注意力。"
+            },
+            "pain": {
+              "time": "3-10S",
+              "desc": "画面切到冬天缩被窝、脚冰凉搓手，放大被窝久暖不热的焦虑，传统热水袋易凉失效。"
+            },
+            "cure": {
+              "time": "10-20S",
+              "desc": "插电后数秒毯面升温，手压感受柔软法兰绒，强调一插即热、加厚安温，回应怕冷需求。"
+            },
+            "demo": {
+              "time": "20-27S",
+              "desc": "实拍铺床、躺卧、调档操作，前后对比毯面温度，展示单人尺寸多场景可用。"
+            },
+            "ending": {
+              "time": "27-30S",
+              "desc": "复述「几十块钱买回来的快乐」价格锚点，提示直播间下单福利，引导进入直播间承接。"
+            }
+          },
+          "materialId": "51baf5d17ac03b99fdfe",
+          "frameStatus": "pending"
         },
         {
           "rank": 3,
           "sourceId": "S1R3",
-          "title": "冲击钻·强劲动力多样钻孔",
-          "product": "冲击钻",
-          "customer": "广州锦煊贸易有限公司",
-          "chain": "直播",
-          "tag": "功能演示 · 强劲动力",
-          "spend": 0,
-          "ctr": 3.54,
-          "cvr": 3.01,
-          "cpm": 59.67,
-          "duration": "约255s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53reagoaaahealz4w5bjvbxciem6eqaz2a.f0.mp4?dis_k=38798313269a19ee17a382b95db6325b&dis_t=1792924606",
-          "frames": [
-            {
-              "src": "assets/frames/upload-5e611ab5fb8e4645c83c/frame-01.jpg",
-              "time": "15.3s"
-            },
-            {
-              "src": "assets/frames/upload-5e611ab5fb8e4645c83c/frame-02.jpg",
-              "time": "61.3s"
-            },
-            {
-              "src": "assets/frames/upload-5e611ab5fb8e4645c83c/frame-03.jpg",
-              "time": "109.8s"
-            },
-            {
-              "src": "assets/frames/upload-5e611ab5fb8e4645c83c/frame-04.jpg",
-              "time": "158.4s"
-            },
-            {
-              "src": "assets/frames/upload-5e611ab5fb8e4645c83c/frame-05.jpg",
-              "time": "209.4s"
-            }
-          ],
+          "title": "护甲贴·犹豫万回不如用一回",
+          "product": "护甲贴",
+          "customer": "千将文化",
+          "chain": "CID",
+          "tag": "效果承诺 · 免涂护理",
+          "spend": 59815.49,
+          "ctr": 2.28,
+          "cvr": 7.2,
+          "cpm": 61.4,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53p4as6aabvuagnravpfvrw7yef57qcl2a.f0.mp4?dis_k=859fed0581ead7aab58e2a503b73effc&dis_t=1796491737&m=40c3b4d974ba3a634d8719d7a7b4ed56",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧电钻钻头高速旋转怼近墙面，口播「强劲动力设计」，用钻穿硬墙的视觉冲击抓住装修男性。"
+              "desc": "首帧特写发黄指甲，口播「犹豫万回不如用一回」，用强效果承诺抓住指甲困扰人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "画面切到旧电钻打滑、钻不进墙的窘境，口播点出动力不足耽误工期，放大干活效率低的焦虑。"
+              "desc": "画面切到涂药、包纱布、反复复发的尴尬，放大传统护理麻烦又难坚持的失效感。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示纯铜无刷电机与无极调速结构，强调动力足、续航久，逐项回应打滑与效率痛点。"
+              "desc": "撕开贴片贴上指甲，展示贴合与隐形，强调免涂免包、日常可穿鞋，回应护理需求。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍连续钻木板、砖墙、金属三种材质，一机多用不卡顿，用多场景对照证明性能。"
+              "desc": "实拍贴、按、穿鞋行走，前后对比指甲外观，展示不脱落、不影响生活。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述强劲动力满足多样钻孔，报活动价与配件福利，引导点进直播间下单，承接直播链路。"
+              "desc": "复述「试过就明白真管用」效果承诺，提示限时活动价，引导点击链接下单。"
             }
           },
-          "materialId": "5e611ab5fb8e4645c83c",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "845e846ece16bcd6d528",
+          "frameStatus": "pending"
         },
         {
           "rank": 4,
           "sourceId": "S1R4",
-          "title": "电钻·双电旗舰120N.M大扭矩",
-          "product": "电钻",
-          "customer": "广州锦煊贸易有限公司",
-          "chain": "直播",
-          "tag": "参数卖点 · 大扭矩",
-          "spend": 0,
-          "ctr": 2.85,
-          "cvr": 2.94,
-          "cpm": 46.93,
-          "duration": "约255s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53reagoaaahealz4w5bjvbxciem6eqaz2a.f0.mp4?dis_k=38798313269a19ee17a382b95db6325b&dis_t=1792924606",
-          "frames": [
-            {
-              "src": "assets/frames/upload-45713d3939b817ad1d67/frame-01.jpg",
-              "time": "15.3s"
-            },
-            {
-              "src": "assets/frames/upload-45713d3939b817ad1d67/frame-02.jpg",
-              "time": "61.3s"
-            },
-            {
-              "src": "assets/frames/upload-45713d3939b817ad1d67/frame-03.jpg",
-              "time": "109.8s"
-            },
-            {
-              "src": "assets/frames/upload-45713d3939b817ad1d67/frame-04.jpg",
-              "time": "158.4s"
-            },
-            {
-              "src": "assets/frames/upload-45713d3939b817ad1d67/frame-05.jpg",
-              "time": "209.4s"
-            }
-          ],
+          "title": "水泵钳·高碳钢大开口维修",
+          "product": "水泵钳",
+          "customer": "临沂雄泽商贸有限公司",
+          "chain": "小店",
+          "tag": "材质背书 · 家用维修",
+          "spend": 43604.33,
+          "ctr": 2.96,
+          "cvr": 19,
+          "cpm": 29.42,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53iqbgsaacf4ab5ow5rrvbqraenfcae2ka.f0.mp4?dis_k=7282455acf2496e1896220de2b563ac5&dis_t=1793030000&m=ee0f250455d009abbc2c2096f2452070",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧双手握电钻拧紧大螺栓，口播「120N.M大扭矩」，用硬核参数与拧动画面抓住工具党。"
+              "desc": "首帧特写锈死水管，口播「高碳钢材质坚固耐用」，用硬核材质抓住居家维修人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "画面切到单电钻干到一半没电、扭矩不够拧不动，口播点出续航短、没劲，放大干活卡壳的烦躁。"
+              "desc": "画面切到徒手拧不动、旧钳打滑夹手，放大维修场景的无力感，传统工具失效。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示一机两电与纯铜无刷电机，强调换电不断工、扭矩足，逐项回应续航与动力痛点。"
+              "desc": "展示7档大开口与粘塑柄，夹紧水管轻松拧动，强调高碳钢坚固，回应维修需求。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍腰挂上阵、连续拧螺丝钻木板，双电轮换不停机，用连续作业证据强化可信度。"
+              "desc": "实拍拧水管、夹螺母、拆卫浴，前后对比松紧，展示多场景一钳通用。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述双电旗舰大扭矩、家用多功能，报活动价与赠钻头福利，引导进直播间，承接直播链路。"
+              "desc": "复述「家居生活得力助手」卖点，提示小店下单优惠，引导点击购买承接小店链路。"
             }
           },
-          "materialId": "45713d3939b817ad1d67",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "00f08189743d9856d89d",
+          "frameStatus": "pending"
         },
         {
           "rank": 5,
           "sourceId": "S1R5",
-          "title": "果干·九蒸九晒烤扁黑橄榄",
-          "product": "果干",
-          "customer": "广州五颜六色商贸有限公司",
-          "chain": "直播",
-          "tag": "口感诱惑 · 越嚼越香",
-          "spend": 0,
-          "ctr": 5.44,
-          "cvr": 10.26,
-          "cpm": 112.54,
-          "duration": "约184s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3jiadmaaaruaac7abwfvrusqegzfaansa.f0.mp4?dis_k=708097380b4e688a8c53503ae84a0252&dis_t=1795401445&m=5eb0be3604de7cb229d59dba51bf1764&sha256=ecc5972873a3d8570c97f9df0c59be46737fad56617cd05df27074de94b0de2b",
-          "frames": [
-            {
-              "src": "assets/frames/upload-6a4a16bbe0b969241fc5/frame-01.jpg",
-              "time": "11.0s"
-            },
-            {
-              "src": "assets/frames/upload-6a4a16bbe0b969241fc5/frame-02.jpg",
-              "time": "44.1s"
-            },
-            {
-              "src": "assets/frames/upload-6a4a16bbe0b969241fc5/frame-03.jpg",
-              "time": "79.0s"
-            },
-            {
-              "src": "assets/frames/upload-6a4a16bbe0b969241fc5/frame-04.jpg",
-              "time": "113.9s"
-            },
-            {
-              "src": "assets/frames/upload-6a4a16bbe0b969241fc5/frame-05.jpg",
-              "time": "150.6s"
-            }
-          ],
+          "title": "望远镜·微光夜视清晰呈现",
+          "product": "望远镜",
+          "customer": "广州市天河区元岗昇昇百货商行",
+          "chain": "小店",
+          "tag": "场景种草 · 高倍高清",
+          "spend": 35155.72,
+          "ctr": 2.75,
+          "cvr": 3.12,
+          "cpm": 52.53,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53v4ztqabt2eabbwwydbvctlyehcxtgoca.f0.mp4?dis_k=7c5971cfe783f1cad2b88ba06d772731&dis_t=1795004096&m=c6b54c7079a3f2d01fd0f8fb46ccd63b&sha256=fdc42463d6038cd105440b16174e0d4db3b7eed3406f0d30275d99a12d77e127",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧捏起一颗油亮黑橄榄送入口中，口播「嘴馋想吃点有嚼劲的」，用咀嚼声与特写抓住零食党。"
+              "desc": "首帧举起望远镜远眺，口播「高品质夜视望远镜」，用微光清晰画面抓住户外与观鸟人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "画面切到办公桌无聊、嘴里没味儿的场景，口播点出普通零食齁甜腻口，放大解馋需求。"
+              "desc": "画面切到手机放大糊成一片、肉眼看不清远处，放大观演观鸟的遗憾感。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示九蒸九晒工艺与咸甜回甘的果肉，强调越嚼越香不齁甜，回应腻口与嘴馋痛点。"
+              "desc": "展示80*80高倍镜片与调焦环，微光下画面清晰，强调高清夜视，回应远距离观察需求。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍开袋、配粥、办公当零食三种吃法，掰开看果肉紧实，用多场景对照证明耐嚼。"
+              "desc": "实拍演唱会、观鸟、旅行三场景，前后对比肉眼与镜内画面，展示便携可靠。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述咸甜回甘、5袋39.9元福利，报限时价引导点进直播间囤货，承接直播链路。"
+              "desc": "复述「户外观察可靠伙伴」卖点，提示小店限时价，引导点击下单承接小店链路。"
             }
           },
-          "materialId": "6a4a16bbe0b969241fc5",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "780b514e44efad9be16a",
+          "frameStatus": "pending"
         },
         {
           "rank": 6,
           "sourceId": "S1R6",
-          "title": "披肩·多功能双面加厚披肩毯",
-          "product": "披肩",
-          "customer": "金华市金东区康圆电子商务商行(个体工商户)",
-          "chain": "直播",
-          "tag": "场景种草 · 双面加厚",
-          "spend": 0,
-          "ctr": 2.34,
-          "cvr": 9.26,
-          "cpm": 31.24,
-          "duration": "约106s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b532ecfyaaenqaiqzhfznvb5uieltiqixca.f0.mp4?dis_k=3fe89a74f9c066e1303390d1b01ae429&dis_t=1793186477&m=0355753238416166b7d0b4e8eeebeb9b&sha256=90d4746049e279d053bfa7437761e3e92702933e02d7e97d639720502c16af24",
-          "frames": [
-            {
-              "src": "assets/frames/upload-2e66f9e62ef1b35df63d/frame-01.jpg",
-              "time": "6.4s"
-            },
-            {
-              "src": "assets/frames/upload-2e66f9e62ef1b35df63d/frame-02.jpg",
-              "time": "25.5s"
-            },
-            {
-              "src": "assets/frames/upload-2e66f9e62ef1b35df63d/frame-03.jpg",
-              "time": "45.6s"
-            },
-            {
-              "src": "assets/frames/upload-2e66f9e62ef1b35df63d/frame-04.jpg",
-              "time": "65.8s"
-            },
-            {
-              "src": "assets/frames/upload-2e66f9e62ef1b35df63d/frame-05.jpg",
-              "time": "87.0s"
-            }
-          ],
+          "title": "儿童加绒手套·防风防泼水",
+          "product": "儿童加绒手套",
+          "customer": "义乌市恰堵贸易有限公司",
+          "chain": "小店",
+          "tag": "季节刚需 · 加绒保暖",
+          "spend": 29695.85,
+          "ctr": 2.96,
+          "cvr": 16.06,
+          "cpm": 59.34,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3kaafiaaaruaba5ykcfvruuaekriaavca.f0.mp4?dis_k=5bcaaf808e60f790ce6198889e017bea&dis_t=1795948981&m=9f6e1b5984c5ed291eb35cce634ecd51&sha256=7302815f52b1ea5c9aa488c74c2d864555c86d68af49a5f099fa8f3aa7958bc4",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧把披肩一抖展开披上肩，口播「多功能披肩毯」，用一物多用的画面抓住办公室与学生人群。"
+              "desc": "首帧孩子雪地搓手，口播「儿童加绒手套，防风防泼水」，用冻红小手抓住家长。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "画面切到午睡趴桌受凉、沙发盖膝漏风的场景，口播点出普通毯子占地难带，放大受凉焦虑。"
+              "desc": "画面切到普通手套湿透、手指僵硬，放大孩子户外玩雪受冻的焦虑，传统手套失效。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示双面加厚材质与披、盖、垫多种用法，强调轻便好收纳，逐项回应受凉与占地痛点。"
+              "desc": "展示全包分指与加绒内里，泼水成珠不渗，强调防风防泼水，回应保暖需求。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍办公室午睡披肩、沙发盖膝、旅游当毯三种场景，揉搓展示不掉毛，强化多用证据。"
+              "desc": "实拍戴手套玩雪、骑行、握笔，前后对比手指温度，展示灵活不臃肿。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述双面加厚一毯多用，报抢购价与限时福利，引导点进直播间下单，承接直播链路。"
+              "desc": "复述「户外戴」卖点，提示冬季限时优惠，引导点击下单承接小店链路。"
             }
           },
-          "materialId": "2e66f9e62ef1b35df63d",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "7743a1c34a94f8cc3bbe",
+          "frameStatus": "pending"
         },
         {
           "rank": 7,
           "sourceId": "S1R7",
-          "title": "红薯干·带皮整根软糯代餐",
-          "product": "红薯干",
-          "customer": "蓝灯塔",
-          "chain": "直播",
-          "tag": "健康代餐 · 无添加",
-          "spend": 0,
-          "ctr": 3.03,
-          "cvr": 13.37,
-          "cpm": 73.37,
-          "duration": "约148s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53qeahgaaaeiagx267azvbvaieooaqa42a.f0.mp4?dis_k=45b9c6dba8525868737367cc02eaf5a7&dis_t=1793267706&m=f12ccb54e4002c16fb7d19955ed0da4f&sha256=ce0003a03a876bd6baebc469040d5f993a287007df6d38d6ff77485571c99405",
-          "frames": [
-            {
-              "src": "assets/frames/upload-8f7388a079c71004e75e/frame-01.jpg",
-              "time": "8.9s"
-            },
-            {
-              "src": "assets/frames/upload-8f7388a079c71004e75e/frame-02.jpg",
-              "time": "35.6s"
-            },
-            {
-              "src": "assets/frames/upload-8f7388a079c71004e75e/frame-03.jpg",
-              "time": "63.7s"
-            },
-            {
-              "src": "assets/frames/upload-8f7388a079c71004e75e/frame-04.jpg",
-              "time": "91.8s"
-            },
-            {
-              "src": "assets/frames/upload-8f7388a079c71004e75e/frame-05.jpg",
-              "time": "121.5s"
-            }
-          ],
+          "title": "可折叠防晒帽·轻到约五十克",
+          "product": "可折叠防晒帽",
+          "customer": "深圳市山本贸易有限公司",
+          "chain": "小店",
+          "tag": "便携痛点 · 显脸小",
+          "spend": 24974.26,
+          "ctr": 4.84,
+          "cvr": 8.37,
+          "cpm": 60.83,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b533maaiaaavaaencyojbvrxwyeatnqabca.f0.mp4?dis_k=26c4aa5ffac4c605e718e24b21610b78&dis_t=1796096635",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧手撕一根带皮红薯干拉出软糯纤维，口播「带皮整根软糯香甜」，用拉丝画面抓住代餐人群。"
+              "desc": "首帧把帽子折成小团塞进口袋，口播「出门怕晒又嫌占地方」，用便携反差抓住通勤女性。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "画面切到下午饿肚子又怕胖、零食高糖的场景，口播点出想吃又不敢吃，放大代餐焦虑。"
+              "desc": "画面切到撑伞手酸、普通帽压塌发型，放大防晒与便携难兼得的焦虑。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示传统工艺整根带皮、无添加配方，强调低脂代餐解馋，逐项回应怕胖与嘴馋痛点。"
+              "desc": "展开帽檐随意折叠，上秤展示约五十克，强调轻到无感、显脸小，回应需求。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍开袋即食、掰开看软糯内芯、配茶当下午茶，用真实口感对照证明不干硬。"
+              "desc": "实拍钓鱼、逛街、通勤佩戴，前后对比脸部阴影，展示折叠收纳不占地。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述无添加更安心、解馋代餐，报直播价与多袋福利，引导点进直播间，承接直播链路。"
+              "desc": "复述「轻到约五十克」卖点，提示小店限时价，引导点击下单承接小店链路。"
             }
           },
-          "materialId": "8f7388a079c71004e75e",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "3733c8c1a18ab229aeb7",
+          "frameStatus": "pending"
         },
         {
           "rank": 8,
           "sourceId": "S1R8",
-          "title": "榨菜·去皮去筋脆嫩下饭菜",
-          "product": "榨菜",
-          "customer": "蓝灯塔",
-          "chain": "直播",
-          "tag": "下饭刚需 · 去皮去筋",
-          "spend": 0,
-          "ctr": 2.32,
-          "cvr": 16.85,
-          "cpm": 56.58,
-          "duration": "约103s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc3babbgaacd4aesg4k5bvbqcaecmeaee2a.f0.mp4?dis_k=11d33273d3145a5f9539f5bd201ff7f4&dis_t=1787390293&m=fd762598b5429cedc6ba13382154b106&sha256=558518f254320d2900ba027519720d93e6a6cf5d6e71f9cdd35ac27b761595bf",
-          "frames": [
-            {
-              "src": "assets/frames/upload-7e7dea5988ec0b604adf/frame-01.jpg",
-              "time": "6.2s"
-            },
-            {
-              "src": "assets/frames/upload-7e7dea5988ec0b604adf/frame-02.jpg",
-              "time": "24.7s"
-            },
-            {
-              "src": "assets/frames/upload-7e7dea5988ec0b604adf/frame-03.jpg",
-              "time": "44.2s"
-            },
-            {
-              "src": "assets/frames/upload-7e7dea5988ec0b604adf/frame-04.jpg",
-              "time": "63.7s"
-            },
-            {
-              "src": "assets/frames/upload-7e7dea5988ec0b604adf/frame-05.jpg",
-              "time": "84.3s"
-            }
-          ],
+          "title": "水培韭菜种子·矿泉水瓶就能种",
+          "product": "水培韭菜种子",
+          "customer": "舞阳县育吴哲茗百货店(个体工商户)",
+          "chain": "CID",
+          "tag": "低门槛种植 · 阳台自给",
+          "spend": 24093.5,
+          "ctr": 4.91,
+          "cvr": 5.54,
+          "cpm": 34.14,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53pyar4aabauaj3eqtg5vrw7qedz7achsa.f0.mp4?dis_k=0aafd3928ac91c0d9fc550e23dffcb7c&dis_t=1796377316&m=5fb641aded83b2129f2f461d109320d0&sha256=5abbd3ef41cd6d8b5bc493230b0d2b5d7b75296e5a65f7f787fcb13483fce1de",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧筷子夹起一撮脆嫩榨菜丝配白粥，口播「去皮去筋口感细腻」，用下饭画面抓住家常做饭人群。"
+              "desc": "首帧矿泉水瓶里长出绿韭菜，口播「家庭阳台室内矿泉水瓶耐寒好种」，用零门槛反差抓阳台党。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "画面切到老式榨菜带筋塞牙、齁咸难咽，口播点出下饭菜寡淡难吃，放大吃饭没胃口的烦恼。"
+              "desc": "画面切到买菜贵、阳台空置、种啥死啥，放大想自给又怕养不活的焦虑。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示去皮去筋工艺与独立小包装，强调脆嫩爽口咸淡适中，逐项回应塞牙与齁咸痛点。"
+              "desc": "展示种子撒入瓶口、加水即长，强调耐寒好种、不用土，回应低门槛种植需求。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍开袋倒出、配粥配面、夹馒头三种吃法，咬下脆响，用多场景对照证明爽口。"
+              "desc": "实拍剪一茬又长一茬，前后对比瓶内茂盛，展示室内外四季可种。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述脆嫩下饭、买三十袋送二十袋福利，报限时价引导点进直播间囤货，承接直播链路。"
+              "desc": "复述「价格优惠错过没有」福利，提示限时抢购，引导点击下单承接CID链路。"
             }
           },
-          "materialId": "7e7dea5988ec0b604adf",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "427d2a358f9e8eb317a6",
+          "frameStatus": "pending"
         },
         {
           "rank": 9,
           "sourceId": "S1R9",
-          "title": "5档及以上法兰绒电热毯·电热毯·艾灸毯几十块的快乐",
-          "product": "5档及以上法兰绒电热毯",
-          "customer": "通许县清泽百货商行(个体工商户)",
-          "chain": "直播",
-          "tag": "真实推荐 · 加厚安温",
-          "spend": 0,
-          "ctr": 5.62,
-          "cvr": 9.42,
-          "cpm": 171.09,
-          "duration": "约212s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53zqaikaaadiafks6sezvbvtaeqxgabbka.f0.mp4?dis_k=135c6306a2f71122e7b94f7ce5022264&dis_t=1792200949&m=7e67c719dd07236b295f96a13ce21848&sha256=02dbab3ca14beaab7e089bf0535e9b9d3cadc83bbd63eafe4b3811252637029a",
-          "frames": [
-            {
-              "src": "assets/frames/upload-ecfb77edad82a44b0f3e/frame-01.jpg",
-              "time": "12.7s"
-            },
-            {
-              "src": "assets/frames/upload-ecfb77edad82a44b0f3e/frame-02.jpg",
-              "time": "50.8s"
-            },
-            {
-              "src": "assets/frames/upload-ecfb77edad82a44b0f3e/frame-03.jpg",
-              "time": "91.0s"
-            },
-            {
-              "src": "assets/frames/upload-ecfb77edad82a44b0f3e/frame-04.jpg",
-              "time": "131.2s"
-            },
-            {
-              "src": "assets/frames/upload-ecfb77edad82a44b0f3e/frame-05.jpg",
-              "time": "173.5s"
-            }
-          ],
+          "title": "百福缸钥匙挂件·镇店之宝",
+          "product": "百福缸钥匙挂件",
+          "customer": "马到",
+          "chain": "CID",
+          "tag": "寓意种草 · 限时福利",
+          "spend": 21794.08,
+          "ctr": 2.41,
+          "cvr": 4.09,
+          "cpm": 13.87,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b53hiansaaagyab4qx6rfvbuoqe3e5abwka.f0.mp4?dis_k=311046da4cb1c8bbd403ec2cdf328f8e&dis_t=1796183465&m=37be13b0d5ddc9fbc1a50aabb8c77a19&sha256=8330b29e76436fd803b0f5d6c1013dcdee8a7b92d9c12ca53460ef89a3c945d5",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧主播把电热毯铺上床、手按发热面，口播「推荐快一年了谁懂啊」，用真实推荐感抓住怕冷人群。"
+              "desc": "首帧手摇百福缸挂件叮当响，口播「镇店之宝别犹豫」，用吉祥寓意抓住送礼与自用人群。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "画面切到冬天被窝冰凉、腰背发酸的场景，口播点出普通电热毯硬、升温慢，放大受凉焦虑。"
+              "desc": "画面切到普通钥匙扣单调易断，放大随身物件缺寓意、易丢的遗憾感。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示法兰绒加厚面料与多档调温，强调安温不燥、几十块就能暖，逐项回应冰凉与干燥痛点。"
+              "desc": "特写缸体雕福字与金属扣，挂上钥匙包，强调百福寓意、结实耐看，回应需求。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍铺床、调档、躺上感受升温，手摸绒面柔软，用真实使用对照证明暖而不烫。"
+              "desc": "实拍挂钥匙、挂包、挂车钥匙，前后对比质感，展示男女百搭。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述加厚安温、几十块钱的快乐，报直播价与限时福利，引导点进直播间，承接直播链路。"
+              "desc": "复述「活动很划算、拍下立马发货」福利，提示限时抢，引导点击下单承接CID链路。"
             }
           },
-          "materialId": "ecfb77edad82a44b0f3e",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "be94e2d2d9b3ef252930",
+          "frameStatus": "pending"
         },
         {
           "rank": 10,
           "sourceId": "S1R10",
-          "title": "长袖女速干T恤·速干T恤·锁温薄磨毛不闷汗",
-          "product": "长袖女速干T恤",
-          "customer": "郑州市二七区顿拓百货商行(个体工商户)",
-          "chain": "直播",
-          "tag": "户外场景 · 锁温薄磨毛",
-          "spend": 0,
-          "ctr": 1.62,
-          "cvr": 13.12,
-          "cpm": 33.47,
-          "duration": "约190s",
-          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0b536magoaaapuaeq5apijurv4yem7zqaz2a.f0.mp4?dis_k=2c1ee9b7d979d12eff4e52b818e51002&dis_t=1792722485&m=eb568236d4e7d415e62887f21d54bac3&sha256=ec2d37e239f88805fc436e9506ba18860e6c06a653fe37cec9bb04e2b16b6dab",
-          "frames": [
-            {
-              "src": "assets/frames/upload-077a363d31756db3f137/frame-01.jpg",
-              "time": "11.4s"
-            },
-            {
-              "src": "assets/frames/upload-077a363d31756db3f137/frame-02.jpg",
-              "time": "45.7s"
-            },
-            {
-              "src": "assets/frames/upload-077a363d31756db3f137/frame-03.jpg",
-              "time": "81.9s"
-            },
-            {
-              "src": "assets/frames/upload-077a363d31756db3f137/frame-04.jpg",
-              "time": "118.1s"
-            },
-            {
-              "src": "assets/frames/upload-077a363d31756db3f137/frame-05.jpg",
-              "time": "156.2s"
-            }
-          ],
+          "title": "桃木葫芦钥匙扣·可装七粒米",
+          "product": "桃木葫芦钥匙扣",
+          "customer": "海口市括扭冠商贸有限公司",
+          "chain": "小店",
+          "tag": "文化寓意 · 随身挂饰",
+          "spend": 20541.39,
+          "ctr": 1.18,
+          "cvr": 21.81,
+          "cpm": 17.7,
+          "duration": "未提供",
+          "videoUrl": "http://adsmind.gdtimg.com/ads_svp_video__0bc334cbwaae6aaewz44s5vb5xyedppqig2a.f0.mp4?dis_k=e70a12706846495a6147a8942782eb25&dis_t=1794478478&m=759c30958c1bd4e2e3a6af9588a58388&sha256=60f115e5b9c08cd7fa1ff8d11a4c5f814149721538fa3d88de266b9b6b47c20a",
+          "frames": [],
           "golden5": {
             "hook": {
               "time": "0-3S",
-              "desc": "首帧女生穿速干T恤爬山回头，口播「锁温薄磨毛打底」，用户外场景抓住爱爬山旅游的女性。"
+              "desc": "首帧打开葫芦盖倒出七粒米，口播「精致桃木葫芦蕴含传统文化韵味」，用仪式感抓住中年男女。"
             },
             "pain": {
               "time": "3-10S",
-              "desc": "画面切到厚打底闷汗贴身、薄衣又透风，口播点出爬山忽冷忽热，放大户外穿衣两难焦虑。"
+              "desc": "画面切到普通挂件易掉色、无寓意，放大随身物件缺祝福、显廉价的失落感。"
             },
             "cure": {
               "time": "10-20S",
-              "desc": "展示薄磨毛内里与修身版型，强调轻暖不笨重、防风不闷汗，逐项回应闷汗与透风痛点。"
+              "desc": "特写桃木纹理与葫芦造型，装入米粒，强调可装七粒米、随身传递吉祥，回应需求。"
             },
             "demo": {
               "time": "20-27S",
-              "desc": "实拍爬山、逛景区、内搭外穿三种场景，抬手不紧绷，用活动自如对照证明舒适。"
+              "desc": "实拍挂包、挂车、挂钥匙，前后对比质感，展示男女随身百搭耐看。"
             },
             "ending": {
               "time": "27-30S",
-              "desc": "复述锁温不闷汗、两件装更划算，报直播价与限时福利，引导点进直播间，承接直播链路。"
+              "desc": "复述「传递吉祥祝福」卖点，提示小店限时价，引导点击下单承接小店链路。"
             }
           },
-          "materialId": "077a363d31756db3f137",
-          "frameStatus": "ready",
-          "sourceType": "video"
+          "materialId": "37bc0ca406da80637d36",
+          "frameStatus": "pending"
         }
       ]
     },
